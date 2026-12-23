@@ -556,8 +556,8 @@
      "text": "The body is large for its size, with little space between letters."
     },
     {
-     "title": "Three weights",
-     "text": "Light, Regular and Bold are drawn from the same skeletons."
+     "title": "Four weights",
+     "text": "Light, Regular and Bold are drawn from the same skeletons. SemiBold sits between Regular and Bold."
     }
    ],
    "kind": "Everyday",
@@ -605,8 +605,8 @@
      "text": "Hooks stop early and leave the letter open."
     },
     {
-     "title": "Two weights",
-     "text": "Regular for text, Bold for headings and labels."
+     "title": "Three weights",
+     "text": "Regular for text, SemiBold for labels, Bold for headings."
     }
    ],
    "kind": "Everyday",
@@ -654,8 +654,8 @@
      "text": "Bowls run straighter before they turn."
     },
     {
-     "title": "Two weights",
-     "text": "Regular for figures and text, Bold for totals and headings."
+     "title": "Three weights",
+     "text": "Regular for figures and text, SemiBold for headings, Bold for totals."
     }
    ],
    "kind": "Everyday",
