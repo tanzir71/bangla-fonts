@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>ইন্টারনেট লাইন</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="37.1" y="172" font-family="Uthan-Bold, Uthan" font-weight="700" font-size="106.21" fill="#000000">ইন্টারনেট লাইন</text>
+<g id="Pole">
+<path id="Pole 2" d="M452.5 330H490.5V880H452.5V330Z" fill="#000000"/>
+<path id="Arm" d="M311.5 364H631.5V386H311.5V364Z" fill="#000000"/>
+<path id="Arm 2" d="M345.5 434H597.5V456H345.5V434Z" fill="#000000"/>
+<path id="Insulator" d="M327.5 336H335.5C338.3 336 340.5 338.2 340.5 341L340.5 361C340.5 363.8 338.3 366 335.5 366H327.5C324.8 366 322.5 363.8 322.5 361V341C322.5 338.2 324.8 336 327.5 336Z" fill="#000000"/>
+<path id="Insulator 2" d="M381.5 336H389.5C392.3 336 394.5 338.2 394.5 341V361C394.5 363.8 392.3 366 389.5 366H381.5C378.8 366 376.5 363.8 376.5 361L376.5 341C376.5 338.2 378.8 336 381.5 336Z" fill="#000000"/>
+<path id="Insulator 3" d="M553.5 336H561.5C564.3 336 566.5 338.2 566.5 341V361C566.5 363.8 564.3 366 561.5 366H553.5C550.8 366 548.5 363.8 548.5 361V341C548.5 338.2 550.8 336 553.5 336Z" fill="#000000"/>
+<path id="Insulator 4" d="M607.5 336H615.5C618.3 336 620.5 338.2 620.5 341V361C620.5 363.8 618.3 366 615.5 366H607.5C604.8 366 602.5 363.8 602.5 361V341C602.5 338.2 604.8 336 607.5 336Z" fill="#000000"/>
+<path id="Line" d="M36 390C254 448 381.5 392 471.5 346C551.5 400 639 430 806 364" fill="none" stroke="#000000" stroke-width="8" stroke-linejoin="round"/>
+<path id="Line 2" d="M36 430C254 488 381.5 416 471.5 370C551.5 424 639 492 806 426" fill="none" stroke="#000000" stroke-width="12" stroke-linejoin="round"/>
+<path id="Line 3" d="M36 506C254 564 381.5 492 471.5 446C551.5 500 639 546 806 480" fill="none" stroke="#000000" stroke-width="8" stroke-linejoin="round"/>
+<path id="Line 4" d="M36 540C254 598 381.5 516 471.5 470C551.5 524 639 622 806 556" fill="none" stroke="#000000" stroke-width="15" stroke-linejoin="round"/>
+<path id="Line 5" d="M36 614C254 672 381.5 546 471.5 500C551.5 554 639 660 806 594" fill="none" stroke="#000000" stroke-width="9" stroke-linejoin="round"/>
+<path id="Line 6" d="M36 660C254 718 381.5 572 471.5 526C551.5 580 639 746 806 680" fill="none" stroke="#000000" stroke-width="12" stroke-linejoin="round"/>
+<path id="Rim" d="M397.5 566C397.5 529.8 434.2 500.4 479.5 500.4C524.8 500.4 561.5 529.8 561.5 566C561.5 602.2 524.8 631.6 479.5 631.6C434.2 631.6 397.5 602.2 397.5 566Z" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Loop" d="M397.5 566C397.5 529.8 434.2 500.4 479.5 500.4C524.8 500.4 561.5 529.8 561.5 566C561.5 602.2 524.8 631.6 479.5 631.6C434.2 631.6 397.5 602.2 397.5 566Z" fill="none" stroke="#000000" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 2" d="M393.5 580C393.5 552.6 421.3 530.4 455.5 530.4C489.8 530.4 517.5 552.6 517.5 580C517.5 607.4 489.8 629.6 455.5 629.6C421.3 629.6 393.5 607.4 393.5 580Z" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Loop 2" d="M393.5 580C393.5 552.6 421.3 530.4 455.5 530.4C489.8 530.4 517.5 552.6 517.5 580C517.5 607.4 489.8 629.6 455.5 629.6C421.3 629.6 393.5 607.4 393.5 580Z" fill="none" stroke="#000000" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 3" d="M397.5 592C397.5 549.6 440.5 515.2 493.5 515.2C546.5 515.2 589.5 549.6 589.5 592C589.5 634.4 546.5 668.8 493.5 668.8C440.5 668.8 397.5 634.4 397.5 592Z" fill="none" stroke="#FFFFFF" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Loop 3" d="M397.5 592C397.5 549.6 440.5 515.2 493.5 515.2C546.5 515.2 589.5 549.6 589.5 592C589.5 634.4 546.5 668.8 493.5 668.8C440.5 668.8 397.5 634.4 397.5 592Z" fill="none" stroke="#000000" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 4" d="M423.5 554C423.5 534.6 443.2 518.8 467.5 518.8C491.8 518.8 511.5 534.6 511.5 554C511.5 573.4 491.8 589.2 467.5 589.2C443.2 589.2 423.5 573.4 423.5 554Z" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Loop 4" d="M423.5 554C423.5 534.6 443.2 518.8 467.5 518.8C491.8 518.8 511.5 534.6 511.5 554C511.5 573.4 491.8 589.2 467.5 589.2C443.2 589.2 423.5 573.4 423.5 554Z" fill="none" stroke="#000000" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 5" d="M44.6 357.7 69.2 344.6C75.7 320 108.5 315 124.9 334.7C136.4 347.8 143 359.3 159.4 369.2L243 426.6L211.8 424.9L221.7 441.3L170.8 423.3C136.4 438 102 426.6 87.2 400.3C80.6 387.2 79 375.7 77.4 365.9L44.6 357.7Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11.5" stroke-linejoin="round"/>
+<path id="Crow" d="M44.6 357.7 69.2 344.6C75.7 320 108.5 315 124.9 334.7C136.4 347.8 143 359.3 159.4 369.2L243 426.6L211.8 424.9L221.7 441.3L170.8 423.3C136.4 438 102 426.6 87.2 400.3C80.6 387.2 79 375.7 77.4 365.9L44.6 357.7Z" fill="#000000"/>
+<path id="White" d="M88.8 342.9C88.8 340.2 91 338 93.8 338C96.5 338 98.7 340.2 98.7 342.9C98.7 345.6 96.5 347.8 93.8 347.8C91 347.8 88.8 345.6 88.8 342.9Z" fill="#FFFFFF"/>
+<path id="Legs" d="M123.3 426.6V441.3M138 424.9V441.3" fill="none" stroke="#000000" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wing" d="M118.4 377.4C133.1 402 156.1 413.4 184 418.4" fill="none" stroke="#FFFFFF" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 6" d="M311.4 383.7 286.8 370.6C280.3 346 247.5 341 231.1 360.7C219.6 373.8 213 385.3 196.6 395.2L113 452.6L144.2 450.9L134.3 467.3L185.2 449.3C219.6 464 254 452.6 268.8 426.3C275.4 413.2 277 401.7 278.6 391.9L311.4 383.7Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11.5" stroke-linejoin="round"/>
+<path id="Crow 2" d="M311.4 383.7 286.8 370.6C280.3 346 247.5 341 231.1 360.7C219.6 373.8 213 385.3 196.6 395.2L113 452.6L144.2 450.9L134.3 467.3L185.2 449.3C219.6 464 254 452.6 268.8 426.3C275.4 413.2 277 401.7 278.6 391.9L311.4 383.7Z" fill="#000000"/>
+<path id="White 2" d="M267.2 368.9C267.2 366.2 265 364 262.2 364C259.5 364 257.3 366.2 257.3 368.9C257.3 371.6 259.5 373.8 262.2 373.8C265 373.8 267.2 371.6 267.2 368.9Z" fill="#FFFFFF"/>
+<path id="Legs 2" d="M232.7 452.6V467.3M218 450.9V467.3" fill="none" stroke="#000000" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wing 2" d="M237.6 403.4C222.9 428 199.9 439.4 172 444.4" fill="none" stroke="#FFFFFF" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 7" d="M809.4 353.7 784.8 340.6C778.3 316 745.5 311 729.1 330.7C717.6 343.8 711 355.3 694.6 365.2L611 422.6L642.2 420.9L632.3 437.3L683.2 419.3C717.6 434 752 422.6 766.8 396.3C773.4 383.2 775 371.7 776.6 361.9L809.4 353.7Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11.5" stroke-linejoin="round"/>
+<path id="Crow 3" d="M809.4 353.7 784.8 340.6C778.3 316 745.5 311 729.1 330.7C717.6 343.8 711 355.3 694.6 365.2L611 422.6L642.2 420.9L632.3 437.3L683.2 419.3C717.6 434 752 422.6 766.8 396.3C773.4 383.2 775 371.7 776.6 361.9L809.4 353.7Z" fill="#000000"/>
+<path id="White 3" d="M765.2 338.9C765.2 336.2 763 334 760.2 334C757.5 334 755.3 336.2 755.3 338.9C755.3 341.6 757.5 343.8 760.2 343.8C763 343.8 765.2 341.6 765.2 338.9Z" fill="#FFFFFF"/>
+<path id="Legs 3" d="M730.7 422.6V437.3M716 420.9V437.3" fill="none" stroke="#000000" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wing 3" d="M735.6 373.4C720.9 398 697.9 409.4 670 414.4" fill="none" stroke="#FFFFFF" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Price" x="36" y="776" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">২০ এমবিপিএস</text>
+<text id="Price 2" x="36" y="832" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">৫০০ টাকা</text>
+<text id="Offer" x="36" y="876" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">নতুন লাইন ফ্রি</text>
+<text id="Area" x="36" y="942" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="36.00" fill="#000000">শ্যামলী, আদাবর</text>
+<text id="Area 2" x="36" y="990" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="36.00" fill="#000000">মোহাম্মদপুর</text>
+<text id="Terms" x="428" y="942" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">সমস্যা হলে একই দিনে</text>
+<text id="Terms 2" x="428" y="990" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">রাত ১২টা পর্যন্ত ফোন ধরি</text>
+<g id="Phone">
+<text id="Phone number" x="32.8" y="1092" font-family="Uthan-Bold, Uthan" font-weight="700" font-size="99.66" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

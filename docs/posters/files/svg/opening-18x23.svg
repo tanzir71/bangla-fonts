@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>শুভ উদ্বোধন</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<g id="Shutter">
+<path id="Slat" d="M50.06 50.06H1245.82V57.01H50.06V50.06Z" fill="#000000"/>
+<path id="Slat 2" d="M50.06 87.6H1245.82V94.55H50.06V87.6Z" fill="#000000"/>
+<path id="Slat 3" d="M50.06 125.14H1245.82V132.09H50.06V125.14Z" fill="#000000"/>
+<path id="Slat 4" d="M50.06 162.68H1245.82V169.63H50.06V162.68Z" fill="#000000"/>
+<path id="Slat 5" d="M50.06 200.22H1245.82V207.17H50.06V200.22Z" fill="#000000"/>
+<path id="Slat 6" d="M50.06 237.76H1245.82V244.72H50.06V237.76Z" fill="#000000"/>
+<path id="Slat 7" d="M50.06 275.3H1245.82V282.26H50.06V275.3Z" fill="#000000"/>
+<path id="Slat 8" d="M50.06 312.85H1245.82V319.8H50.06V312.85Z" fill="#000000"/>
+<path id="Slat 9" d="M50.06 350.39H1245.82V357.34H50.06V350.39Z" fill="#000000"/>
+<path id="Slat 10" d="M50.06 387.93H1245.82V394.88H50.06V387.93Z" fill="#000000"/>
+<path id="Slat 11" d="M50.06 425.47H1245.82V432.42H50.06V425.47Z" fill="#000000"/>
+<path id="Slat 12" d="M50.06 463.01H1245.82V469.96H50.06V463.01Z" fill="#000000"/>
+<path id="Slat 13" d="M50.06 500.55H1245.82V507.51H50.06V500.55Z" fill="#000000"/>
+<path id="Slat 14" d="M50.06 538.1H1245.82V545.05H50.06V538.1Z" fill="#000000"/>
+<path id="Slat 15" d="M50.06 575.64H1245.82V582.59H50.06V575.64Z" fill="#000000"/>
+<path id="Slat 16" d="M50.06 613.18H1245.82V620.13H50.06V613.18Z" fill="#000000"/>
+<path id="Slat 17" d="M50.06 650.72H1245.82V657.67H50.06V650.72Z" fill="#000000"/>
+<path id="Slat 18" d="M50.06 688.26H1245.82V695.21H50.06V688.26Z" fill="#000000"/>
+<path id="Bottom bar" d="M50.06 725.8H1245.82V761.95H50.06V725.8Z" fill="#000000"/>
+<path id="Handle" d="M583.98 761.95H711.9V778.64H583.98V761.95Z" fill="#000000"/>
+</g>
+<text id="Headline" x="29.5" y="1025.5" font-family="Uthan-SemiBold, Uthan" font-weight="600" font-size="233.59" fill="#000000">শুভ উদ্বোধন</text>
+<text id="Date" x="48" y="1206.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="69.52" fill="#000000">১ জানুয়ারি</text>
+<text id="Time" x="46.7" y="1281.3" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">শুক্রবার, সকাল ১০টা</text>
+<text id="Shop" x="658.2" y="1206.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="50.06" fill="#000000">মায়ের দোয়া স্টোর</text>
+<text id="What" x="657.7" y="1281.3" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">চাল, ডাল, তেল, মসলা</text>
+<text id="What 2" x="657.7" y="1342.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">স্টেশন রোড, সিলেট</text>
+<g id="Phone">
+<text id="Phone number" x="44.2" y="1518.3" font-family="Uthan-SemiBold, Uthan" font-weight="600" font-size="161.96" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

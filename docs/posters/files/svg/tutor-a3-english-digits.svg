@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>পড়াতে চাই</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<g id="Page">
+<path id="Ruled line" d="M36 116L806 116" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 2" d="M36 176L806 176" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 3" d="M36 236L806 236" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 4" d="M36 296L806 296" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 5" d="M36 356L806 356" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 6" d="M36 416L806 416" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 7" d="M36 476L806 476" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 8" d="M36 536L806 536" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 9" d="M36 596L806 596" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 10" d="M36 656L806 656" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 11" d="M36 716L806 716" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 12" d="M36 776L806 776" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 13" d="M36 836L806 836" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 14" d="M36 896L806 896" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 15" d="M36 956L806 956" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Ruled line 16" d="M36 1016L806 1016" fill="none" stroke="#000000" stroke-width="1.6"/>
+<path id="Margin line" d="M118 36L118 1016" fill="none" stroke="#000000" stroke-width="2.6"/>
+</g>
+<text id="Headline 1" x="150" y="296" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="236.00" fill="#000000">পড়াতে</text>
+<text id="Headline 2" x="150" y="536" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="236.00" fill="#000000">চাই</text>
+<text id="Line" x="150" y="646" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="38.00" fill="#000000">গণিত ও বিজ্ঞান, ষষ্ঠ থেকে দশম</text>
+<text id="Line 2" x="150" y="706" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="38.00" fill="#000000">বাসায় গিয়ে, সপ্তাহে তিন দিন</text>
+<text id="Line 3" x="150" y="766" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="38.00" fill="#000000">নাম পদবি</text>
+<text id="Line 4" x="150" y="826" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="38.00" fill="#000000">পদার্থবিজ্ঞান, ঢাকা বিশ্ববিদ্যালয়</text>
+<g id="Phone">
+<text id="Phone number" x="146.3" y="947" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="97.75" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<text id="প্রকাশক, স্থান" x="150" y="1009" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<text id="মুদ্রণ, স্থান" x="386.2" y="1009" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<text id="তুলে নেব" x="622.3" y="1009" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+</g>
+<g id="Strips">
+<path id="Tear line" d="M0 1025L842 1025" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number" x="38.7" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 38.7 1173.8)">01700 000000</text>
+<text id="Strip label" x="65.7" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 65.7 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here" d="M84.2 1025L84.2 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 2" x="122.9" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 122.9 1173.8)">01700 000000</text>
+<text id="Strip label 2" x="149.9" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 149.9 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 2" d="M168.4 1025L168.4 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 3" x="207.1" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 207.1 1173.8)">01700 000000</text>
+<text id="Strip label 3" x="234.1" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 234.1 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 3" d="M252.6 1025L252.6 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 4" x="291.3" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 291.3 1173.8)">01700 000000</text>
+<text id="Strip label 4" x="318.3" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 318.3 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 4" d="M336.8 1025L336.8 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 5" x="375.5" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 375.5 1173.8)">01700 000000</text>
+<text id="Strip label 5" x="402.5" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 402.5 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 5" d="M421 1025L421 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 6" x="459.7" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 459.7 1173.8)">01700 000000</text>
+<text id="Strip label 6" x="486.7" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 486.7 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 6" d="M505.2 1025L505.2 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 7" x="543.9" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 543.9 1173.8)">01700 000000</text>
+<text id="Strip label 7" x="570.9" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 570.9 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 7" d="M589.4 1025L589.4 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 8" x="628.1" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 628.1 1173.8)">01700 000000</text>
+<text id="Strip label 8" x="655.1" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 655.1 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 8" d="M673.6 1025L673.6 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 9" x="712.3" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 712.3 1173.8)">01700 000000</text>
+<text id="Strip label 9" x="739.3" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 739.3 1173)">গণিত ও বিজ্ঞান</text>
+<path id="Cut here 9" d="M757.8 1025L757.8 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 10" x="796.5" y="1173.8" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="20.10" fill="#000000" transform="rotate(-90 796.5 1173.8)">01700 000000</text>
+<text id="Strip label 10" x="823.5" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 823.5 1173)">গণিত ও বিজ্ঞান</text>
+</g>
+</svg>

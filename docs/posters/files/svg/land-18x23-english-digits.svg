@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>জমি বিক্রি</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="53" y="336" font-family="Janala-Bold, Janala" font-weight="700" font-size="299.02" fill="#000000">জমি বিক্রি</text>
+<g id="Land">
+<path id="Earth" d="M200.22 724.14 647.94 949.25V1223.02C571.19 1199.94 532.81 1146.27 456.06 1135.98C366.52 1123.19 276.97 1064.37 200.22 992.77V724.14Z" fill="#000000"/>
+<path id="Earth 2" d="M1095.66 724.14 647.94 949.25V1223.02C737.48 1210.23 788.65 1143.77 865.4 1128.33C942.15 1115.54 1031.7 1056.73 1095.66 992.77V724.14Z" fill="#000000"/>
+<path id="White line" d="M647.94 949.25V1223.02" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+<path id="Field" d="M200.22 724.14 647.94 499.02 1095.66 724.14 647.94 949.25 200.22 724.14Z" fill="#FFFFFF"/>
+<path id="Field 2" d="M200.22 724.14 647.94 499.02 1095.66 724.14 647.94 949.25 200.22 724.14Z" fill="none" stroke="#000000" stroke-width="15.4" stroke-linecap="round"/>
+<path id="Layer" d="M264.18 852.05C366.52 890.43 494.44 967.18 596.77 1026" fill="none" stroke="#FFFFFF" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Layer 2" d="M264.18 923.66C340.93 954.39 404.89 1005.56 494.44 1036.29" fill="none" stroke="#FFFFFF" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Layer 3" d="M1031.7 852.05C929.36 890.43 801.44 967.18 699.11 1026" fill="none" stroke="#FFFFFF" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Layer 4" d="M1031.7 928.81C954.95 962.04 852.61 1018.35 737.48 1102.75" fill="none" stroke="#FFFFFF" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Stone" d="M376.81 969.68C376.81 963.43 383.62 958.42 392.1 958.42C400.58 958.42 407.4 963.43 407.4 969.68C407.4 976.08 400.58 981.09 392.1 981.09C383.62 981.09 376.81 976.08 376.81 969.68Z" fill="#FFFFFF"/>
+<path id="Stone 2" d="M513.62 1082.31C513.62 1074.52 522.24 1068.13 532.81 1068.13C543.38 1068.13 552 1074.52 552 1082.31C552 1090.1 543.38 1096.49 532.81 1096.49C522.24 1096.49 513.62 1090.1 513.62 1082.31Z" fill="#FFFFFF"/>
+<path id="Stone 3" d="M873.05 992.77C873.05 985.4 881.11 979.56 890.99 979.56C900.86 979.56 908.92 985.4 908.92 992.77C908.92 1000.14 900.86 1005.97 890.99 1005.97C881.11 1005.97 873.05 1000.14 873.05 992.77Z" fill="#FFFFFF"/>
+<path id="Stone 4" d="M775.86 1115.54C775.86 1110.4 781.56 1106.09 788.65 1106.09C795.74 1106.09 801.44 1110.4 801.44 1115.54C801.44 1120.82 795.74 1125 788.65 1125C781.56 1125 775.86 1120.82 775.86 1115.54Z" fill="#FFFFFF"/>
+<path id="Stone 5" d="M305.06 877.64C305.06 873.47 309.65 870.13 315.35 870.13C321.05 870.13 325.64 873.47 325.64 877.64C325.64 881.81 321.05 885.15 315.35 885.15C309.65 885.15 305.06 881.81 305.06 877.64Z" fill="#FFFFFF"/>
+<path id="Grass" d="M362.62 724.14 354.98 693.41M379.31 724.14V683.26M395.99 724.14 403.64 693.41" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 2" d="M464.96 678.11 457.31 647.38M481.64 678.11V637.09M498.33 678.11 505.98 647.38" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 3" d="M477.75 775.3 470.1 744.57M494.44 775.3V734.42M511.12 775.3 518.77 744.57" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 4" d="M580.09 839.26 572.44 808.53M596.77 839.26V798.38M613.46 839.26 621.1 808.53" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 5" d="M682.42 583.42 674.77 552.7M699.11 583.42V542.55M715.79 583.42 723.44 552.7" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 6" d="M823.13 685.76 815.49 655.03M839.82 685.76V644.88M856.5 685.76 864.15 655.03" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 7" d="M899.89 736.93 892.24 706.2M916.57 736.93V696.05M933.26 736.93 940.9 706.2" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 8" d="M708.01 864.85 700.36 834.12M724.69 864.85V823.97M741.38 864.85 749.02 834.12" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 9" d="M797.55 800.89 789.9 770.16M814.23 800.89V760.01M830.92 800.89 838.57 770.16" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Grass 10" d="M580.09 583.42 572.44 552.7M596.77 583.42V542.55M613.46 583.42 621.1 552.7" fill="none" stroke="#000000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Post" d="M673.52 749.72V422.27" fill="none" stroke="#000000" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M673.52 399.19H967.74L919.07 468.3L967.74 537.4H673.52V399.19Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="17.9" stroke-linejoin="round"/>
+<path id="Flag" d="M673.52 399.19H967.74L919.07 468.3L967.74 537.4H673.52V399.19Z" fill="#000000"/>
+<text id="Size" x="798.9" y="496.4" font-family="Janala-Bold, Janala" font-weight="700" font-size="74.19" fill="#FFFFFF" text-anchor="middle">৫ কাঠা</text>
+</g>
+<text id="Price" x="50.1" y="1298.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">কাঠা ১২ লাখ টাকা</text>
+<text id="Price 2" x="50.1" y="1368.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">দক্ষিণমুখী</text>
+<text id="Terms" x="657.7" y="1298.7" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">২০ ফুট রাস্তা, কাগজপত্র আছে</text>
+<text id="Terms 2" x="657.7" y="1368.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">ব্যাংক কলোনি, সাভার</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

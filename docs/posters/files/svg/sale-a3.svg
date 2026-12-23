@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>অর্ধেক দাম</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="38" y="245.3" font-family="Bera-Bold, Bera" font-weight="700" font-size="201.89" fill="#000000">অর্ধেক দাম</text>
+<g id="Price">
+<path id="Price 2" d="M36 301.3214472994232H399L375 655.3214472994232H36Z" fill="#000000"/>
+<path id="Price 3" d="M443 301.3214472994232H806V655.3214472994232H467Z" fill="#000000"/>
+<text id="Number" x="50.8" y="575.2" font-family="Bera-Bold, Bera" font-weight="700" font-size="276.79" fill="#FFFFFF">৫০</text>
+<text id="Number 2" x="526.9" y="618.3" font-family="Bera-Bold, Bera" font-weight="700" font-size="400.00" fill="#FFFFFF">%</text>
+<path id="Rim" d="M402.2 706 457.8 401.4C462.7 387.6 471.6 389 471.4 401.7L436.9 711.5L402.2 706Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+<path id="Blade" d="M402.2 706 457.8 401.4C462.7 387.6 471.6 389 471.4 401.7L436.9 711.5L402.2 706Z" fill="#000000"/>
+<path id="Rim 2" d="M437.4 697 400 691.1 336.1 795.8 363.5 818.4 437.4 697Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+<path id="Blade 2" d="M437.4 697 400 691.1 336.1 795.8 363.5 818.4 437.4 697Z" fill="#000000"/>
+<path id="Ring" d="M270.2 843.7C275.3 811.3 299.4 788.2 323.9 792C348.5 795.9 364.2 825.4 359.1 857.8C353.9 890.2 329.9 913.3 305.3 909.4C280.8 905.5 265 876.1 270.2 843.7Z" fill="none" stroke="#000000" stroke-width="24.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 3" d="M439.8 706 384.2 401.4C379.3 387.6 370.4 389 370.6 401.7L405.1 711.5L439.8 706Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+<path id="Blade 3" d="M439.8 706 384.2 401.4C379.3 387.6 370.4 389 370.6 401.7L405.1 711.5L439.8 706Z" fill="#000000"/>
+<path id="Rim 4" d="M404.6 697 442 691.1 505.9 795.8 478.5 818.4 404.6 697Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+<path id="Blade 4" d="M404.6 697 442 691.1 505.9 795.8 478.5 818.4 404.6 697Z" fill="#000000"/>
+<path id="Ring 2" d="M571.8 843.7C566.7 811.3 542.6 788.2 518.1 792C493.5 795.9 477.8 825.4 482.9 857.8C488.1 890.2 512.1 913.3 536.7 909.4C561.2 905.5 577 876.1 571.8 843.7Z" fill="none" stroke="#000000" stroke-width="24.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Screw" d="M413 685.3A8 8 0 1 1 429 685.3A8 8 0 1 1 413 685.3Z" fill="#FFFFFF"/>
+</g>
+<text id="What" x="36" y="814" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="44.00" fill="#000000">সব শীতের</text>
+<text id="What 2" x="36" y="870" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="44.00" fill="#000000">কাপড়ে</text>
+<text id="When" x="36" y="928" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">১ থেকে ৭</text>
+<text id="When 2" x="36" y="970" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">জানুয়ারি</text>
+<text id="Shop" x="599" y="814" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="44.00" fill="#000000">রঙিন</text>
+<text id="Shop 2" x="599" y="870" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="44.00" fill="#000000">বস্ত্রালয়</text>
+<text id="Address" x="599" y="928" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">নিউমার্কেট</text>
+<text id="Address 2" x="599" y="970" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">খুলনা</text>
+<g id="Phone">
+<text id="Phone number" x="32.7" y="1092" font-family="Bera-Bold, Bera" font-weight="700" font-size="128.57" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

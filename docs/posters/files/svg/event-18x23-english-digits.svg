@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>বাউল গান</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<g id="Ektara">
+<path id="Black" d="M663.23 50.06H1245.82V1390.43H663.23V50.06Z" fill="#000000"/>
+<path id="Sound" d="M748.75 1232.48C802.3 1288.93 876.71 1320.91 954.53 1320.91C1032.35 1320.91 1106.75 1288.93 1160.31 1232.48" fill="none" stroke="#FFFFFF" stroke-width="27.8"/>
+<path id="Sound 2" d="M748.75 1310.48C870.59 1402.25 1038.47 1402.25 1160.31 1310.48" fill="none" stroke="#FFFFFF" stroke-width="27.8"/>
+<path id="Sound 3" d="M748.75 1380.83C875.44 1456.73 1033.62 1456.73 1160.31 1380.83" fill="none" stroke="#FFFFFF" stroke-width="27.8"/>
+<path id="Neck" d="M771.97 941.04C780.17 668.52 891.82 423.25 927.28 109.84H981.78C1017.24 423.25 1128.89 668.52 1137.09 941.04H1088.01C1079.95 682.14 987.2 464.12 954.53 259.73C921.85 464.12 829.11 682.14 821.05 941.04H771.97Z" fill="#FFFFFF"/>
+<path id="String" d="M954.53 123.47V913.79" fill="none" stroke="#FFFFFF" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Peg" d="M869.99 142.52H1039.07C1048.1 142.52 1055.34 149.89 1055.34 158.93C1055.34 167.96 1048.1 175.19 1039.07 175.19H869.99C860.95 175.19 853.72 167.96 853.72 158.93C853.72 149.89 860.95 142.52 869.99 142.52Z" fill="#FFFFFF"/>
+<path id="Peg 2" d="M1026.69 158.93C1026.69 143.08 1039.62 130.28 1055.34 130.28C1071.19 130.28 1083.98 143.08 1083.98 158.93C1083.98 174.64 1071.19 187.57 1055.34 187.57C1039.62 187.57 1026.69 174.64 1026.69 158.93Z" fill="#FFFFFF"/>
+<path id="Gourd" d="M750.14 905.59H1158.92C1194.38 1090.93 1085.37 1224.41 954.53 1224.41C823.69 1224.41 714.68 1090.93 750.14 905.59Z" fill="#FFFFFF"/>
+<path id="Black line" d="M746.1 954.67H1162.95" fill="none" stroke="#000000" stroke-width="12.3" stroke-linejoin="round"/>
+<path id="Sun" d="M987.2 1078.28 1058.12 1086.9V1062.29L987.2 1070.91V1078.28ZM980.95 1094.13 1038.09 1136.95 1050.33 1115.68 984.7 1087.73 980.95 1094.13ZM967.74 1104.7 995.69 1170.32 1016.96 1158.09 973.99 1101.08 967.74 1104.7ZM950.91 1107.34 942.29 1178.11H966.76L958.14 1107.34H950.91ZM935.06 1101.08 892.1 1158.09 913.37 1170.32 941.32 1104.7 935.06 1101.08ZM924.36 1087.73 858.73 1115.68 870.96 1136.95 928.11 1094.13 924.36 1087.73ZM921.85 1070.91 850.94 1062.29V1086.9L921.85 1078.28V1070.91ZM928.11 1055.06 870.96 1012.23 858.73 1033.37 924.36 1061.31 928.11 1055.06ZM941.32 1044.49 913.37 978.72 892.1 991.1 935.06 1048.1 941.32 1044.49ZM958.14 1041.85 966.76 971.08H942.29L950.91 1041.85H958.14ZM973.99 1048.1 1016.96 991.1 995.69 978.72 967.74 1044.49 973.99 1048.1ZM984.7 1061.31 1050.33 1033.37 1038.09 1012.23 980.95 1055.06 984.7 1061.31Z" fill="#000000"/>
+<path id="Black 2" d="M936.87 1074.52C936.87 1064.79 944.8 1056.86 954.53 1056.86C964.26 1056.86 972.19 1064.79 972.19 1074.52C972.19 1084.39 964.26 1092.32 954.53 1092.32C944.8 1092.32 936.87 1084.39 936.87 1074.52Z" fill="#000000"/>
+</g>
+<text id="Headline" x="52.1" y="290" font-family="Dalan-Black, Dalan" font-weight="900" font-size="227.22" fill="#000000">বাউল</text>
+<text id="Headline 2" x="41" y="615.4" font-family="Dalan-Black, Dalan" font-weight="900" font-size="347.61" fill="#000000">গান</text>
+<text id="Day" x="38.9" y="973.3" font-family="Dalan-Black, Dalan" font-weight="900" font-size="386.54" fill="#000000">১২</text>
+<text id="Month" x="48.3" y="1067.8" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="58.40" fill="#000000">ফেব্রুয়ারি, শুক্রবার</text>
+<text id="Place" x="50.1" y="1154.1" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">সন্ধ্যা ৬টা থেকে রাত ১০টা</text>
+<text id="Place 2" x="50.1" y="1223.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">শিল্পকলা একাডেমি মাঠ</text>
+<text id="Place 3" x="50.1" y="1293.1" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">কুষ্টিয়া। সবার জন্য খোলা</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

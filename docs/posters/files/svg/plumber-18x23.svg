@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>পানির মিস্ত্রি</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="34.8" y="336.4" font-family="Britto-Bold, Britto" font-weight="700" font-size="299.62" fill="#000000">পানির মিস্ত্রি</text>
+<g id="Pipe">
+<path id="Pipe 2" d="M117.77 668.1H353.59C599.83 668.1 845.94 792.54 820.07 961.06C796.72 1111.37 457.17 1111.37 433.95 961.06C410.59 800.33 651.55 668.1 845.94 668.1H991.1" fill="none" stroke="#000000" stroke-width="95.9" stroke-linejoin="round"/>
+<path id="Rim" d="M490.96 823.69C573.83 725.11 711.2 668.1 845.94 668.1" fill="none" stroke="#FFFFFF" stroke-width="124.4" stroke-linejoin="round"/>
+<path id="Pipe 3" d="M490.96 823.69C573.83 725.11 711.2 668.1 845.94 668.1" fill="none" stroke="#000000" stroke-width="95.9" stroke-linejoin="round"/>
+<path id="Pipe 4" d="M459.81 872.91C475.39 844.41 490.96 823.69 506.53 805.48M833.01 668.1H871.94" fill="none" stroke="#000000" stroke-width="95.9" stroke-linejoin="round"/>
+<path id="Shine" d="M490.96 1020.57C547.97 1067.29 703.42 1067.29 760.43 1015.43" fill="none" stroke="#FFFFFF" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 2" d="M125.42 600.8H156.56C160.87 600.8 164.35 604.28 164.35 608.59V727.75C164.35 732.06 160.87 735.54 156.56 735.54H125.42C121.25 735.54 117.77 732.06 117.77 727.75V608.59C117.77 604.28 121.25 600.8 125.42 600.8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.6" stroke-linejoin="round"/>
+<path id="Collar" d="M125.42 600.8H156.56C160.87 600.8 164.35 604.28 164.35 608.59V727.75C164.35 732.06 160.87 735.54 156.56 735.54H125.42C121.25 735.54 117.77 732.06 117.77 727.75V608.59C117.77 604.28 121.25 600.8 125.42 600.8Z" fill="#000000"/>
+<path id="Rim 3" d="M293.94 600.8H325.08C329.39 600.8 332.87 604.28 332.87 608.59V727.75C332.87 732.06 329.39 735.54 325.08 735.54H293.94C289.63 735.54 286.15 732.06 286.15 727.75V608.59C286.15 604.28 289.63 600.8 293.94 600.8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.6" stroke-linejoin="round"/>
+<path id="Collar 2" d="M293.94 600.8H325.08C329.39 600.8 332.87 604.28 332.87 608.59V727.75C332.87 732.06 329.39 735.54 325.08 735.54H293.94C289.63 735.54 286.15 732.06 286.15 727.75V608.59C286.15 604.28 289.63 600.8 293.94 600.8Z" fill="#000000"/>
+<path id="Rim 4" d="M975.52 603.31H1081.89C1149.19 603.31 1175.19 647.38 1175.19 709.67V787.4H1066.32V732.89C1066.32 719.96 1058.53 714.82 1045.6 714.82H975.52V603.31Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.6" stroke-linejoin="round"/>
+<path id="Tap" d="M975.52 603.31H1081.89C1149.19 603.31 1175.19 647.38 1175.19 709.67V787.4H1066.32V732.89C1066.32 719.96 1058.53 714.82 1045.6 714.82H975.52V603.31Z" fill="#000000"/>
+<path id="Black" d="M1011.81 538.51H1053.39V608.59H1011.81V538.51Z" fill="#000000"/>
+<path id="Handle" d="M966.49 499.72H1098.72C1110.81 499.72 1120.69 509.59 1120.69 521.69C1120.69 533.92 1110.81 543.8 1098.72 543.8H966.49C954.39 543.8 944.52 533.92 944.52 521.69C944.52 509.59 954.39 499.72 966.49 499.72Z" fill="#000000"/>
+<path id="Drop" d="M1120.69 844.41C1154.47 901.41 1169.91 924.77 1169.91 953.28C1169.91 980.39 1147.94 1002.5 1120.69 1002.5C1093.57 1002.5 1071.46 980.39 1071.46 953.28C1071.46 924.77 1087.04 901.41 1120.69 844.41Z" fill="#000000"/>
+</g>
+<text id="Work" x="50.1" y="1181.9" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="58.40" fill="#000000">কল, পাইপ, মোটর</text>
+<text id="Work 2" x="50.1" y="1259.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="58.40" fill="#000000">গিজার, কমোড</text>
+<text id="Tank" x="50.5" y="1343.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">ট্যাংক পরিষ্কারও করি</text>
+<text id="Terms" x="685.5" y="1181.9" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">এক ঘণ্টায় আসি</text>
+<text id="Terms 2" x="685.5" y="1262.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">শুক্রবারও খোলা</text>
+<text id="Terms 3" x="685.5" y="1343.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">খালিশপুর, খুলনা</text>
+<g id="Phone">
+<text id="Phone number" x="45.2" y="1518.3" font-family="Britto-Bold, Britto" font-weight="700" font-size="152.89" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

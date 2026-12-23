@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>বিদ্যুৎ মিস্ত্রি</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="52.5" y="303.6" font-family="Jontro-Bold, Jontro" font-weight="700" font-size="248.39" fill="#000000">বিদ্যুৎ মিস্ত্রি</text>
+<g id="Live wire">
+<path id="Tail" d="M402.11 1062.84C313.12 1068.13 293.52 1098.44 249.03 1059.23" fill="none" stroke="#000000" stroke-width="55.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Bare copper" d="M245.55 1062.84 211.62 1034.34M241.93 1071.74 197.44 1064.65M250.83 1053.94 231.23 1011.26" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M375.42 1043.24C375.42 1020.71 494.99 1002.36 642.38 1002.36C789.76 1002.36 909.34 1020.71 909.34 1043.24C909.34 1065.9 789.76 1084.26 642.38 1084.26C494.99 1084.26 375.42 1065.9 375.42 1043.24Z" fill="none" stroke="#FFFFFF" stroke-width="78.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Coil" d="M375.42 1043.24C375.42 1020.71 494.99 1002.36 642.38 1002.36C789.76 1002.36 909.34 1020.71 909.34 1043.24C909.34 1065.9 789.76 1084.26 642.38 1084.26C494.99 1084.26 375.42 1065.9 375.42 1043.24Z" fill="none" stroke="#000000" stroke-width="62.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Braid" d="M375.42 1043.24C375.42 1020.71 494.99 1002.36 642.38 1002.36C789.76 1002.36 909.34 1020.71 909.34 1043.24C909.34 1065.9 789.76 1084.26 642.38 1084.26C494.99 1084.26 375.42 1065.9 375.42 1043.24Z" fill="none" stroke="#FFFFFF" stroke-width="15.1" stroke-dasharray="14.18 17.8" stroke-linejoin="round"/>
+<path id="Rim 2" d="M418.1 968.57C418.1 947.85 518.49 931.17 642.38 931.17C766.26 931.17 866.65 947.85 866.65 968.57C866.65 989.15 766.26 1005.84 642.38 1005.84C518.49 1005.84 418.1 989.15 418.1 968.57Z" fill="none" stroke="#FFFFFF" stroke-width="78.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Coil 2" d="M418.1 968.57C418.1 947.85 518.49 931.17 642.38 931.17C766.26 931.17 866.65 947.85 866.65 968.57C866.65 989.15 766.26 1005.84 642.38 1005.84C518.49 1005.84 418.1 989.15 418.1 968.57Z" fill="none" stroke="#000000" stroke-width="62.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Braid 2" d="M418.1 968.57C418.1 947.85 518.49 931.17 642.38 931.17C766.26 931.17 866.65 947.85 866.65 968.57C866.65 989.15 766.26 1005.84 642.38 1005.84C518.49 1005.84 418.1 989.15 418.1 968.57Z" fill="none" stroke="#FFFFFF" stroke-width="15.1" stroke-dasharray="14.18 17.8" stroke-linejoin="round"/>
+<path id="Rim 3" d="M464.4 899.05C464.4 880.42 544.07 865.26 642.38 865.26C740.68 865.26 820.35 880.42 820.35 899.05C820.35 917.82 740.68 932.98 642.38 932.98C544.07 932.98 464.4 917.82 464.4 899.05Z" fill="none" stroke="#FFFFFF" stroke-width="78.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Coil 3" d="M464.4 899.05C464.4 880.42 544.07 865.26 642.38 865.26C740.68 865.26 820.35 880.42 820.35 899.05C820.35 917.82 740.68 932.98 642.38 932.98C544.07 932.98 464.4 917.82 464.4 899.05Z" fill="none" stroke="#000000" stroke-width="62.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Braid 3" d="M464.4 899.05C464.4 880.42 544.07 865.26 642.38 865.26C740.68 865.26 820.35 880.42 820.35 899.05C820.35 917.82 740.68 932.98 642.38 932.98C544.07 932.98 464.4 917.82 464.4 899.05Z" fill="none" stroke="#FFFFFF" stroke-width="15.1" stroke-dasharray="14.18 17.8" stroke-linejoin="round"/>
+<path id="Rim 4" d="M468.02 886.68C508.9 795.88 775.86 804.78 788.37 721.08C798.94 635.7 526.69 653.5 535.59 555.62C542.68 489.71 606.78 475.53 669.07 480.81" fill="none" stroke="#FFFFFF" stroke-width="78.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Neck" d="M468.02 886.68C508.9 795.88 775.86 804.78 788.37 721.08C798.94 635.7 526.69 653.5 535.59 555.62C542.68 489.71 606.78 475.53 669.07 480.81" fill="none" stroke="#000000" stroke-width="62.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Braid 4" d="M468.02 886.68C508.9 795.88 775.86 804.78 788.37 721.08C798.94 635.7 526.69 653.5 535.59 555.62C542.68 489.71 606.78 475.53 669.07 480.81" fill="none" stroke="#FFFFFF" stroke-width="15.1" stroke-dasharray="14.18 17.8" stroke-linejoin="round"/>
+<path id="Rim 5" d="M667.96 437.01 678.67 438.26C683.4 438.82 686.87 443.27 686.18 448L677.83 516.96C677.14 521.69 672.83 525.03 668.1 524.47L657.26 523.22C652.53 522.52 649.19 518.21 649.75 513.49L658.23 444.52C658.78 439.79 663.1 436.32 667.96 437.01Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.2" stroke-linejoin="round"/>
+<path id="Collar" d="M667.96 437.01 678.67 438.26C683.4 438.82 686.87 443.27 686.18 448L677.83 516.96C677.14 521.69 672.83 525.03 668.1 524.47L657.26 523.22C652.53 522.52 649.19 518.21 649.75 513.49L658.23 444.52C658.78 439.79 663.1 436.32 667.96 437.01Z" fill="#000000"/>
+<path id="Collar 2" d="M702.44 441.18 708.84 442.02C712.46 442.43 714.96 445.63 714.54 449.25L705.5 522.52C705.09 526.14 701.89 528.64 698.27 528.22L691.74 527.39C688.26 526.97 685.62 523.77 686.18 520.16L695.08 446.88C695.63 443.27 698.83 440.77 702.44 441.18Z" fill="#000000"/>
+<path id="Rim 6" d="M724.41 439.51 774.05 445.63C793.38 448 800.05 411.57 828.14 415.04L910.04 425.19L889.32 593.3L807.42 583.15C779.47 579.67 781.84 542.82 762.37 540.46L712.87 534.34L724.41 439.51Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="15.2" stroke-linejoin="round"/>
+<path id="Plug" d="M724.41 439.51 774.05 445.63C793.38 448 800.05 411.57 828.14 415.04L910.04 425.19L889.32 593.3L807.42 583.15C779.47 579.67 781.84 542.82 762.37 540.46L712.87 534.34L724.41 439.51Z" fill="#000000"/>
+<path id="Plug 2" d="M928.25 418.66 934.78 419.35C939.51 420.05 942.85 424.36 942.29 429.09L921.71 597.19C921.16 601.92 916.71 605.39 911.98 604.7L905.59 604C900.72 603.45 897.38 599 897.94 594.27L918.66 426.17C919.21 421.44 923.52 418.1 928.25 418.66Z" fill="#000000"/>
+<path id="Pin" d="M960.37 459.81 1050.89 470.94C1058.12 471.77 1063.12 478.31 1062.29 485.4L1062.15 486.51C1061.31 493.6 1054.78 498.75 1047.69 497.77L957.17 486.65C949.94 485.82 944.94 479.28 945.77 472.19L945.91 471.08C946.74 463.99 953.28 458.84 960.37 459.81Z" fill="#000000"/>
+<path id="Pin 2" d="M949.8 546.02 1040.32 557.14C1047.55 557.98 1052.55 564.51 1051.72 571.61L1051.58 572.72C1050.75 579.81 1044.21 584.95 1036.98 583.98L946.6 572.86C939.37 572.02 934.37 565.49 935.2 558.4L935.34 557.28C936.18 550.19 942.71 545.05 949.8 546.02Z" fill="#000000"/>
+<path id="Grip" d="M836.06 457.59 885.56 463.71M825.36 543.8 875 549.91" fill="none" stroke="#FFFFFF" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Work" x="50.1" y="1165.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="48.66" fill="#000000">লাইন, সুইচ, ফ্যান</text>
+<text id="Work 2" x="50.1" y="1226.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="48.66" fill="#000000">এসি, পানির মোটর</text>
+<text id="Terms" x="685.5" y="1165.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="43.10" fill="#000000">সকাল ৮টা থেকে রাত ৯টা</text>
+<text id="Terms 2" x="685.5" y="1226.4" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="43.10" fill="#000000">উত্তরা ও টঙ্গী</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1355.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1376.52H1245.82V1378.75H50.06V1376.52Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1412.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1415.46H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1412.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1415.46H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1412.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1415.46H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+<g id="Strips">
+<path id="Tear line" d="M0 1425.19H1295.88" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number" x="59.6" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 59.6 1632)">01700 000000</text>
+<text id="Strip label" x="101.1" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 101.1 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here" d="M129.59 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 2" x="189.2" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 189.2 1632)">01700 000000</text>
+<text id="Strip label 2" x="230.7" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 230.7 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 2" d="M259.18 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 3" x="318.8" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 318.8 1632)">01700 000000</text>
+<text id="Strip label 3" x="360.3" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 360.3 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 3" d="M388.76 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 4" x="448.4" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 448.4 1632)">01700 000000</text>
+<text id="Strip label 4" x="489.8" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 489.8 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 4" d="M518.35 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 5" x="578" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 578 1632)">01700 000000</text>
+<text id="Strip label 5" x="619.4" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 619.4 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 5" d="M647.94 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 6" x="707.5" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 707.5 1632)">01700 000000</text>
+<text id="Strip label 6" x="749" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 749 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 6" d="M777.53 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 7" x="837.1" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 837.1 1632)">01700 000000</text>
+<text id="Strip label 7" x="878.6" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 878.6 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 7" d="M907.12 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 8" x="966.7" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 966.7 1632)">01700 000000</text>
+<text id="Strip label 8" x="1008.2" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 1008.2 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 8" d="M1036.7 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 9" x="1096.3" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 1096.3 1632)">01700 000000</text>
+<text id="Strip label 9" x="1137.8" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 1137.8 1631)">বিদ্যুৎ মিস্ত্রি</text>
+<path id="Cut here 9" d="M1166.29 1425.19V1656" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="8.34 6.95"/>
+<text id="Strip number 10" x="1225.9" y="1632" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="27.94" fill="#000000" transform="rotate(-90 1225.9 1632)">01700 000000</text>
+<text id="Strip label 10" x="1267.4" y="1631" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="23.64" fill="#000000" transform="rotate(-90 1267.4 1631)">বিদ্যুৎ মিস্ত্রি</text>
+</g>
+</svg>

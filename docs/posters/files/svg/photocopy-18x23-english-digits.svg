@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ফটোকপি</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="53.2" y="342.9" font-family="Janala-Bold, Janala" font-weight="700" font-size="309.86" fill="#000000">ফটোকপি</text>
+<g id="Hand">
+<path id="Glass" d="M50.06 517.24H1245.82V1212.45H50.06V517.24Z" fill="#000000"/>
+<path id="Palm" d="M500.55 1212.45V1100.38C439.1 1038.93 412.4 972.19 413.79 886.82H854.28C860.95 985.54 834.26 1054.92 778.22 1105.67V1212.45H500.55Z" fill="#FFFFFF"/>
+<path id="Finger" d="M465.79 902.81 439.1 697.16" fill="none" stroke="#FFFFFF" stroke-width="104.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Finger 2" d="M578 892.1 567.29 603.72" fill="none" stroke="#FFFFFF" stroke-width="104.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Finger 3" d="M690.07 892.1V579.81" fill="none" stroke="#FFFFFF" stroke-width="104.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Finger 4" d="M802.28 902.81 818.27 659.9" fill="none" stroke="#FFFFFF" stroke-width="104.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Finger 5" d="M775.58 1057.56 975.8 881.39" fill="none" stroke="#FFFFFF" stroke-width="109.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Lines of the hand" d="M439.1 950.77C527.25 982.89 620.69 964.12 698.13 913.51M433.81 1017.52C540.6 1049.63 674.08 1022.94 772.8 937.43M794.21 977.47C716.77 1004.17 663.37 1078.97 674.08 1164.34" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Fingerprint" d="M432.84 738.32 429.92 717.18C428.25 705.36 446.74 702.72 448.41 714.54L451.33 735.81" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 2" d="M421.02 739.99 417.96 718.85C414.07 691.18 456.34 685.2 460.37 712.87L463.29 734.15" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 3" d="M409.06 741.65 406.14 720.52C400.17 678.25 466.21 668.94 472.19 711.2L475.11 732.48" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 4" d="M558.67 644.19 557.98 622.77C557.56 610.82 576.19 610.12 576.61 622.08L577.44 643.49" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 5" d="M546.72 644.6 545.88 623.19C544.91 595.24 587.59 593.71 588.71 621.66L589.4 643.07" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 6" d="M534.76 645.02 533.92 623.61C532.39 580.92 599.14 578.56 600.66 621.24L601.36 642.66" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 7" d="M680.75 619.85V598.44C680.75 586.48 699.39 586.48 699.39 598.44V619.85" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 8" d="M668.8 619.85V598.44C668.8 570.35 711.48 570.35 711.48 598.44V619.85" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 9" d="M656.7 619.85V598.44C656.7 555.75 723.44 555.75 723.44 598.44V619.85" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 10" d="M806.03 699.25 807.56 677.83C808.39 665.88 827.03 667.13 826.19 679.22L824.8 700.5" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 11" d="M794.07 698.41 795.6 677C797.55 649.05 840.1 652.11 838.15 680.06L836.76 701.33" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 12" d="M782.12 697.44 783.65 676.17C786.57 633.62 853.17 638.21 850.25 680.89L848.72 702.17" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 13" d="M940.21 899.47 956.2 885.15C965.1 877.08 977.61 890.99 968.71 899.05L952.72 913.37" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 14" d="M932.28 890.57 948.13 876.25C968.99 857.48 997.49 889.18 976.64 907.95L960.79 922.27" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+<path id="Fingerprint 15" d="M924.22 881.53 940.07 867.35C971.77 838.71 1016.4 888.34 984.7 916.85L968.85 931.17" fill="none" stroke="#000000" stroke-width="5.3" stroke-linejoin="round"/>
+</g>
+<text id="Price" x="50.1" y="1301.4" font-family="Janala-Bold, Janala" font-weight="700" font-size="86.21" fill="#000000">৩ ৳</text>
+<text id="Unit" x="47.8" y="1362.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">প্রতি পাতা</text>
+<text id="Work" x="657.7" y="1295.9" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">প্রিন্ট, স্ক্যান, বাঁধাই</text>
+<text id="Work 2" x="657.7" y="1362.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">কলেজ গেটের পাশে</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

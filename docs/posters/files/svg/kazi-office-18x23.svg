@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>কাজী অফিস</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="52.3" y="288.2" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="224.39" fill="#000000">কাজী অফিস</text>
+<g id="Pen">
+<path id="Nib" d="M378.2 1176.3C418.8 1030.59 363.18 877.78 460.09 755.56C510.15 694.1 556.73 676.44 589.4 640.85L795.6 779.89C774.75 823.55 775.86 873.33 737.62 942.71C660.59 1078.28 498.05 1084.12 378.2 1176.3Z" fill="#000000"/>
+<path id="Slit" d="M387.51 1162.4 529.34 952.3" fill="none" stroke="#FFFFFF" stroke-width="9.6" stroke-linejoin="round"/>
+<path id="Heart" d="M521.27 964.12C494.44 888.34 493.46 847.33 527.39 826.89C558.54 810.48 589.68 837.18 582.87 872.91C613.46 853.17 649.75 871.94 646.27 907.12C640.15 946.19 601.64 960.65 521.27 964.12Z" fill="#FFFFFF"/>
+<path id="Rim" d="M601.5 605.81 823.55 755.56C828 758.48 829.11 764.46 826.19 768.77L811.45 790.6C808.53 795.05 802.56 796.16 798.11 793.24L576.05 643.35C571.74 640.43 570.49 634.45 573.55 630.14L588.15 608.31C591.21 604 597.05 602.75 601.5 605.81Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14.3" stroke-linejoin="round"/>
+<path id="Ring" d="M601.5 605.81 823.55 755.56C828 758.48 829.11 764.46 826.19 768.77L811.45 790.6C808.53 795.05 802.56 796.16 798.11 793.24L576.05 643.35C571.74 640.43 570.49 634.45 573.55 630.14L588.15 608.31C591.21 604 597.05 602.75 601.5 605.81Z" fill="#000000"/>
+<path id="Pen 2" d="M614.85 603.17 820.91 742.21 933.53 541.15 759.03 423.52 614.85 603.17Z" fill="#000000"/>
+<path id="Shine" d="M782.81 687.71 873.88 535.59" fill="none" stroke="#FFFFFF" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Shine 2" d="M554.5 718.3C491.79 776.97 463.57 844.41 458.01 904.06" fill="none" stroke="#FFFFFF" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Signature" d="M378.2 1176.3C467.18 1098.44 508.9 1223.58 592.32 1154.06C675.75 1084.53 703.56 1212.45 800.89 1148.49C898.22 1084.53 953.83 1184.64 1245.82 1165.18" fill="none" stroke="#000000" stroke-width="9.7" stroke-linecap="round"/>
+</g>
+<text id="Work" x="50.1" y="1282" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">বিয়ে নিবন্ধন</text>
+<text id="Work 2" x="50.1" y="1351.5" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">কাবিননামার নকল</text>
+<text id="Address" x="657.7" y="1282" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">কাজী নাম পদবি, নিবন্ধন ০০০০</text>
+<text id="Address 2" x="657.7" y="1351.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">থানা রোড, নরসিংদী</text>
+<g id="Phone">
+<text id="Phone number" x="44.7" y="1518.3" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="157.34" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

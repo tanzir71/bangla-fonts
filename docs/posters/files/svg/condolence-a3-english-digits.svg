@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>শোক সংবাদ</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<g id="Flower">
+<path id="Black" d="M36 36H806V656H36Z" fill="#000000"/>
+<path id="Stem" d="M592 624C624.1 480.1 625.3 331.2 672.3 152.4" fill="none" stroke="#FFFFFF" stroke-width="10.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leaf" d="M609.6 524.3C559.1 479.1 541.9 411.1 547.9 337.6C582.5 389.6 606.6 449.3 609.6 524.3Z" fill="#FFFFFF"/>
+<path id="Leaf 2" d="M604.3 570.1C659.5 550.9 700.8 501.5 724.5 434.5C673.9 460 628.9 508.8 604.3 570.1Z" fill="#FFFFFF"/>
+<path id="Rim" d="M637 351.7C627.4 309.9 641.6 271.9 668.8 253.7C680.1 284.4 669.4 323.5 637 351.7Z" fill="#000000" stroke="#000000" stroke-width="5.5" stroke-linejoin="round"/>
+<path id="Petal" d="M637 351.7C627.4 309.9 641.6 271.9 668.8 253.7C680.1 284.4 669.4 323.5 637 351.7Z" fill="#FFFFFF"/>
+<path id="Rim 2" d="M637 351.7C652.4 311.6 685.4 288.2 718.2 288.2C710.4 320.1 679.6 346.4 637 351.7Z" fill="#000000" stroke="#000000" stroke-width="5.5" stroke-linejoin="round"/>
+<path id="Petal 2" d="M637 351.7C652.4 311.6 685.4 288.2 718.2 288.2C710.4 320.1 679.6 346.4 637 351.7Z" fill="#FFFFFF"/>
+<path id="Rim 3" d="M637 351.7C672.2 327.1 712.7 326.1 739.8 344.5C715.5 366.5 675.2 371.1 637 351.7Z" fill="#000000" stroke="#000000" stroke-width="5.5" stroke-linejoin="round"/>
+<path id="Petal 3" d="M637 351.7C672.2 327.1 712.7 326.1 739.8 344.5C715.5 366.5 675.2 371.1 637 351.7Z" fill="#FFFFFF"/>
+<path id="Rim 4" d="M642.8 315.3C604.5 334.8 564.2 330.1 540 308.2C567.1 289.8 607.6 290.7 642.8 315.3Z" fill="#000000" stroke="#000000" stroke-width="5.5" stroke-linejoin="round"/>
+<path id="Petal 4" d="M642.8 315.3C604.5 334.8 564.2 330.1 540 308.2C567.1 289.8 607.6 290.7 642.8 315.3Z" fill="#FFFFFF"/>
+<path id="Rim 5" d="M642.8 315.3C600.2 310.1 569.4 283.7 561.6 251.9C594.3 251.8 627.3 275.3 642.8 315.3Z" fill="#000000" stroke="#000000" stroke-width="5.5" stroke-linejoin="round"/>
+<path id="Petal 5" d="M642.8 315.3C600.2 310.1 569.4 283.7 561.6 251.9C594.3 251.8 627.3 275.3 642.8 315.3Z" fill="#FFFFFF"/>
+<path id="Rim 6" d="M642.8 315.3C610.4 287.2 599.6 248.1 610.9 217.3C638.1 235.6 652.4 273.5 642.8 315.3Z" fill="#000000" stroke="#000000" stroke-width="5.5" stroke-linejoin="round"/>
+<path id="Petal 6" d="M642.8 315.3C610.4 287.2 599.6 248.1 610.9 217.3C638.1 235.6 652.4 273.5 642.8 315.3Z" fill="#FFFFFF"/>
+<path id="Rim 7" d="M649.1 275.4C640.2 236.9 653.3 202 678.4 185.2C688.8 213.5 678.9 249.4 649.1 275.4Z" fill="#000000" stroke="#000000" stroke-width="5.1" stroke-linejoin="round"/>
+<path id="Petal 7" d="M649.1 275.4C640.2 236.9 653.3 202 678.4 185.2C688.8 213.5 678.9 249.4 649.1 275.4Z" fill="#FFFFFF"/>
+<path id="Rim 8" d="M649.1 275.4C663.3 238.5 693.6 216.9 723.8 217C716.6 246.3 688.3 270.5 649.1 275.4Z" fill="#000000" stroke="#000000" stroke-width="5.1" stroke-linejoin="round"/>
+<path id="Petal 8" d="M649.1 275.4C663.3 238.5 693.6 216.9 723.8 217C716.6 246.3 688.3 270.5 649.1 275.4Z" fill="#FFFFFF"/>
+<path id="Rim 9" d="M649.1 275.4C681.4 252.7 718.7 251.8 743.6 268.7C721.3 289 684.3 293.3 649.1 275.4Z" fill="#000000" stroke="#000000" stroke-width="5.1" stroke-linejoin="round"/>
+<path id="Petal 9" d="M649.1 275.4C681.4 252.7 718.7 251.8 743.6 268.7C721.3 289 684.3 293.3 649.1 275.4Z" fill="#FFFFFF"/>
+<path id="Rim 10" d="M654.8 239C621.9 255.7 587.3 251.7 566.4 232.8C589.8 217 624.6 217.9 654.8 239Z" fill="#000000" stroke="#000000" stroke-width="4.7" stroke-linejoin="round"/>
+<path id="Petal 10" d="M654.8 239C621.9 255.7 587.3 251.7 566.4 232.8C589.8 217 624.6 217.9 654.8 239Z" fill="#FFFFFF"/>
+<path id="Rim 11" d="M654.8 239C618.2 234.5 591.8 211.8 585 184.5C613.2 184.4 641.6 204.6 654.8 239Z" fill="#000000" stroke="#000000" stroke-width="4.7" stroke-linejoin="round"/>
+<path id="Petal 11" d="M654.8 239C618.2 234.5 591.8 211.8 585 184.5C613.2 184.4 641.6 204.6 654.8 239Z" fill="#FFFFFF"/>
+<path id="Rim 12" d="M654.8 239C627 214.8 617.7 181.2 627.5 154.7C650.9 170.4 663.1 203 654.8 239Z" fill="#000000" stroke="#000000" stroke-width="4.7" stroke-linejoin="round"/>
+<path id="Petal 12" d="M654.8 239C627 214.8 617.7 181.2 627.5 154.7C650.9 170.4 663.1 203 654.8 239Z" fill="#FFFFFF"/>
+<path id="Rim 13" d="M660.3 204.5C653.2 173.5 663.7 145.5 683.9 132C692.2 154.7 684.3 183.6 660.3 204.5Z" fill="#000000" stroke="#000000" stroke-width="4.1" stroke-linejoin="round"/>
+<path id="Petal 13" d="M660.3 204.5C653.2 173.5 663.7 145.5 683.9 132C692.2 154.7 684.3 183.6 660.3 204.5Z" fill="#FFFFFF"/>
+<path id="Rim 14" d="M660.3 204.5C671.7 174.8 696.2 157.5 720.4 157.5C714.6 181.1 691.8 200.6 660.3 204.5Z" fill="#000000" stroke="#000000" stroke-width="4.1" stroke-linejoin="round"/>
+<path id="Petal 14" d="M660.3 204.5C671.7 174.8 696.2 157.5 720.4 157.5C714.6 181.1 691.8 200.6 660.3 204.5Z" fill="#FFFFFF"/>
+<path id="Rim 15" d="M660.3 204.5C686.3 186.3 716.3 185.6 736.4 199.2C718.4 215.4 688.6 218.9 660.3 204.5Z" fill="#000000" stroke="#000000" stroke-width="4.1" stroke-linejoin="round"/>
+<path id="Petal 15" d="M660.3 204.5C686.3 186.3 716.3 185.6 736.4 199.2C718.4 215.4 688.6 218.9 660.3 204.5Z" fill="#FFFFFF"/>
+<path id="Rim 16" d="M665.2 173.6C641.5 185.7 616.5 182.8 601.5 169.1C618.3 157.7 643.4 158.3 665.2 173.6Z" fill="#000000" stroke="#000000" stroke-width="3.4" stroke-linejoin="round"/>
+<path id="Petal 16" d="M665.2 173.6C641.5 185.7 616.5 182.8 601.5 169.1C618.3 157.7 643.4 158.3 665.2 173.6Z" fill="#FFFFFF"/>
+<path id="Rim 17" d="M665.2 173.6C638.8 170.3 619.7 154 614.9 134.3C635.2 134.2 655.7 148.8 665.2 173.6Z" fill="#000000" stroke="#000000" stroke-width="3.4" stroke-linejoin="round"/>
+<path id="Petal 17" d="M665.2 173.6C638.8 170.3 619.7 154 614.9 134.3C635.2 134.2 655.7 148.8 665.2 173.6Z" fill="#FFFFFF"/>
+<path id="Rim 18" d="M665.2 173.6C645.1 156.1 638.5 131.9 645.5 112.8C662.3 124.1 671.2 147.7 665.2 173.6Z" fill="#000000" stroke="#000000" stroke-width="3.4" stroke-linejoin="round"/>
+<path id="Petal 18" d="M665.2 173.6C645.1 156.1 638.5 131.9 645.5 112.8C662.3 124.1 671.2 147.7 665.2 173.6Z" fill="#FFFFFF"/>
+<path id="Rim 19" d="M671.4 157.8C657.3 144.6 653.5 127.3 658.6 113.2C670.5 122.5 676.4 139.1 671.4 157.8Z" fill="#000000" stroke="#000000" stroke-width="3.3" stroke-linejoin="round"/>
+<path id="Bud" d="M671.4 157.8C657.3 144.6 653.5 127.3 658.6 113.2C670.5 122.5 676.4 139.1 671.4 157.8Z" fill="#FFFFFF"/>
+<path id="Rim 20" d="M671.4 157.8C665.8 139.3 671.1 122.5 682.6 112.8C688.3 126.7 685.1 144.1 671.4 157.8Z" fill="#000000" stroke="#000000" stroke-width="3.3" stroke-linejoin="round"/>
+<path id="Bud 2" d="M671.4 157.8C665.8 139.3 671.1 122.5 682.6 112.8C688.3 126.7 685.1 144.1 671.4 157.8Z" fill="#FFFFFF"/>
+</g>
+<text id="Headline" x="80" y="190" font-family="Nodi-Regular, Nodi" font-weight="400" font-size="116.00" fill="#FFFFFF">শোক</text>
+<text id="Headline 2" x="80" y="332" font-family="Nodi-Regular, Nodi" font-weight="400" font-size="116.00" fill="#FFFFFF">সংবাদ</text>
+<text id="Name" x="82.5" y="540" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="48.00" fill="#FFFFFF">নাম পদবি</text>
+<text id="Years" x="80.8" y="596" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="34.00" fill="#FFFFFF">১৯৫২ থেকে ২০২৬</text>
+<text id="Label" x="36.3" y="744" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">জানাজা</text>
+<text id="When" x="36.5" y="802" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="54.00" fill="#000000">আজ বাদ জোহর</text>
+<text id="Where" x="36.4" y="856" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="36.00" fill="#000000">বায়তুল আমান মসজিদ, ফেনী</text>
+<text id="Family" x="36" y="930" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">পরিবারের পক্ষ থেকে</text>
+<text id="Family 2" x="36" y="976" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">সবার কাছে দোয়া চাই</text>
+<g id="Phone">
+<text id="Phone number" x="33.3" y="1088" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="70.04" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

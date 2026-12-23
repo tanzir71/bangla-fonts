@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>রুমমেট চাই</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="34.4" y="205" font-family="Chhata-SemiBold, Chhata" font-weight="600" font-size="157.79" fill="#000000">রুমমেট চাই</text>
+<g id="Toothbrushes">
+<path id="The one who lives here" d="M665 922.2C657.5 924 650 919.3 648.2 911.7L566.8 559C565.6 554 567.4 548.9 570.9 545.6L559.9 497.9C555.4 497 551.7 493.6 550.6 488.9L528.1 391.4C526.6 385 530.6 378.5 537.1 377L543 375.7C549.4 374.2 555.9 378.2 557.3 384.7L579.8 482.1C580.9 486.8 579.1 491.5 575.5 494.3L586.5 542C591.1 543.4 594.9 547.2 596 552.3L677.5 905C679.2 912.5 674.5 920 667 921.8Z" fill="#000000"/>
+<path id="Bristle" d="M545.2 492.2L505.3 501.4L503.3 493.1L543.3 483.9Z" fill="#000000"/>
+<path id="Bristle 2" d="M541.7 477.1L501.8 486.4L499.9 478.1L539.8 468.9Z" fill="#000000"/>
+<path id="Bristle 3" d="M538.3 462.1L498.3 471.4L496.4 463.1L536.4 453.9Z" fill="#000000"/>
+<path id="Bristle 4" d="M534.8 447.1L494.9 456.4L493 448.1L532.9 438.9Z" fill="#000000"/>
+<path id="Bristle 5" d="M531.4 432.1L491.4 441.4L489.5 433.1L529.4 423.9Z" fill="#000000"/>
+<path id="Bristle 6" d="M527.9 417.1L487.9 426.4L486 418.1L526 408.8Z" fill="#000000"/>
+<path id="Bristle 7" d="M524.4 402.1L484.5 411.3L482.6 403.1L522.5 393.8Z" fill="#000000"/>
+<path id="The one to come" d="M605 921.8C597.5 920 592.8 912.5 594.5 905L676 552.3C677.1 547.2 680.9 543.4 685.5 542L696.5 494.3C692.9 491.5 691.1 486.8 692.2 482.1L714.7 384.7C716.1 378.2 722.6 374.2 729 375.7L734.9 377C741.4 378.5 745.4 385 743.9 391.4L721.4 488.9C720.3 493.6 716.6 497 712.1 497.9L701.1 545.6C704.6 548.9 706.4 554 705.2 559L623.8 911.7C622 919.3 614.5 924 607 922.2Z" fill="#FFFFFF" stroke="#000000" stroke-width="3" stroke-dasharray="8 7"/>
+<path id="The one to come 2" d="M726.8 492.2L766.7 501.4L789.7 402L749.7 392.8Z" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="8 7"/>
+<path id="Glass" d="M508 640L532 940H740L764 640Z" fill="none" stroke="#000000" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<text id="For whom" x="36.3" y="372" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000">ছাত্রী বা চাকরিজীবী নারী</text>
+<text id="Room" x="36" y="440" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">এক রুমে দুইজন</text>
+<text id="Room 2" x="36" y="488" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">বাথরুম ও বারান্দা সাথে</text>
+<text id="Room 3" x="36" y="536" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">গ্যাস, ওয়াইফাই আছে</text>
+<text id="Label" x="36.2" y="640" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="22.00" fill="#000000">ভাড়া</text>
+<text id="Rent" x="34.6" y="686" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="46.00" fill="#000000">৪,৫০০ টাকা</text>
+<text id="Label 2" x="36.2" y="750" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="22.00" fill="#000000">কবে থেকে</text>
+<text id="From" x="34.9" y="792" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">১ ফেব্রুয়ারি</text>
+<text id="Address" x="36" y="860" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="28.00" fill="#000000">চতুর্থ তলা, বাড়ি ৮</text>
+<text id="Address 2" x="36" y="902" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="28.00" fill="#000000">তাজমহল রোড</text>
+<text id="Address 3" x="36" y="944" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="28.00" fill="#000000">মোহাম্মদপুর, ঢাকা</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

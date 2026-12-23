@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>কম্পিউটার শিখুন</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<g id="Cursor">
+<path id="Cursor 2" d="M442 330H472V360H502V390H532V420H562V450H592V480H622V510H652V540H682V570H712V600H742V630H772V660H802V690H652V720H682V780H712V840H682V870H622V840H592V780H562V720H532V750H502V780H472V810H442Z" fill="none" stroke="#000000" stroke-width="8"/>
+</g>
+<text id="Headline" x="37.3" y="205.2" font-family="Chouko-Regular, Chouko" font-weight="400" font-size="162.17" fill="#000000">কম্পিউটার শিখুন</text>
+<text id="Subject" x="36" y="372" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="36.00" fill="#000000">অফিস প্যাকেজ</text>
+<text id="Subject 2" x="36" y="428" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="36.00" fill="#000000">গ্রাফিক ডিজাইন</text>
+<text id="Subject 3" x="36" y="484" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="36.00" fill="#000000">ওয়েব ডিজাইন</text>
+<text id="Subject 4" x="36" y="540" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="36.00" fill="#000000">বাংলা ও ইংরেজি টাইপ</text>
+<text id="Terms" x="36" y="668" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="46.00" fill="#000000">৩ মাস</text>
+<text id="Terms 2" x="36" y="728" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="46.00" fill="#000000">৩,০০০ টাকা</text>
+<text id="Address" x="36" y="818" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">শেষে সনদ দেওয়া হয়</text>
+<text id="Address 2" x="36" y="864" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">আইটি ঘর, দ্বিতীয় তলা</text>
+<text id="Address 3" x="36" y="910" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">জেলা স্কুল রোড, যশোর</text>
+<g id="Phone">
+<text id="Phone number" x="28.6" y="1092" font-family="Chouko-Regular, Chouko" font-weight="400" font-size="142.38" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

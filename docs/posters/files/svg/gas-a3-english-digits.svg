@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>গ্যাস সিলিন্ডার</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="31.1" y="197" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="143.15" fill="#000000">গ্যাস সিলিন্ডার</text>
+<g id="Cylinder">
+<path id="Leg" d="M441.4 747 391.6 796.9 329.6 772.8" fill="none" stroke="#000000" stroke-width="32.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Foot" d="M329.6 772.8 303.8 740.1" fill="none" stroke="#000000" stroke-width="25.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leg 2" d="M520.6 747 584.2 796.9 560.1 865.7H610" fill="none" stroke="#000000" stroke-width="32.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M357.3 692.6C351.1 731.6 402.7 746.8 479.1 758.9C555.6 771 609.3 772.5 615.5 733.5L647.8 529.6C657.2 470.2 608 439.7 531.6 427.6C455.1 415.5 399 429.3 389.6 488.7L357.3 692.6Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="13.8" stroke-linejoin="round"/>
+<path id="Cylinder 2" d="M357.3 692.6C351.1 731.6 402.7 746.8 479.1 758.9C555.6 771 609.3 772.5 615.5 733.5L647.8 529.6C657.2 470.2 608 439.7 531.6 427.6C455.1 415.5 399 429.3 389.6 488.7L357.3 692.6Z" fill="#000000"/>
+<path id="Seam" d="M390.5 504.5 642 544.4M365.5 662.5 616.9 702.4" fill="none" stroke="#FFFFFF" stroke-width="7.7" stroke-linejoin="round"/>
+<path id="Collar" d="M461.3 409.5C467.8 335.7 475 322.9 486.9 324.8L605.8 343.6C617.7 345.5 620.7 359.9 604 432.1L576.8 427.8C586.4 389.3 587.1 373.7 580.3 372.7L502.2 360.3C495.4 359.2 491.3 374.2 488.5 413.8L461.3 409.5Z" fill="#000000"/>
+<path id="Valve" d="M527 379.9 550.7 383.6C553.1 384 554.7 386.2 554.3 388.6L547.6 431C547.2 433.4 545 435 542.7 434.6L518.9 430.8C516.5 430.5 514.9 428.3 515.3 425.9L522 383.4C522.4 381.1 524.6 379.5 527 379.9Z" fill="#000000"/>
+<path id="Valve 2" d="M518.6 366.4 562.8 373.4C566.6 374 569.1 377.5 568.5 381.2L568 384.6C567.4 388.4 563.9 390.9 560.1 390.3L516 383.4C512.2 382.8 509.6 379.2 510.2 375.5L510.8 372.1C511.4 368.3 514.9 365.8 518.6 366.4Z" fill="#000000"/>
+<text id="Word" x="500.6" y="623" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="79.12" fill="#FFFFFF" text-anchor="middle" transform="rotate(9 500.6 623)">গ্যাস</text>
+<path id="Speed" d="M197.2 514.8H291.8" fill="none" stroke="#000000" stroke-width="12.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Speed 2" d="M154.2 583.6H248.8" fill="none" stroke="#000000" stroke-width="12.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Speed 3" d="M205.8 652.4H300.4" fill="none" stroke="#000000" stroke-width="12.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Road" d="M36 880H806V889H36Z" fill="#000000"/>
+</g>
+<text id="Speed 4" x="34.4" y="946" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="46.00" fill="#000000">৩০ মিনিটে বাসায়</text>
+<text id="What" x="34.9" y="994" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">১২ কেজি ও ৩৫ কেজি, সব ব্র্যান্ড</text>
+<text id="Area" x="806" y="946" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="32.00" fill="#000000" text-anchor="end">রামপুরা, বনশ্রী</text>
+<text id="Hours" x="806" y="994" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000" text-anchor="end">রাত ১১টা পর্যন্ত</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot 2">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

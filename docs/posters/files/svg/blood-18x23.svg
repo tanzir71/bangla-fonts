@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>রক্ত চাই</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="54.2" y="412.4" font-family="Britto-SemiBold, Britto" font-weight="600" font-size="418.39" fill="#000000">রক্ত চাই</text>
+<g id="Drop">
+<path id="Drop 2" d="M976.08 478.31C1042.13 626.94 1240.26 828.42 1240.26 1010.01C1240.26 1155.86 1121.94 1274.19 976.08 1274.19C830.22 1274.19 711.9 1155.86 711.9 1010.01C711.9 828.42 910.04 626.94 976.08 478.31Z" fill="none" stroke="#000000" stroke-width="11.1"/>
+<path id="What we have" d="M1204.95 1142.1C1159.2 1221.07 1073.83 1274.19 976.08 1274.19C878.33 1274.19 792.96 1221.07 747.22 1142.1H1204.95Z" fill="#000000"/>
+</g>
+<text id="Blood group" x="976.1" y="1065.6" font-family="Dolna-Bold, Dolna" font-weight="700" font-size="305.89" fill="#000000" text-anchor="middle">O+</text>
+<text id="Blood group in Bangla" x="48" y="778.6" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="69.52" fill="#000000">ও পজিটিভ</text>
+<text id="How much" x="43.3" y="903.8" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="116.80" fill="#000000">২ ব্যাগ</text>
+<text id="When" x="50.6" y="990" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">আজ রাতের মধ্যে</text>
+<text id="Hospital" x="50.1" y="1123.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="47.27" fill="#000000">ঢাকা মেডিকেল</text>
+<text id="Hospital 2" x="50.1" y="1191.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="47.27" fill="#000000">কলেজ হাসপাতাল</text>
+<text id="Hospital 3" x="50.1" y="1259.7" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="47.27" fill="#000000">ওয়ার্ড ২১২, বেড ৮</text>
+<g id="Phone">
+<text id="Phone number" x="44.4" y="1518.3" font-family="Britto-SemiBold, Britto" font-weight="600" font-size="152.87" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

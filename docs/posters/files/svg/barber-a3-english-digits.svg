@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>চুল দাড়ি</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="38.3" y="284.4" font-family="Bera-Bold, Bera" font-weight="700" font-size="257.78" fill="#000000">চুল দাড়ি</text>
+<g id="Head">
+<path id="Hair" d="M225 594C191 434 251 314 381 298C441 274 601 294 635 414C645 474 631 554 617 594H581V504C481 514 361 494 311 444C301 494 281 514 261 524V594H225Z" fill="#000000"/>
+<path id="Cheek" d="M261 534V674C261 684 261 694 263 706M581 534V674C581 684 581 694 579 706" fill="none" stroke="#000000" stroke-width="10" stroke-linejoin="round"/>
+<path id="Ear" d="M261 592C211 570 199 664 257 680L261 592Z" fill="#000000"/>
+<path id="Ear 2" d="M581 592C631 570 643 664 585 680L581 592Z" fill="#000000"/>
+<path id="Brow" d="M309 566C331 550 361 552 381 564M533 566C511 550 481 552 461 564" fill="none" stroke="#000000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Closed eye" d="M317 608C329 620 359 620 371 608M525 608C513 620 483 620 471 608" fill="none" stroke="#000000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Nose" d="M429 602C425 634 401 658 407 670C413 678 429 678 439 672" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Beard" d="M257 662C271 704 305 724 337 712C371 698 391 688 421 700C451 688 471 698 505 712C537 724 571 704 585 662C597 736 617 784 671 820L806 870V1019H36V870L171 820C225 784 245 736 257 662Z" fill="#000000"/>
+<path id="Mouth" d="M381 736C401 728 441 728 461 736C449 760 393 760 381 736Z" fill="#FFFFFF"/>
+</g>
+<g id="Strips">
+<path id="Lock of beard" d="M36 1018H110.9V1157L73.4 1177L36 1157Z" fill="#000000"/>
+<text id="Strip number" x="79.7" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 79.7 1157.7)">01700 000000</text>
+<path id="Lock of beard 2" d="M122.9 1018H197.8V1157L160.3 1177L122.9 1157Z" fill="#000000"/>
+<text id="Strip number 2" x="166.6" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 166.6 1157.7)">01700 000000</text>
+<path id="Lock of beard 3" d="M209.8 1018H284.7V1157L247.2 1177L209.8 1157Z" fill="#000000"/>
+<text id="Strip number 3" x="253.5" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 253.5 1157.7)">01700 000000</text>
+<path id="Lock of beard 4" d="M296.7 1018H371.6V1157L334.1 1177L296.7 1157Z" fill="#000000"/>
+<text id="Strip number 4" x="340.3" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 340.3 1157.7)">01700 000000</text>
+<path id="Lock of beard 5" d="M383.6 1018H458.4V1157L421 1177L383.6 1157Z" fill="#000000"/>
+<text id="Strip number 5" x="427.2" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 427.2 1157.7)">01700 000000</text>
+<path id="Lock of beard 6" d="M470.4 1018H545.3V1157L507.9 1177L470.4 1157Z" fill="#000000"/>
+<text id="Strip number 6" x="514.1" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 514.1 1157.7)">01700 000000</text>
+<path id="Lock of beard 7" d="M557.3 1018H632.2V1157L594.8 1177L557.3 1157Z" fill="#000000"/>
+<text id="Strip number 7" x="601" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 601 1157.7)">01700 000000</text>
+<path id="Lock of beard 8" d="M644.2 1018H719.1V1157L681.7 1177L644.2 1157Z" fill="#000000"/>
+<text id="Strip number 8" x="687.9" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 687.9 1157.7)">01700 000000</text>
+<path id="Lock of beard 9" d="M731.1 1018H806V1157L768.6 1177L731.1 1157Z" fill="#000000"/>
+<text id="Strip number 9" x="774.8" y="1157.7" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="18.88" fill="#FFFFFF" transform="rotate(-90 774.8 1157.7)">01700 000000</text>
+</g>
+<g id="Phone">
+<text id="Phone number" x="57.8" y="966" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="109.32" fill="#FFFFFF">01700 000000</text>
+</g>
+<g id="Foot">
+<text id="প্রকাশক, স্থান" x="62" y="1002" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#FFFFFF">প্রকাশক, স্থান</text>
+<path id="Write here" d="M157.3 1004L289.3 1004" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+<text id="মুদ্রণ, স্থান" x="301.3" y="1002" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#FFFFFF">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M376.1 1004L528.7 1004" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+<text id="তুলে নেব" x="540.7" y="1002" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#FFFFFF">তুলে নেব</text>
+<path id="Write here 3" d="M611.9 1004L768 1004" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+</g>
+<text id="Price" x="36" y="420" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000">চুল ১০০ ৳</text>
+<text id="Price 2" x="36" y="468" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000">দাড়ি ৬০ ৳</text>
+<text id="Hours" x="806" y="420" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000" text-anchor="end">সকাল ৯টা</text>
+<text id="Hours 2" x="806" y="468" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000" text-anchor="end">রাত ১০টা</text>
+<text id="Shop" x="36" y="620" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">মডার্ন</text>
+<text id="Shop 2" x="36" y="664" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">সেলুন</text>
+</svg>

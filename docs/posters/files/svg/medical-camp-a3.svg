@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>ফ্রি চিকিৎসা</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="37.7" y="213.5" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="168.42" fill="#000000">ফ্রি চিকিৎসা</text>
+<g id="Mouth">
+<path id="Lips" d="M55.3 548C116.2 395.6 268.6 304.2 349.9 304.2C390.5 304.2 400.7 322.5 421 322.5C441.3 322.5 451.5 304.2 492.1 304.2C573.4 304.2 725.8 395.6 786.8 548C725.8 741 573.4 822.3 421 822.3C268.6 822.3 116.2 741 55.3 548Z" fill="#000000"/>
+<path id="Inside" d="M116.2 543.9C177.2 436.2 299.1 369.2 421 369.2C542.9 369.2 664.8 436.2 725.8 543.9C664.8 690.2 553.1 757.3 421 757.3C288.9 757.3 177.2 690.2 116.2 543.9Z" fill="#FFFFFF"/>
+<path id="Inside 2" d="M140.6 543.9C197.5 448.4 303.1 391.5 421 391.5C538.9 391.5 644.5 448.4 701.4 543.9C644.5 674 544.9 732.9 421 732.9C297.1 732.9 197.5 674 140.6 543.9Z" fill="#000000"/>
+<path id="Tooth" d="M231 474.9H257.4C264.7 474.9 270.6 480.8 270.6 488.1V503.3C270.6 510.6 264.7 516.5 257.4 516.5H231C223.7 516.5 217.8 510.6 217.8 503.3V488.1C217.8 480.8 223.7 474.9 231 474.9Z" fill="#FFFFFF"/>
+<path id="Tooth 2" d="M289.9 426.1H316.4C323.6 426.1 329.6 432 329.6 439.3V465.7C329.6 473 323.6 478.9 316.4 478.9H289.9C282.6 478.9 276.7 473 276.7 465.7V439.3C276.7 432 282.6 426.1 289.9 426.1Z" fill="#FFFFFF"/>
+<path id="Tooth 3" d="M348.9 397.6H375.3C382.6 397.6 388.5 403.5 388.5 410.8V448.4C388.5 455.7 382.6 461.6 375.3 461.6L348.9 461.6C341.6 461.6 335.7 455.7 335.7 448.4V410.8C335.7 403.5 341.6 397.6 348.9 397.6Z" fill="#FFFFFF"/>
+<path id="Tooth 4" d="M407.8 387.5H434.2C441.5 387.5 447.4 393.4 447.4 400.7V449.5C447.4 456.7 441.5 462.7 434.2 462.7H407.8C400.5 462.7 394.6 456.7 394.6 449.5V400.7C394.6 393.4 400.5 387.5 407.8 387.5Z" fill="#FFFFFF"/>
+<path id="Tooth 5" d="M466.7 397.6H493.1C500.4 397.6 506.3 403.5 506.3 410.8V448.4C506.3 455.7 500.4 461.6 493.1 461.6L466.7 461.6C459.4 461.6 453.5 455.7 453.5 448.4V410.8C453.5 403.5 459.4 397.6 466.7 397.6Z" fill="#FFFFFF"/>
+<path id="Tooth 6" d="M525.6 426.1H552.1C559.4 426.1 565.3 432 565.3 439.3V465.7C565.3 473 559.4 478.9 552.1 478.9H525.6C518.4 478.9 512.4 473 512.4 465.7V439.3C512.4 432 518.4 426.1 525.6 426.1Z" fill="#FFFFFF"/>
+<path id="Tooth 7" d="M584.6 474.9H611C618.3 474.9 624.2 480.8 624.2 488.1V503.3C624.2 510.6 618.3 516.5 611 516.5H584.6C577.3 516.5 571.4 510.6 571.4 503.3V488.1C571.4 480.8 577.3 474.9 584.6 474.9Z" fill="#FFFFFF"/>
+<path id="Tongue" d="M242.2 665.9C268.6 592.7 360 574.4 421 596.8C482 574.4 573.4 592.7 599.8 665.9C553.1 706.5 492.1 728.8 421 728.8C349.9 728.8 288.9 706.5 242.2 665.9Z" fill="#FFFFFF"/>
+<path id="Tongue line" d="M421 619.1V700.4" fill="none" stroke="#000000" stroke-width="9.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="Letter" x="421" y="570.4" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="113.79" fill="#FFFFFF" text-anchor="middle">আ</text>
+</g>
+<text id="Date" x="31.7" y="890" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="48.00" fill="#000000">৮ জানুয়ারি, শুক্রবার</text>
+<text id="Place" x="36" y="940" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">সকাল ৯টা থেকে ২টা</text>
+<text id="Place 2" x="36" y="984" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">সরকারি প্রাথমিক বিদ্যালয়, শ্রীমঙ্গল</text>
+<text id="What" x="806" y="890" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="32.00" fill="#000000" text-anchor="end">চোখ, দাঁত, রক্তচাপ</text>
+<g id="Phone">
+<text id="Phone number" x="32.2" y="1092" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="110.66" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

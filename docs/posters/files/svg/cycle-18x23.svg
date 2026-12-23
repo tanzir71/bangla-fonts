@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>সাইকেল বিক্রি</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="52.3" y="287.5" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="219.85" fill="#000000">সাইকেল বিক্রি</text>
+<g id="Cycle">
+<path id="Tyre" d="M67.16 981.64C67.16 844.82 178.11 733.87 314.93 733.87C451.75 733.87 562.71 844.82 562.71 981.64C562.71 1118.46 451.75 1229.42 314.93 1229.42C178.11 1229.42 67.16 1118.46 67.16 981.64Z" fill="none" stroke="#000000" stroke-width="34.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Spoke" d="M82.59 981.64H547.27" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 2" d="M90.52 921.58 539.35 1041.71" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 3" d="M113.74 865.54 516.13 1097.74" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 4" d="M150.58 817.29 479.28 1145.99" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 5" d="M198.69 780.45 431.03 1182.84" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 6" d="M254.87 757.23 375 1206.06" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 7" d="M314.93 749.3V1213.98" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 8" d="M375 757.23 254.87 1206.06" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 9" d="M431.03 780.45 198.69 1182.84" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 10" d="M479.28 817.29 150.58 1145.99" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 11" d="M516.13 865.54 113.74 1097.74" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 12" d="M539.35 921.58 90.52 1041.71" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Hub" d="M283.93 981.64C283.93 964.54 297.83 950.64 314.93 950.64C332.03 950.64 345.94 964.54 345.94 981.64C345.94 998.74 332.03 1012.65 314.93 1012.65C297.83 1012.65 283.93 998.74 283.93 981.64Z" fill="#000000"/>
+<path id="Tyre 2" d="M733.17 981.64C733.17 844.82 844.13 733.87 980.95 733.87C1117.77 733.87 1228.72 844.82 1228.72 981.64C1228.72 1118.46 1117.77 1229.42 980.95 1229.42C844.13 1229.42 733.17 1118.46 733.17 981.64Z" fill="none" stroke="#000000" stroke-width="34.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Spoke 13" d="M748.61 981.64H1213.29" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 14" d="M756.53 921.58 1205.36 1041.71" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 15" d="M779.75 865.54 1182.14 1097.74" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 16" d="M816.6 817.29 1145.3 1145.99" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 17" d="M864.85 780.45 1097.19 1182.84" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 18" d="M920.88 757.23 1041.01 1206.06" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 19" d="M980.95 749.3V1213.98" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 20" d="M1041.01 757.23 920.88 1206.06" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 21" d="M1097.19 780.45 864.85 1182.84" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 22" d="M1145.3 817.29 816.6 1145.99" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 23" d="M1182.14 865.54 779.75 1097.74" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Spoke 24" d="M1205.36 921.58 756.53 1041.71" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+<path id="Hub 2" d="M949.94 981.64C949.94 964.54 963.84 950.64 980.95 950.64C998.05 950.64 1011.95 964.54 1011.95 981.64C1011.95 998.74 998.05 1012.65 980.95 1012.65C963.84 1012.65 949.94 998.74 949.94 981.64Z" fill="#000000"/>
+<path id="Frame" d="M314.93 981.64 587.59 1009.59 488.46 631.53M314.93 981.64 497.63 671.85M587.59 1009.59 866.38 708.98M500.83 678.11H860.12M494.58 718.3 854 749.3M841.49 594.41 875.69 749.3 980.95 981.64" fill="none" stroke="#000000" stroke-width="29.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Chain wheel" d="M516.27 1009.59C516.27 970.24 548.25 938.26 587.59 938.26C626.94 938.26 658.78 970.24 658.78 1009.59C658.78 1048.94 626.94 1080.78 587.59 1080.78C548.25 1080.78 516.27 1048.94 516.27 1009.59Z" fill="#000000"/>
+<path id="White" d="M545.74 1009.59C545.74 986.37 564.37 967.74 587.59 967.74C610.68 967.74 629.31 986.37 629.31 1009.59C629.31 1032.67 610.68 1051.3 587.59 1051.3C564.37 1051.3 545.74 1032.67 545.74 1009.59Z" fill="#FFFFFF"/>
+<path id="Black" d="M568.96 1009.59C568.96 999.3 577.31 990.96 587.59 990.96C597.75 990.96 606.09 999.3 606.09 1009.59C606.09 1019.74 597.75 1028.08 587.59 1028.08C577.31 1028.08 568.96 1019.74 568.96 1009.59Z" fill="#000000"/>
+<path id="Pedal" d="M587.59 1009.59 643.35 1124.16M615.4 1124.16H674.22" fill="none" stroke="#000000" stroke-width="23.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Chain" d="M321.05 941.32H587.59M321.05 1018.77 587.59 1077.72" fill="none" stroke="#000000" stroke-width="7.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Saddle" d="M383.06 566.6C407.81 535.59 516.27 554.09 590.65 575.78C609.29 582.03 606.09 609.84 581.34 613.04C516.27 619.16 463.57 640.85 429.5 622.36C395.44 609.84 370.69 591.35 383.06 566.6Z" fill="#000000"/>
+<path id="Handlebar" d="M841.49 594.41 826.05 538.65C872.49 516.96 779.61 516.96 720.8 575.78" fill="none" stroke="#000000" stroke-width="26.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Carrier" d="M166.16 693.55H463.57M172.41 693.55 305.62 966.21" fill="none" stroke="#000000" stroke-width="20.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Lamp" d="M884.87 665.6C884.87 645.16 904.33 628.47 928.25 628.47C952.3 628.47 971.63 645.16 971.63 665.6C971.63 686.18 952.3 702.86 928.25 702.86C904.33 702.86 884.87 686.18 884.87 665.6Z" fill="#000000"/>
+<path id="White 2" d="M925.19 665.6C925.19 653.64 933.53 644.05 943.82 644.05C954.11 644.05 962.32 653.64 962.32 665.6C962.32 677.69 954.11 687.29 943.82 687.29C933.53 687.29 925.19 677.69 925.19 665.6Z" fill="#FFFFFF"/>
+</g>
+<g id="Price">
+<path id="Tag" d="M359.84 458.84 707.59 416.16 779.61 454.95 784.76 496.38 724.27 551.44 376.39 594.13 359.84 458.84Z" fill="#000000"/>
+<path id="White 3" d="M722.88 482.9C721.91 476.08 726.92 469.83 733.73 468.99C740.54 468.16 746.8 473.02 747.63 479.84C748.47 486.79 743.6 492.91 736.79 493.88C729.97 494.71 723.72 489.71 722.88 482.9Z" fill="#FFFFFF"/>
+<path id="String" d="M735.26 481.37C804.78 473.02 832.59 509.17 832.31 566.6" fill="none" stroke="#000000" stroke-width="5.6"/>
+<text id="Price 2" x="540.2" y="536.2" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="80.64" fill="#FFFFFF" text-anchor="middle" transform="rotate(-7 540.2 536.2)">৭,৫০০ ৳</text>
+</g>
+<text id="What" x="50.1" y="1301.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">হিরো রোডস্টার</text>
+<text id="What 2" x="50.1" y="1368.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">এক বছর চালানো</text>
+<text id="Terms" x="657.7" y="1301.4" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">নতুন টায়ার, তালা ও বেল আছে</text>
+<text id="Terms 2" x="657.7" y="1368.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">স্টেশন রোড, বগুড়া</text>
+<g id="Phone">
+<text id="Phone number" x="44.2" y="1518.3" font-family="Hisab-Bold, Hisab" font-weight="700" font-size="171.86" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

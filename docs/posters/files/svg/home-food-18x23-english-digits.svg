@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ঘরের খাবার</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="52.3" y="287.4" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="223.17" fill="#000000">ঘরের খাবার</text>
+<g id="Tiffin">
+<path id="Frame" d="M689.37 1282.25V652.67C689.37 557.28 784.76 530.03 948.27 530.03C1111.79 530.03 1207.17 557.28 1207.17 652.67V1282.25" fill="none" stroke="#000000" stroke-width="27.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Handle" d="M897.8 489.15H998.74C1011.54 489.15 1021.83 499.58 1021.83 512.37C1021.83 525.16 1011.54 535.45 998.74 535.45H897.8C885.01 535.45 874.72 525.16 874.72 512.37C874.72 499.58 885.01 489.15 897.8 489.15Z" fill="#000000"/>
+<path id="Lid" d="M730.25 712.59C743.88 611.79 839.26 584.54 948.27 584.54C1057.28 584.54 1152.66 611.79 1166.29 712.59H730.25Z" fill="#000000"/>
+<path id="Box" d="M760.29 729H1136.26C1152.8 729 1166.29 742.35 1166.29 758.9V870.69C1166.29 887.23 1152.8 900.72 1136.26 900.72H760.29C743.74 900.72 730.25 887.23 730.25 870.69V758.9C730.25 742.35 743.74 729 760.29 729Z" fill="#000000"/>
+<text id="Food" x="948.3" y="848.9" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="106.28" fill="#FFFFFF" text-anchor="middle">ভাত</text>
+<path id="Box 2" d="M760.29 916.99H1136.26C1152.8 916.99 1166.29 930.47 1166.29 947.02V1058.67C1166.29 1075.22 1152.8 1088.71 1136.26 1088.71H760.29C743.74 1088.71 730.25 1075.22 730.25 1058.67V947.02C730.25 930.47 743.74 916.99 760.29 916.99Z" fill="#000000"/>
+<text id="Food 2" x="948.3" y="1036.9" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="106.28" fill="#FFFFFF" text-anchor="middle">মাছ</text>
+<path id="Box 3" d="M760.29 1105.11H1136.26C1152.8 1105.11 1166.29 1118.46 1166.29 1135.01V1246.8C1166.29 1263.34 1152.8 1276.69 1136.26 1276.69H760.29C743.74 1276.69 730.25 1263.34 730.25 1246.8V1135.01C730.25 1118.46 743.74 1105.11 760.29 1105.11Z" fill="#000000"/>
+<text id="Food 3" x="948.3" y="1225" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="106.28" fill="#FFFFFF" text-anchor="middle">ডাল</text>
+<path id="Foot" d="M679.78 1271.27H1216.76C1223.44 1271.27 1229 1276.83 1229 1283.5C1229 1290.32 1223.44 1295.88 1216.76 1295.88H679.78C673.11 1295.88 667.54 1290.32 667.54 1283.5C667.54 1276.83 673.11 1271.27 679.78 1271.27Z" fill="#000000"/>
+</g>
+<text id="Label" x="48.6" y="536.7" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">এক বেলা</text>
+<text id="Price" x="35.5" y="686.9" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="208.56" fill="#000000">৮০</text>
+<text id="Unit" x="50.6" y="762" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="58.40" fill="#000000">টাকা</text>
+<text id="Terms" x="50.1" y="889.9" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">দুপুর ও রাত</text>
+<text id="Terms 2" x="50.1" y="956.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">মাসিক প্যাকেজ আছে</text>
+<text id="Terms 3" x="50.1" y="1023.4" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">ছাত্র ও চাকরিজীবীদের</text>
+<text id="Terms 4" x="50.1" y="1090.1" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">জন্য</text>
+<text id="Area" x="50.1" y="1223.6" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="50.06" fill="#000000">ফার্মগেট</text>
+<text id="Area 2" x="50.1" y="1290.3" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="50.06" fill="#000000">তেজতুরী বাজার</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot 2">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

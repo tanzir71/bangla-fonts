@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>এসি সারাই</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="31.1" y="227" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="189.19" fill="#000000">এসি সারাই</text>
+<g id="Cold room">
+<path id="Cooler" d="M302.2 330H785.8C796.1 330 804.4 338.3 804.4 348.6V450.9C804.4 461.2 796.1 469.5 785.8 469.5H302.2C291.9 469.5 283.6 461.2 283.6 450.9V348.6C283.6 338.3 291.9 330 302.2 330Z" fill="#000000"/>
+<path id="Slot" d="M324.5 426.7H763.5M324.5 445.3H763.5" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Light" d="M755.1 370.9C755.1 366.3 758.9 362.6 763.5 362.6C768.1 362.6 771.9 366.3 771.9 370.9C771.9 375.5 768.1 379.3 763.5 379.3C758.9 379.3 755.1 375.5 755.1 370.9Z" fill="#FFFFFF"/>
+<path id="Cold air" d="M348.7 493.7C326.4 516 369.2 536.5 345 562.5" fill="none" stroke="#000000" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Cold air 2" d="M426.8 493.7C404.5 516 447.3 536.5 423.1 562.5" fill="none" stroke="#000000" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Cold air 3" d="M504.9 493.7C482.6 516 525.4 536.5 501.2 562.5" fill="none" stroke="#000000" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Cold air 4" d="M583.1 493.7C560.7 516 603.5 536.5 579.3 562.5" fill="none" stroke="#000000" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Cold air 5" d="M661.2 493.7C638.9 516 681.6 536.5 657.5 562.5" fill="none" stroke="#000000" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Cold air 6" d="M739.3 493.7C717 516 759.8 536.5 735.6 562.5" fill="none" stroke="#000000" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Penguin" d="M433.1 941.2C393.6 847.2 403 678 457.5 619.7C487.6 546.4 600.4 546.4 630.5 619.7C685 678 694.4 847.2 654.9 941.2H433.1Z" fill="#000000"/>
+<path id="Front" d="M470.7 945C438.7 866 450 743.8 485.7 691.2C470.7 649.8 491.4 616 527.1 631L544 646L560.9 631C596.6 616 617.3 649.8 602.3 691.2C638 743.8 649.3 866 617.3 945H470.7Z" fill="#FFFFFF"/>
+<path id="Black" d="M507.3 655.4C507.3 650.8 511.1 647 515.8 647C520.5 647 524.3 650.8 524.3 655.4C524.3 660.1 520.5 663.9 515.8 663.9C511.1 663.9 507.3 660.1 507.3 655.4Z" fill="#000000"/>
+<path id="Black 2" d="M563.7 655.4C563.7 650.8 567.5 647 572.2 647C576.9 647 580.7 650.8 580.7 655.4C580.7 660.1 576.9 663.9 572.2 663.9C567.5 663.9 563.7 660.1 563.7 655.4Z" fill="#000000"/>
+<path id="Beak" d="M525.2 676.1H562.8L544 708.1L525.2 676.1Z" fill="#000000"/>
+<path id="Rim" d="M431.2 706.2C374.8 753.2 346.6 828.4 356 875.4C384.2 847.2 412.4 819 421.8 772L431.2 706.2Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11.3" stroke-linejoin="round"/>
+<path id="Wing" d="M431.2 706.2C374.8 753.2 346.6 828.4 356 875.4C384.2 847.2 412.4 819 421.8 772L431.2 706.2Z" fill="#000000"/>
+<path id="Rim 2" d="M656.8 706.2C713.2 753.2 741.4 828.4 732 875.4C703.8 847.2 675.6 819 666.2 772L656.8 706.2Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11.3" stroke-linejoin="round"/>
+<path id="Wing 2" d="M656.8 706.2C713.2 753.2 741.4 828.4 732 875.4C703.8 847.2 675.6 819 666.2 772L656.8 706.2Z" fill="#000000"/>
+<path id="Rim 3" d="M450 960C440.6 931.8 515.8 928 530.8 960H450Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="9.4" stroke-linejoin="round"/>
+<path id="Foot" d="M450 960C440.6 931.8 515.8 928 530.8 960H450Z" fill="#000000"/>
+<path id="Rim 4" d="M638 960C647.4 931.8 572.2 928 557.2 960H638Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="9.4" stroke-linejoin="round"/>
+<path id="Foot 2" d="M638 960C647.4 931.8 572.2 928 557.2 960H638Z" fill="#000000"/>
+</g>
+<text id="Work" x="36" y="400" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">এসি</text>
+<text id="Work 2" x="36" y="460" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">ফ্রিজ</text>
+<text id="Work 3" x="36" y="520" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">ওয়াশিং</text>
+<text id="Work 4" x="36" y="580" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">মেশিন</text>
+<text id="Service" x="36" y="676" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">গ্যাস ভরা</text>
+<text id="Service 2" x="36" y="724" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">পরিষ্কার</text>
+<text id="Service 3" x="36" y="772" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">নতুন লাগানো</text>
+<text id="Area" x="36" y="872" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="36.00" fill="#000000">হালিশহর</text>
+<text id="Area 2" x="36" y="920" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="36.00" fill="#000000">চট্টগ্রাম</text>
+<g id="Phone">
+<text id="Phone number" x="33.1" y="1092" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="110.19" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot 3">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

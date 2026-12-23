@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>চায়ের দোকান</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="37.5" y="219.7" font-family="Bera-Bold, Bera" font-weight="700" font-size="165.31" fill="#000000">চায়ের দোকান</text>
+<g id="Kettle">
+<path id="Handle" d="M338.2 492.8C249.4 308.8 557.4 208.7 593.7 409.7" fill="none" stroke="#000000" stroke-width="23.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Spout" d="M355.7 636C272.3 659.3 236.3 578.1 173.1 544.5L139.2 571L162.3 594.4C206.9 612.8 253.1 737.1 386.6 707.3L355.7 636Z" fill="#000000"/>
+<path id="Kettle 2" d="M383 720C314.1 674.7 289 532 366.2 477.8L562.2 414.2C656.5 412.6 720.1 542.8 691 620C647.1 651.6 437.1 719.9 383 720Z" fill="#000000"/>
+<path id="Lid" d="M359.9 470.2C360.3 412.1 528.3 357.5 562.9 404.3L359.9 470.2Z" fill="#000000"/>
+<path id="Knob" d="M426.6 386.7C423.6 377.5 428.6 367.6 437.8 364.6C447 361.7 456.8 366.7 459.8 375.9C462.8 385 457.8 394.9 448.6 397.9C439.4 400.9 429.5 395.8 426.6 386.7Z" fill="#000000"/>
+<path id="Shine" d="M612.5 455.9C648.4 488.7 665.4 541.2 661 587.2" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="Tea" x="510.1" y="616.8" font-family="Bera-Bold, Bera" font-weight="700" font-size="161.92" fill="#FFFFFF" text-anchor="middle" transform="rotate(-18.0 510.1 616.8)">চা</text>
+<path id="Tea 2" d="M149.5 585C141.5 665 143.5 735 143.5 800" fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round"/>
+<path id="Tea 3" d="M87.5 782H199.5L189.5 874H97.5L87.5 782Z" fill="#000000"/>
+<path id="Glass" d="M73.5 732 89.5 878H197.5L213.5 732" fill="none" stroke="#000000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Price" x="36" y="930" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">দুধ চা ১৫ ৳</text>
+<text id="Price 2" x="36" y="978" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">আদা চা ১০ ৳</text>
+<text id="Terms" x="428" y="930" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">ভোর ৬টা থেকে রাত ১১টা</text>
+<text id="Terms 2" x="428" y="978" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">স্টেশন রোড, টঙ্গী</text>
+<g id="Phone">
+<text id="Phone number" x="32.7" y="1092" font-family="Bera-Bold, Bera" font-weight="700" font-size="128.57" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

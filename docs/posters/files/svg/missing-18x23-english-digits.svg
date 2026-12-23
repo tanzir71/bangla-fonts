@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>হারানো বিজ্ঞপ্তি</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<g id="Door">
+<path id="Dark" d="M50.06 50.06H1245.82V1142.93H50.06V50.06Z" fill="#000000"/>
+<path id="Light" d="M474.14 1040.04V450.5H916.29V1040.04L1080.36 1142.93H424.08L474.14 1040.04Z" fill="#FFFFFF"/>
+<path id="Door 2" d="M474.14 1040.04V450.5L268.35 372.63V1142.93L474.14 1040.04Z" fill="#000000"/>
+<path id="Door 3" d="M468.57 1037.26V453.28L271.13 378.2V1137.37L468.57 1037.26Z" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<path id="Panel" d="M435.2 485.26 310.07 446.33V702.17L435.2 707.73V485.26Z" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+<path id="Panel 2" d="M435.2 764.74 310.07 767.52V1062.29L435.2 1009.45V764.74Z" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+<path id="Handle" d="M282.26 745.27C282.26 739.15 287.26 734.15 293.38 734.15C299.5 734.15 304.5 739.15 304.5 745.27C304.5 751.39 299.5 756.39 293.38 756.39C287.26 756.39 282.26 751.39 282.26 745.27Z" fill="#FFFFFF"/>
+</g>
+<g id="Photo">
+<text id="Photo note" x="695.2" y="745.3" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">এখানে ছবি বসান</text>
+<text id="Photo note 2" x="695.2" y="800.9" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">সাদাকালো, মুখ বড় করে</text>
+</g>
+<text id="Headline" x="171.6" y="335.6" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="336.63" fill="#FFFFFF">হারানো</text>
+<g id="Facts">
+<text id="Label" x="50.4" y="1212.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="37.54" fill="#000000">নাম</text>
+<text id="Value" x="289.2" y="1212.5" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="50.06" fill="#000000">নাম পদবি, ৬৫ বছর</text>
+<text id="Label 2" x="48.7" y="1279.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="37.54" fill="#000000">শেষ দেখা</text>
+<text id="Value 2" x="285.8" y="1279.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="50.06" fill="#000000">২০ ডিসেম্বর সকাল, গাবতলী</text>
+<text id="Label 3" x="48" y="1345.9" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="37.54" fill="#000000">পরনে</text>
+<text id="Value 3" x="289.2" y="1345.9" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="50.06" fill="#000000">সাদা পাঞ্জাবি, নীল চাদর</text>
+</g>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<text id="Phone note" x="1245.8" y="1212.5" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.93" fill="#000000" text-anchor="end">দেখলে ফোন করুন</text>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

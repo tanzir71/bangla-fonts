@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>ব্যাচে পড়াই</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<g id="Blackboard">
+<path id="Board" d="M36 36H806V610H36Z" fill="#000000"/>
+<path id="Frame" d="M51.8 51.8H790.2V594.2H51.8Z" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+<text id="Headline" x="81.3" y="188.9" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="132.66" fill="#FFFFFF">ব্যাচে পড়াই</text>
+<text id="Subject" x="88" y="388" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="60.00" fill="#FFFFFF">গণিত</text>
+<text id="Subject 2" x="88" y="476" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="60.00" fill="#FFFFFF">বিজ্ঞান</text>
+<text id="Subject 3" x="88" y="564" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="60.00" fill="#FFFFFF">ইংরেজি</text>
+<path id="Triangle" d="M526 446V353.6L649.2 446H526Z" fill="#FFFFFF"/>
+<path id="Square" d="M515 446V353.6H422.6V446H515Z" fill="#FFFFFF"/>
+<path id="White line" d="M526 459.2H649.2V582.4H526V459.2Z" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+<path id="Grid" d="M556.8 459.2V582.4M526 490H649.2" fill="none" stroke="#FFFFFF" stroke-width="3.3" stroke-linejoin="round"/>
+<path id="Grid 2" d="M587.6 459.2V582.4M526 520.8H649.2" fill="none" stroke="#FFFFFF" stroke-width="3.3" stroke-linejoin="round"/>
+<path id="Grid 3" d="M618.4 459.2V582.4M526 551.6H649.2" fill="none" stroke="#FFFFFF" stroke-width="3.3" stroke-linejoin="round"/>
+<path id="White line 2" d="M535.9 344.8 628.3 221.6 751.5 314 659.1 437.2 535.9 344.8Z" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+<path id="Hatch" d="M547.5 329.4 670.6 421.8" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+<path id="Hatch 2" d="M559 314 682.2 406.4" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+<path id="Hatch 3" d="M570.5 298.6 693.8 391" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+<path id="Hatch 4" d="M582.1 283.2 705.3 375.6" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+<path id="Hatch 5" d="M593.6 267.8 716.9 360.2" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+<path id="Hatch 6" d="M605.2 252.4 728.4 344.8" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+<path id="Hatch 7" d="M616.8 237 740 329.4" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>
+</g>
+<g id="Ledge">
+<path id="Ledge 2" d="M36 646H806V662H36Z" fill="#000000"/>
+<path id="Rim" d="M372 604H510C513.3 604 516 606.7 516 610V638C516 641.3 513.3 644 510 644H372C368.7 644 366 641.3 366 638V610C366 606.7 368.7 604 372 604Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"/>
+<path id="Duster" d="M372 604H510C513.3 604 516 606.7 516 610V638C516 641.3 513.3 644 510 644H372C368.7 644 366 641.3 366 638V610C366 606.7 368.7 604 372 604Z" fill="#000000"/>
+<path id="White" d="M374 629H508V637H374V629Z" fill="#FFFFFF"/>
+<path id="White line 3" d="M576 636H640M668 636H692" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Chalk" d="M576 634H640M668 634H692" fill="none" stroke="#000000" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Classes" x="36.4" y="728" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="44.00" fill="#000000">অষ্টম থেকে দশম, ব্যাচে ১০ জন</text>
+<text id="Line" x="36" y="784" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="33.00" fill="#000000">শনি, সোম, বুধ বিকাল ৪টা। মিরপুর ১১, রোড ৩</text>
+<text id="Line 2" x="36" y="832" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="33.00" fill="#000000">নাম পদবি, গণিত, জাহাঙ্গীরনগর বিশ্ববিদ্যালয়</text>
+<g id="Phone">
+<text id="Phone number" x="32.6" y="958" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="101.32" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 984H806V985.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1010" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1012L279.3 1012" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1010" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1012L540.7 1012" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1010" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1012L802 1012" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+<g id="Strips">
+<path id="Tear line" d="M0 1025L842 1025" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number" x="38.7" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 38.7 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label" x="65.7" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 65.7 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here" d="M84.2 1025L84.2 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 2" x="122.9" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 122.9 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 2" x="149.9" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 149.9 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 2" d="M168.4 1025L168.4 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 3" x="207.1" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 207.1 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 3" x="234.1" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 234.1 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 3" d="M252.6 1025L252.6 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 4" x="291.3" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 291.3 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 4" x="318.3" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 318.3 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 4" d="M336.8 1025L336.8 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 5" x="375.5" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 375.5 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 5" x="402.5" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 402.5 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 5" d="M421 1025L421 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 6" x="459.7" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 459.7 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 6" x="486.7" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 486.7 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 6" d="M505.2 1025L505.2 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 7" x="543.9" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 543.9 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 7" x="570.9" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 570.9 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 7" d="M589.4 1025L589.4 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 8" x="628.1" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 628.1 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 8" x="655.1" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 655.1 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 8" d="M673.6 1025L673.6 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 9" x="712.3" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 712.3 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 9" x="739.3" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 739.3 1173)">ব্যাচে পড়াই</text>
+<path id="Cut here 9" d="M757.8 1025L757.8 1191" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text id="Strip number 10" x="796.5" y="1173.6" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="17.37" fill="#000000" transform="rotate(-90 796.5 1173.6)">০১৭০০ ০০০০০০</text>
+<text id="Strip label 10" x="823.5" y="1173" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="17.00" fill="#000000" transform="rotate(-90 823.5 1173)">ব্যাচে পড়াই</text>
+</g>
+</svg>

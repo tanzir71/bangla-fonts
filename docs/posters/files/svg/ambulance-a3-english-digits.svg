@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>অ্যাম্বুলেন্স</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="38" y="235.9" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="202.90" fill="#000000">অ্যাম্বুলেন্স</text>
+<g id="Ambulance">
+<path id="Ambulance 2" d="M143.8 793.6 182.6 551.1C185.9 530.4 198.7 521 217.5 521H638.6C663.1 521 680.4 530.4 692.1 551.1L750.2 658.2L795.7 678.9C806.1 684.6 808.4 694 806.3 707.1L792.4 793.6H143.8Z" fill="#000000"/>
+<path id="Window" d="M604.4 558.6H628.9C642 558.6 650.5 564.2 656.2 575.5L697.8 656.4H588.8L604.4 558.6Z" fill="#FFFFFF"/>
+<path id="Stripe" d="M153.1 735.3H549.8" fill="none" stroke="#FFFFFF" stroke-width="12.2" stroke-linejoin="round"/>
+<path id="Lamp" d="M768.8 729.7C770.1 721.9 776.1 715.6 782.3 715.6C788.6 715.6 792.6 721.9 791.4 729.7C790.1 737.5 784.1 743.8 777.8 743.8C771.6 743.8 767.6 737.5 768.8 729.7Z" fill="#FFFFFF"/>
+<path id="Siren" d="M479.4 517.2C486.7 472.1 567.5 472.1 560.3 517.2H479.4Z" fill="#000000"/>
+<path id="Siren 2" d="M473 484.2 427.7 460.1 419.3 476 470.5 489 473 484.2ZM488.9 465.4 459.9 423.7 446.4 436 484.8 469.1 488.9 465.4ZM510.1 453.1 502.3 400.8 485.7 407.4 505.2 455.2 510.1 453.1ZM533.2 449.6 547.9 395H531L528.2 449.6H533.2ZM554.4 455.2 589.1 407.4 574.7 400.8 550.1 453.1 554.4 455.2ZM570.3 469.1 619.3 436 609.7 423.7 567.4 465.4 570.3 469.1ZM578.2 489 633.6 476 630.3 460.1 577.3 484.2 578.2 489Z" fill="#000000"/>
+<text id="Hours" x="367.3" y="665.8" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="97.76" fill="#FFFFFF" text-anchor="middle">২৪ ঘণ্টা</text>
+<path id="Rim" d="M192.1 797.4C198.1 760 233.2 729.7 270.6 729.7C308 729.7 333.4 760 327.5 797.4C321.5 834.7 286.3 865 249 865C211.6 865 186.1 834.7 192.1 797.4Z" fill="#FFFFFF"/>
+<path id="Wheel" d="M206.2 797.4C210.9 767.8 238.8 743.8 268.4 743.8C297.9 743.8 318.1 767.8 313.4 797.4C308.6 827 280.8 850.9 251.2 850.9C221.6 850.9 201.5 827 206.2 797.4Z" fill="#000000"/>
+<path id="White" d="M231.9 797.4C234.4 782 248.9 769.5 264.2 769.5C279.6 769.5 290.1 782 287.6 797.4C285.2 812.7 270.7 825.2 255.3 825.2C239.9 825.2 229.5 812.7 231.9 797.4Z" fill="#FFFFFF"/>
+<path id="Black" d="M243.7 797.4C245.1 788.5 253.5 781.3 262.4 781.3C271.2 781.3 277.3 788.5 275.9 797.4C274.4 806.2 266.1 813.4 257.2 813.4C248.3 813.4 242.3 806.2 243.7 797.4Z" fill="#000000"/>
+<path id="White 2" d="M254.4 797.4C254.9 794.4 257.7 792 260.6 792C263.6 792 265.6 794.4 265.1 797.4C264.7 800.3 261.9 802.7 258.9 802.7C256 802.7 254 800.3 254.4 797.4Z" fill="#FFFFFF"/>
+<path id="Rim 2" d="M607.6 797.4C613.6 760 648.7 729.7 686.1 729.7C723.5 729.7 748.9 760 742.9 797.4C737 834.7 701.8 865 664.4 865C627.1 865 601.6 834.7 607.6 797.4Z" fill="#FFFFFF"/>
+<path id="Wheel 2" d="M621.7 797.4C626.4 767.8 654.2 743.8 683.8 743.8C713.4 743.8 733.6 767.8 728.8 797.4C724.1 827 696.3 850.9 666.7 850.9C637.1 850.9 616.9 827 621.7 797.4Z" fill="#000000"/>
+<path id="White 3" d="M647.4 797.4C649.9 782 664.3 769.5 679.7 769.5C695.1 769.5 705.6 782 703.1 797.4C700.7 812.7 686.2 825.2 670.8 825.2C655.4 825.2 644.9 812.7 647.4 797.4Z" fill="#FFFFFF"/>
+<path id="Black 2" d="M659.2 797.4C660.6 788.5 669 781.3 677.8 781.3C686.7 781.3 692.8 788.5 691.3 797.4C689.9 806.2 681.6 813.4 672.7 813.4C663.8 813.4 657.8 806.2 659.2 797.4Z" fill="#000000"/>
+<path id="White 4" d="M669.9 797.4C670.4 794.4 673.2 792 676.1 792C679.1 792 681.1 794.4 680.6 797.4C680.1 800.3 677.4 802.7 674.4 802.7C671.4 802.7 669.4 800.3 669.9 797.4Z" fill="#FFFFFF"/>
+<path id="Speed" d="M60.7 596.2H130.3" fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Speed 2" d="M32.7 665.8H126.7" fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Speed 3" d="M42.2 735.3H123.1" fill="none" stroke="#000000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Road" d="M36 852H806V861H36Z" fill="#000000"/>
+</g>
+<text id="What" x="36" y="920" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">এসি, আইসিইউ</text>
+<text id="What 2" x="36" y="974" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">ফ্রিজার ভ্যান</text>
+<text id="Terms" x="458" y="920" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">ঢাকা থেকে সব জেলায়</text>
+<text id="Terms 2" x="458" y="974" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">ডাকলেই রওনা</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

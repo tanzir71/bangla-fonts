@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>দর্জির দোকান</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="53.2" y="369.1" font-family="Minar-Medium, Minar" font-weight="500" font-size="311.80" fill="#000000">দর্জির দোকান</text>
+<g id="Sewing machine">
+<path id="Bed" d="M82.45 1135.15H1073.55C1083.84 1135.15 1092.18 1143.63 1092.18 1153.92V1188.26C1092.18 1198.55 1083.84 1206.89 1073.55 1206.89H82.45C72.16 1206.89 63.68 1198.55 63.68 1188.26V1153.92C63.68 1143.63 72.16 1135.15 82.45 1135.15Z" fill="#000000"/>
+<path id="Machine" d="M727.61 1135.15C765.01 1019.88 758.76 910.87 733.87 839.12H344.27C316.18 839.12 303.67 857.89 303.67 882.78V945.07H169.63V739.43C169.63 667.68 219.55 636.54 281.84 636.54H899.05C986.23 636.54 1023.63 692.71 1014.32 770.58C1001.8 910.87 998.74 1019.88 1039.21 1135.15H727.61Z" fill="#000000"/>
+<path id="Needle" d="M238.32 945.07V1097.74" fill="none" stroke="#000000" stroke-width="17.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Foot" d="M188.4 1088.43H285.04V1113.45H188.4V1088.43Z" fill="#000000"/>
+<path id="Post" d="M219.55 552.42H253.89C259.04 552.42 263.21 556.59 263.21 561.73V630.28C263.21 635.43 259.04 639.6 253.89 639.6H219.55C214.4 639.6 210.23 635.43 210.23 630.28V561.73C210.23 556.59 214.4 552.42 219.55 552.42Z" fill="#000000"/>
+<path id="Spool" d="M777.39 511.82H852.19C859.15 511.82 864.71 517.52 864.71 524.33V617.91C864.71 624.72 859.15 630.28 852.19 630.28H777.39C770.58 630.28 765.01 624.72 765.01 617.91V524.33C765.01 517.52 770.58 511.82 777.39 511.82Z" fill="#000000"/>
+<path id="White line" d="M765.01 546.16H864.71M765.01 571.05H864.71M765.01 596.08H864.71" fill="none" stroke="#FFFFFF" stroke-width="6.2" stroke-linejoin="round"/>
+<path id="Thread" d="M780.59 536.84C640.29 474.41 406.56 521.27 238.32 546.16V945.07" fill="none" stroke="#000000" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M955.09 786.15C955.09 710.37 1016.54 649.05 1092.18 649.05C1167.96 649.05 1229.42 710.37 1229.42 786.15C1229.42 861.93 1167.96 923.24 1092.18 923.24C1016.54 923.24 955.09 861.93 955.09 786.15Z" fill="#FFFFFF"/>
+<path id="Wheel" d="M970.66 786.15C970.66 718.99 1025.02 664.62 1092.18 664.62C1159.34 664.62 1213.7 718.99 1213.7 786.15C1213.7 853.31 1159.34 907.67 1092.18 907.67C1025.02 907.67 970.66 853.31 970.66 786.15Z" fill="#000000"/>
+<path id="White" d="M1014.32 786.15C1014.32 743.18 1049.22 708.28 1092.18 708.28C1135.28 708.28 1170.18 743.18 1170.18 786.15C1170.18 829.11 1135.28 864.01 1092.18 864.01C1049.22 864.01 1014.32 829.11 1014.32 786.15Z" fill="#FFFFFF"/>
+<path id="Black line" d="M1092.18 692.71V879.58M998.74 786.15H1185.76" fill="none" stroke="#000000" stroke-width="18.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Black" d="M1065.76 786.15C1065.76 771.55 1077.58 759.59 1092.18 759.59C1106.78 759.59 1118.74 771.55 1118.74 786.15C1118.74 800.75 1106.78 812.71 1092.18 812.71C1077.58 812.71 1065.76 800.75 1065.76 786.15Z" fill="#000000"/>
+<path id="White line 2" d="M328.7 739.43H687.01M328.7 764.32H687.01" fill="none" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Flower" d="M839.82 698.83 849 729.84 877.22 714.4 861.79 742.63 892.79 751.8 861.79 761.12 877.22 789.21 849 773.77 839.82 804.78 830.64 773.77 802.42 789.21 817.85 761.12 786.84 751.8 817.85 742.63 802.42 714.4 830.64 729.84 839.82 698.83Z" fill="#FFFFFF"/>
+<path id="Black 2" d="M828.83 751.8C828.83 745.83 833.7 740.96 839.82 740.96C845.8 740.96 850.66 745.83 850.66 751.8C850.66 757.92 845.8 762.79 839.82 762.79C833.7 762.79 828.83 757.92 828.83 751.8Z" fill="#000000"/>
+<path id="White line 3" d="M883.34 1082.17C874.02 1004.31 889.6 926.44 883.34 848.44" fill="none" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Table" d="M50.06 1215.23H1245.82V1227.75H50.06V1215.23Z" fill="#000000"/>
+</g>
+<text id="Work" x="50.1" y="1298.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">পাঞ্জাবি, ব্লাউজ</text>
+<text id="Work 2" x="50.1" y="1368.2" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">সালোয়ার কামিজ</text>
+<text id="Terms" x="699.4" y="1298.7" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="43.10" fill="#000000">তিন দিনে ডেলিভারি</text>
+<text id="Terms 2" x="699.4" y="1368.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="43.10" fill="#000000">বড় বাজার, দিনাজপুর</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot 2">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

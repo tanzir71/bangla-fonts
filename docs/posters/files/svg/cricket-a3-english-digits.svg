@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>ক্রিকেট টুর্নামেন্ট</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="38.6" y="270.1" font-family="Jontro-Bold, Jontro" font-weight="700" font-size="259.61" fill="#000000">ক্রিকেট</text>
+<g id="Bowled">
+<path id="Stump" d="M103.3 489.2H116.7C121.4 489.2 125.1 493 125.1 497.6V875.6C125.1 880.2 121.4 884 116.7 884H103.3C98.6 884 94.9 880.2 94.9 875.6V497.6C94.9 493 98.6 489.2 103.3 489.2Z" fill="#000000"/>
+<path id="White line" d="M94.9 522.8H125.1M94.9 816.8H125.1" fill="none" stroke="#FFFFFF" stroke-width="5.9" stroke-linejoin="round"/>
+<path id="Stump 2" d="M308 504.5 320.9 508.4C325.3 509.8 327.8 514.5 326.5 518.9L216 880.4C214.6 884.8 209.9 887.3 205.5 886L192.6 882C188.2 880.7 185.7 876 187 871.5L297.6 510.1C298.9 505.6 303.6 503.1 308 504.5Z" fill="#000000"/>
+<path id="White line 2" d="M290.2 534.2 319.1 543M204.2 815.3 233.1 824.2" fill="none" stroke="#FFFFFF" stroke-width="5.9" stroke-linejoin="round"/>
+<path id="Stump 3" d="M271.6 489.2 285.1 489.7C289.7 489.8 293.3 493.7 293.2 498.4L280 876.1C279.8 880.8 275.9 884.4 271.3 884.2L257.8 883.8C253.2 883.6 249.6 879.7 249.7 875.1L262.9 497.3C263.1 492.7 267 489 271.6 489.2Z" fill="#000000"/>
+<path id="White line 3" d="M262.1 522.5 292.3 523.5M251.8 816.3 282 817.4" fill="none" stroke="#FFFFFF" stroke-width="5.9" stroke-linejoin="round"/>
+<path id="Bail" d="M105.1 448.2 115.7 440 112.6 436 152.3 405 155.4 408.9 166 400.7 175.3 412.6 164.8 420.8 167.9 424.8 128.1 455.8 125 451.9 114.4 460.1 105.1 448.2Z" fill="#000000"/>
+<path id="Bail 2" d="M287.8 391 300.1 396.4 302.1 391.8 348.1 412.3 346.1 416.9 358.4 422.4 352.2 436.2 339.9 430.8 337.9 435.4 291.9 414.9 293.9 410.3 281.6 404.8 287.8 391Z" fill="#000000"/>
+<path id="Rim" d="M346.7 468.4C400.7 347.3 542.5 292.8 663.6 346.7C784.7 400.7 839.2 542.5 785.3 663.6C731.3 784.7 589.5 839.2 468.4 785.3C347.3 731.3 292.8 589.5 346.7 468.4Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round"/>
+<path id="Ball" d="M346.7 468.4C400.7 347.3 542.5 292.8 663.6 346.7C784.7 400.7 839.2 542.5 785.3 663.6C731.3 784.7 589.5 839.2 468.4 785.3C347.3 731.3 292.8 589.5 346.7 468.4Z" fill="#000000"/>
+<path id="Seam" d="M659.2 344.8C644.3 495.8 566.2 671.2 464 783.3" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+<path id="Stitches" d="M625.1 332.9C611.4 481.1 533.3 656.5 432.3 765.9" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-dasharray="8 13" stroke-linejoin="round"/>
+<path id="Stitches 2" d="M691.3 361.3C677.2 510.4 599.1 685.8 497.7 796.1" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-dasharray="8 13" stroke-linejoin="round"/>
+<path id="Shine" d="M432.7 427.8C465.9 390.1 506.2 370.8 546.1 362.3" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Ground" d="M36 884H806V893H36Z" fill="#000000"/>
+</g>
+<text id="Kind" x="36.6" y="954" font-family="Jontro-Bold, Jontro" font-weight="700" font-size="62.00" fill="#000000">টুর্নামেন্ট</text>
+<text id="Format" x="34.9" y="1002" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">১৬ দল, ৮ ওভার, টেপ টেনিস</text>
+<text id="Date" x="806" y="950" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="40.00" fill="#000000" text-anchor="end">২১ ফেব্রুয়ারি</text>
+<text id="Place" x="806" y="1002" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000" text-anchor="end">কলেজ মাঠ, যশোর</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

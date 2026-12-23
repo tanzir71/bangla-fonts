@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>বাউল গান</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<g id="Ektara">
+<path id="Black" d="M432 36H806V1000H432Z" fill="#000000"/>
+<path id="Sound" d="M471 886.4A204 204 0 0 0 767 886.4" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+<path id="Sound 2" d="M471 942.5A246 246 0 0 0 767 942.5" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+<path id="Sound 3" d="M471 993.1A288 288 0 0 0 767 993.1" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+<path id="Neck" d="M487.7 676.8C493.6 480.8 573.9 304.4 599.4 79H638.6C664.1 304.4 744.4 480.8 750.3 676.8H715C709.2 490.6 642.5 333.8 619 186.8C595.5 333.8 528.8 490.6 523 676.8H487.7Z" fill="#FFFFFF"/>
+<path id="String" d="M619 88.8V657.2" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Peg" d="M558.2 102.5H679.8C686.3 102.5 691.5 107.8 691.5 114.3C691.5 120.8 686.3 126 679.8 126H558.2C551.7 126 546.5 120.8 546.5 114.3C546.5 107.8 551.7 102.5 558.2 102.5Z" fill="#FFFFFF"/>
+<path id="Peg 2" d="M670.9 114.3C670.9 102.9 680.2 93.7 691.5 93.7C702.9 93.7 712.1 102.9 712.1 114.3C712.1 125.6 702.9 134.9 691.5 134.9C680.2 134.9 670.9 125.6 670.9 114.3Z" fill="#FFFFFF"/>
+<path id="Gourd" d="M472 651.3H766C791.5 784.6 713.1 880.6 619 880.6C524.9 880.6 446.5 784.6 472 651.3Z" fill="#FFFFFF"/>
+<path id="Black line" d="M469.1 686.6H768.9" fill="none" stroke="#000000" stroke-width="8.8" stroke-linejoin="round"/>
+<path id="Sun" d="M642.5 775.5 693.5 781.7V764L642.5 770.2V775.5ZM638 786.9 679.1 817.7 687.9 802.4 640.7 782.3 638 786.9ZM628.5 794.5 648.6 841.7 663.9 832.9 633 791.9 628.5 794.5ZM616.4 796.4 610.2 847.3H627.8L621.6 796.4H616.4ZM605 791.9 574.1 832.9 589.4 841.7 609.5 794.5 605 791.9ZM597.3 782.3 550.1 802.4 558.9 817.7 600 786.9 597.3 782.3ZM595.5 770.2 544.5 764V781.7L595.5 775.5V770.2ZM600 758.8 558.9 728 550.1 743.2 597.3 763.3 600 758.8ZM609.5 751.2 589.4 703.9 574.1 712.8 605 753.8 609.5 751.2ZM621.6 749.3 627.8 698.4H610.2L616.4 749.3H621.6ZM633 753.8 663.9 712.8 648.6 703.9 628.5 751.2 633 753.8ZM640.7 763.3 687.9 743.2 679.1 728 638 758.8 640.7 763.3Z" fill="#000000"/>
+<path id="Black 2" d="M606.3 772.8C606.3 765.8 612 760.1 619 760.1C626 760.1 631.7 765.8 631.7 772.8C631.7 779.9 626 785.6 619 785.6C612 785.6 606.3 779.9 606.3 772.8Z" fill="#000000"/>
+</g>
+<text id="Headline" x="37.3" y="197.1" font-family="Dalan-Black, Dalan" font-weight="900" font-size="145.53" fill="#000000">বাউল</text>
+<text id="Headline 2" x="29.9" y="421.7" font-family="Dalan-Black, Dalan" font-weight="900" font-size="235.22" fill="#000000">গান</text>
+<text id="Day" x="28" y="700" font-family="Dalan-Black, Dalan" font-weight="900" font-size="278.00" fill="#000000">১২</text>
+<text id="Month" x="34.7" y="768" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">ফেব্রুয়ারি, শুক্রবার</text>
+<text id="Place" x="36" y="830" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">সন্ধ্যা ৬টা থেকে রাত ১০টা</text>
+<text id="Place 2" x="36" y="880" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">শিল্পকলা একাডেমি মাঠ</text>
+<text id="Place 3" x="36" y="930" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="32.00" fill="#000000">কুষ্টিয়া। সবার জন্য খোলা</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

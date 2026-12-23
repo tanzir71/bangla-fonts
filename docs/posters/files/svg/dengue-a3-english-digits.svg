@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>জমা পানি ফেলুন</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="37.2" y="181.8" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="119.62" fill="#000000">জমা পানি ফেলুন</text>
+<g id="Mosquito">
+<path id="Black" d="M36 330H806V850H36Z" fill="#000000"/>
+<path id="Leg" d="M413.6 549.4 360.6 407.8 265.3 478.7 207.9 423.3" fill="none" stroke="#FFFFFF" stroke-width="14.2" stroke-linecap="round"/>
+<path id="Stripes" d="M413.6 549.4 360.6 407.8 265.3 478.7 207.9 423.3" fill="none" stroke="#000000" stroke-width="6.8" stroke-dasharray="11.2 30"/>
+<path id="Leg 2" d="M401 577 292.9 491.3 192.1 587.3 135.4 561.7" fill="none" stroke="#FFFFFF" stroke-width="14.2" stroke-linecap="round"/>
+<path id="Stripes 2" d="M401 577 292.9 491.3 192.1 587.3 135.4 561.7" fill="none" stroke="#000000" stroke-width="6.8" stroke-dasharray="11.2 30"/>
+<path id="Leg 3" d="M397.5 605.6 295.1 609 209.3 701.4 139.6 693.9" fill="none" stroke="#FFFFFF" stroke-width="14.2" stroke-linecap="round"/>
+<path id="Stripes 3" d="M397.5 605.6 295.1 609 209.3 701.4 139.6 693.9" fill="none" stroke="#000000" stroke-width="6.8" stroke-dasharray="11.2 30"/>
+<path id="Rim" d="M415 571.6C362.5 553.4 259.8 606.7 212.6 722.6C208.2 743.2 231.7 748.4 250 733.4C296.7 690.6 362.2 647 403.5 612L415 571.6Z" fill="#000000" stroke="#000000" stroke-width="12" stroke-linejoin="round"/>
+<path id="Wing" d="M415 571.6C362.5 553.4 259.8 606.7 212.6 722.6C208.2 743.2 231.7 748.4 250 733.4C296.7 690.6 362.2 647 403.5 612L415 571.6Z" fill="#FFFFFF"/>
+<path id="Vein" d="M390.1 587.9C334.4 607.8 275.5 661.1 238.9 717.7M380.6 610.1C338.3 632.3 295 674.5 257.7 712.2" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leg 4" d="M442.4 557.6 562.5 465.6 605.6 576.3 683.7 559.7" fill="none" stroke="#FFFFFF" stroke-width="14.2" stroke-linecap="round"/>
+<path id="Stripes 4" d="M442.4 557.6 562.5 465.6 605.6 576.3 683.7 559.7" fill="none" stroke="#000000" stroke-width="6.8" stroke-dasharray="11.2 30"/>
+<path id="Leg 5" d="M438.5 587.7 575.5 572.4 610.2 707.2 671.8 715.5" fill="none" stroke="#FFFFFF" stroke-width="14.2" stroke-linecap="round"/>
+<path id="Stripes 5" d="M438.5 587.7 575.5 572.4 610.2 707.2 671.8 715.5" fill="none" stroke="#000000" stroke-width="6.8" stroke-dasharray="11.2 30"/>
+<path id="Leg 6" d="M426.3 613.9 511.4 671 535.1 794.9 598.2 825.4" fill="none" stroke="#FFFFFF" stroke-width="14.2" stroke-linecap="round"/>
+<path id="Stripes 6" d="M426.3 613.9 511.4 671 535.1 794.9 598.2 825.4" fill="none" stroke="#000000" stroke-width="6.8" stroke-dasharray="11.2 30"/>
+<path id="Rim 2" d="M429.4 575.7C483.6 588.2 542.5 687.7 521.1 811.1C513.9 830.9 491.2 822.8 483.6 800.4C466.8 739.4 434.3 667.6 417.9 616.1L429.4 575.7Z" fill="#000000" stroke="#000000" stroke-width="12" stroke-linejoin="round"/>
+<path id="Wing 2" d="M429.4 575.7C483.6 588.2 542.5 687.7 521.1 811.1C513.9 830.9 491.2 822.8 483.6 800.4C466.8 739.4 434.3 667.6 417.9 616.1L429.4 575.7Z" fill="#FFFFFF"/>
+<path id="Vein 2" d="M442 602.7C478.6 649.1 500.4 725.6 501.4 793M438.3 626.6C462.3 667.9 476.7 726.6 488.4 778.3" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 3" d="M391.7 593C354.8 683.8 338.6 772.8 347.4 834.7C387.6 786.9 421.1 702.9 437.9 606.2L391.7 593Z" fill="#000000" stroke="#000000" stroke-width="13.5" stroke-linejoin="round"/>
+<path id="Body" d="M391.7 593C354.8 683.8 338.6 772.8 347.4 834.7C387.6 786.9 421.1 702.9 437.9 606.2L391.7 593Z" fill="#FFFFFF"/>
+<path id="Band" d="M368.4 647.2 429 664.5 425 678.2 364.5 660.9 368.4 647.2Z" fill="#000000"/>
+<path id="Band 2" d="M358.5 681.8 419 699.2 415.1 712.8 354.5 695.5 358.5 681.8Z" fill="#000000"/>
+<path id="Band 3" d="M351.4 717.2 406.2 732.9 402.3 746.6 347.5 730.9 351.4 717.2Z" fill="#000000"/>
+<path id="Band 4" d="M347.3 753.5 390.5 765.9 386.6 779.6 343.3 767.2 347.3 753.5Z" fill="#000000"/>
+<path id="Band 5" d="M345.4 787.3 374.2 795.5 370.3 809.2 341.5 801 345.4 787.3Z" fill="#000000"/>
+<path id="Rim 4" d="M378.6 562.7C386.3 535.6 412 519.2 435.9 526.1C459.8 532.9 472.8 560.4 465.1 587.5C457.3 614.6 431.7 631 407.8 624.1C383.9 617.3 370.8 589.8 378.6 562.7Z" fill="#000000" stroke="#000000" stroke-width="10.5" stroke-linejoin="round"/>
+<path id="Chest" d="M378.6 562.7C386.3 535.6 412 519.2 435.9 526.1C459.8 532.9 472.8 560.4 465.1 587.5C457.3 614.6 431.7 631 407.8 624.1C383.9 617.3 370.8 589.8 378.6 562.7Z" fill="#FFFFFF"/>
+<path id="Lines" d="M414.2 541.7C402.3 561.7 396.1 583.3 397.9 604.1M446 550.8C445.5 574.1 439.3 595.7 426.7 612.4M431.3 542 411.5 611.2" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 5" d="M411.4 497.2C416.2 480.5 433.6 470.8 450.4 475.6C467.1 480.4 476.7 497.9 472 514.6C467.2 531.3 449.7 541 433 536.2C416.3 531.4 406.6 513.9 411.4 497.2Z" fill="#000000" stroke="#000000" stroke-width="9" stroke-linejoin="round"/>
+<path id="Head" d="M411.4 497.2C416.2 480.5 433.6 470.8 450.4 475.6C467.1 480.4 476.7 497.9 472 514.6C467.2 531.3 449.7 541 433 536.2C416.3 531.4 406.6 513.9 411.4 497.2Z" fill="#FFFFFF"/>
+<path id="Needle" d="M449.9 477.1 482.2 364.6" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Feeler" d="M437.2 478.1C426.3 434.4 412.5 411.7 387.8 399.9M460.2 484.7C492.6 453.4 516.3 441.5 543.5 444.6" fill="none" stroke="#FFFFFF" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="White" d="M421.3 495.4C422.5 491 427.1 488.5 431.5 489.7C435.9 491 438.4 495.5 437.1 499.9C435.9 504.3 431.3 506.8 426.9 505.6C422.6 504.3 420 499.8 421.3 495.4Z" fill="#000000"/>
+<path id="White 2" d="M448.7 503.2C449.9 498.9 454.5 496.3 458.9 497.6C463.3 498.8 465.8 503.4 464.5 507.8C463.3 512.2 458.7 514.7 454.3 513.4C450 512.2 447.4 507.6 448.7 503.2Z" fill="#000000"/>
+</g>
+<text id="When" x="36.4" y="930" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="40.00" fill="#000000">তিন দিনে একবার</text>
+<text id="Where" x="36.3" y="982" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">টব, টায়ার, বালতি, ছাদ, এসি</text>
+<text id="Fever" x="806" y="930" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="32.00" fill="#000000" text-anchor="end">জ্বর হলে ডাক্তার দেখান</text>
+<text id="Office" x="806" y="982" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000" text-anchor="end">ওয়ার্ড অফিস</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>শীতের কাপড় দিন</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="38.5" y="283.7" font-family="Chouko-Regular, Chouko" font-weight="400" font-size="222.92" fill="#000000">শীতের কাপড় দিন</text>
+<g id="Jumper">
+<path id="Sweater" d="M525.3 408.79C593.43 449.66 702.44 449.66 770.58 408.79L887.79 460.51C942.29 485.12 969.55 526 988.59 585.93L1097.6 1076.47L964.12 1111.93L901.41 844.82V1226.36H394.46V844.82L331.76 1111.93L198.28 1076.47L307.28 585.93C326.33 526 353.59 485.12 408.09 460.51L525.3 408.79Z" fill="#000000"/>
+<path id="Rim" d="M522.52 408.79C528.08 359.7 767.79 359.7 773.36 408.79C716.07 460.51 579.81 460.51 522.52 408.79Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.4" stroke-linejoin="round"/>
+<path id="Collar" d="M522.52 408.79C528.08 359.7 767.79 359.7 773.36 408.79C716.07 460.51 579.81 460.51 522.52 408.79Z" fill="#000000"/>
+<path id="White line" d="M394.46 1174.63H901.41" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib" d="M408.09 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 2" d="M438.12 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 3" d="M468.02 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 4" d="M498.05 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 5" d="M528.08 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 6" d="M557.98 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 7" d="M588.01 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 8" d="M617.91 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 9" d="M647.94 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 10" d="M677.97 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 11" d="M707.87 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 12" d="M737.9 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 13" d="M767.79 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 14" d="M797.83 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 15" d="M827.86 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 16" d="M857.76 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Rib 17" d="M887.79 1177.28V1223.58" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Knit" d="M402.67 643.21 429.92 678.53 457.17 643.21 484.43 678.53 511.68 643.21 538.93 678.53 566.18 643.21 593.43 678.53 620.69 643.21 647.94 678.53 675.19 643.21 702.44 678.53 729.7 643.21 756.95 678.53 784.2 643.21 811.45 678.53 838.71 643.21 865.96 678.53 893.21 643.21" fill="none" stroke="#FFFFFF" stroke-width="12.3"/>
+<path id="Knit 2" d="M402.67 1019.18 429.92 1054.64 457.17 1019.18 484.43 1054.64 511.68 1019.18 538.93 1054.64 566.18 1019.18 593.43 1054.64 620.69 1019.18 647.94 1054.64 675.19 1019.18 702.44 1054.64 729.7 1019.18 756.95 1054.64 784.2 1019.18 811.45 1054.64 838.71 1019.18 865.96 1054.64 893.21 1019.18" fill="none" stroke="#FFFFFF" stroke-width="12.3"/>
+<path id="Knit 3" d="M399.89 610.4H895.99M399.89 711.34H895.99M399.89 986.51H895.99M399.89 1087.31H895.99" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linejoin="round"/>
+<path id="Snowflake" d="M484.43 771.27 499.58 813.82 540.32 794.35 520.99 835.09 563.4 850.25 520.99 865.4 540.32 906.14 499.58 886.82 484.43 929.36 469.27 886.82 428.53 906.14 447.86 865.4 405.45 850.25 447.86 835.09 428.53 794.35 469.27 813.82 484.43 771.27Z" fill="#FFFFFF"/>
+<path id="Black" d="M469.41 850.25C469.41 842.04 476.08 835.23 484.43 835.23C492.77 835.23 499.44 842.04 499.44 850.25C499.44 858.59 492.77 865.26 484.43 865.26C476.08 865.26 469.41 858.59 469.41 850.25Z" fill="#000000"/>
+<path id="Snowflake 2" d="M647.94 771.27 663.1 813.82 703.83 794.35 684.51 835.09 726.92 850.25 684.51 865.4 703.83 906.14 663.1 886.82 647.94 929.36 632.78 886.82 592.04 906.14 611.37 865.4 568.96 850.25 611.37 835.09 592.04 794.35 632.78 813.82 647.94 771.27Z" fill="#FFFFFF"/>
+<path id="Black 2" d="M632.92 850.25C632.92 842.04 639.6 835.23 647.94 835.23C656.28 835.23 662.96 842.04 662.96 850.25C662.96 858.59 656.28 865.26 647.94 865.26C639.6 865.26 632.92 858.59 632.92 850.25Z" fill="#000000"/>
+<path id="Snowflake 3" d="M811.45 771.27 826.61 813.82 867.35 794.35 848.02 835.09 890.43 850.25 848.02 865.4 867.35 906.14 826.61 886.82 811.45 929.36 796.3 886.82 755.56 906.14 774.89 865.4 732.48 850.25 774.89 835.09 755.56 794.35 796.3 813.82 811.45 771.27Z" fill="#FFFFFF"/>
+<path id="Black 3" d="M796.44 850.25C796.44 842.04 803.11 835.23 811.45 835.23C819.8 835.23 826.47 842.04 826.47 850.25C826.47 858.59 819.8 865.26 811.45 865.26C803.11 865.26 796.44 858.59 796.44 850.25Z" fill="#000000"/>
+<path id="Cuff" d="M353.59 1052 214.68 1016.54M367.21 1000.14 228.31 964.68" fill="none" stroke="#FFFFFF" stroke-width="10.9" stroke-linejoin="round"/>
+<path id="Cuff 2" d="M942.29 1052 1081.2 1016.54M928.67 1000.14 1067.57 964.68" fill="none" stroke="#FFFFFF" stroke-width="10.9" stroke-linejoin="round"/>
+</g>
+<text id="What" x="50.1" y="1298.7" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">সোয়েটার, কম্বল</text>
+<text id="What 2" x="50.1" y="1371" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">শাল, মোজা</text>
+<text id="Terms" x="629.9" y="1298.7" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="38.93" fill="#000000">ধোয়া ও ভালো থাকলেই চলবে</text>
+<text id="Terms 2" x="629.9" y="1371" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="38.93" fill="#000000">১৫ জানুয়ারি পর্যন্ত, পাড়ার ক্লাবে</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

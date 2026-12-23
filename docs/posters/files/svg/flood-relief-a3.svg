@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>বন্যার্তদের পাশে</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="37.2" y="182.1" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="120.20" fill="#000000">বন্যার্তদের পাশে</text>
+<g id="Flood">
+<path id="Palm" d="M596 712C602 582 636 482 676 422" fill="none" stroke="#000000" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leaf" d="M676 422C606 352 526 362 476 422C536 398 606 410 676 422Z" fill="#000000"/>
+<path id="Leaf 2" d="M676 422C636 322 556 282 496 296C566 322 616 372 676 422Z" fill="#000000"/>
+<path id="Leaf 3" d="M676 422C696 322 766 292 806 312C746 332 712 372 676 422Z" fill="#000000"/>
+<path id="Leaf 4" d="M676 422C746 372 796 402 806 462C772 422 726 416 676 422Z" fill="#000000"/>
+<path id="Leaf 5" d="M676 422C636 452 602 502 606 552C626 502 648 462 676 422Z" fill="#000000"/>
+<path id="Leaf 6" d="M676 422C726 452 748 502 740 562C726 506 704 462 676 422Z" fill="#000000"/>
+<path id="Roof" d="M76 712 168 522H408L500 712H76Z" fill="#000000"/>
+<path id="Tin" d="M195 526 123 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 2" d="M221 526 170 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 3" d="M248 526 217 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 4" d="M275 526 264 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 5" d="M301 526 312 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 6" d="M328 526 359 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 7" d="M355 526 406 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Tin 8" d="M381 526 453 712" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<path id="Hen" d="M190 518C164 492 180 456 210 462C220 482 250 486 266 470C260 436 290 422 304 442L322 450L306 458C310 492 290 522 260 522H220L190 518Z" fill="#000000"/>
+<path id="Legs" d="M236 520V536M254 520V536" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M36 692Q100.2 718 164.3 692Q228.5 666 292.7 692Q356.8 718 421 692Q485.2 666 549.3 692Q613.5 718 677.7 692Q741.8 666 806 692V880H36V692Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+<path id="Water" d="M36 692Q100.2 718 164.3 692Q228.5 666 292.7 692Q356.8 718 421 692Q485.2 666 549.3 692Q613.5 718 677.7 692Q741.8 666 806 692V880H36V692Z" fill="#000000"/>
+<path id="Wave" d="M106 723Q164.3 743 222.6 723Q280.9 703 339.2 723Q397.5 743 455.8 723Q514.1 703 572.4 723Q630.7 743 689 723" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wave 2" d="M66 755Q124.3 775 182.6 755Q240.9 735 299.2 755Q357.5 775 415.8 755Q474.1 735 532.4 755Q590.7 775 649 755Q707.3 735 765.6 755" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wave 3" d="M106 786Q164.3 806 222.6 786Q280.9 766 339.2 786Q397.5 806 455.8 786Q514.1 766 572.4 786Q630.7 806 689 786" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wave 4" d="M66 817Q124.3 837 182.6 817Q240.9 797 299.2 817Q357.5 837 415.8 817Q474.1 797 532.4 817Q590.7 837 649 817Q707.3 797 765.6 817" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Wave 5" d="M106 849Q164.3 869 222.6 849Q280.9 829 339.2 849Q397.5 869 455.8 849Q514.1 829 572.4 849Q630.7 869 689 849" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 2" d="M446 738C506 778 686 778 766 722C746 798 686 822 596 822C516 822 466 794 446 738Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+<path id="Boat" d="M446 738C506 778 686 778 766 722C746 798 686 822 596 822C516 822 466 794 446 738Z" fill="#000000"/>
+<path id="Rim 3" d="M524 716H566C570.4 716 574 719.6 574 724V754C574 758.4 570.4 762 566 762H524C519.6 762 516 758.4 516 754V724C516 719.6 519.6 716 524 716Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+<path id="Sack" d="M524 716H566C570.4 716 574 719.6 574 724V754C574 758.4 570.4 762 566 762H524C519.6 762 516 758.4 516 754V724C516 719.6 519.6 716 524 716Z" fill="#000000"/>
+<path id="Rim 4" d="M588 716H630C634.4 716 638 719.6 638 724V754C638 758.4 634.4 762 630 762H588C583.6 762 580 758.4 580 754V724C580 719.6 583.6 716 588 716Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+<path id="Sack 2" d="M588 716H630C634.4 716 638 719.6 638 724V754C638 758.4 634.4 762 630 762H588C583.6 762 580 758.4 580 754V724C580 719.6 583.6 716 588 716Z" fill="#000000"/>
+<path id="Rim 5" d="M652 716H694C698.4 716 702 719.6 702 724V754C702 758.4 698.4 762 694 762H652C647.6 762 644 758.4 644 754V724C644 719.6 647.6 716 652 716Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+<path id="Sack 3" d="M652 716H694C698.4 716 702 719.6 702 724V754C702 758.4 698.4 762 694 762H652C647.6 762 644 758.4 644 754V724C644 719.6 647.6 716 652 716Z" fill="#000000"/>
+</g>
+<text id="What" x="36" y="938" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="37.00" fill="#000000">চাল, ডাল, স্যালাইন</text>
+<text id="What 2" x="36" y="988" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="37.00" fill="#000000">শুকনো খাবার, কাপড়</text>
+<text id="Where" x="448" y="938" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">জমা দিন রাত ৯টা পর্যন্ত</text>
+<text id="Where 2" x="448" y="988" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">কলেজ ছাত্রাবাস, সিলেট</text>
+<g id="Phone">
+<text id="Phone number" x="33.1" y="1092" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="110.19" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

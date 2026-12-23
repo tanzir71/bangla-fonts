@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ইংরেজি বলুন</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="49" y="275.3" font-family="Chhata-Bold, Chhata" font-weight="700" font-size="204.16" fill="#000000">ইংরেজি বলুন</text>
+<g id="Parrot">
+<path id="Tail" d="M866.51 994.43C901.55 1099.55 936.59 1216.35 1018.35 1344.82C1030.03 1228.03 1025.3 1099.55 994.99 982.75L866.51 994.43Z" fill="#000000"/>
+<path id="Rim" d="M924.91 982.75C959.95 1087.87 1018.35 1192.99 1083.7 1251.39C1079.11 1157.95 1053.39 1052.83 1018.35 959.4L924.91 982.75Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+<path id="Tail 2" d="M924.91 982.75C959.95 1087.87 1018.35 1192.99 1083.7 1251.39C1079.11 1157.95 1053.39 1052.83 1018.35 959.4L924.91 982.75Z" fill="#000000"/>
+<path id="Parrot 2" d="M1018.35 1006.11C843.16 1029.47 749.72 889.32 773.08 714.12C777.81 573.97 878.19 503.89 983.31 524.89C1088.43 545.88 1123.47 644.05 1107.06 737.48C1100.11 842.6 1088.43 947.72 1018.35 1006.11Z" fill="#000000"/>
+<path id="Rim 2" d="M787.12 609.01C726.36 609.01 688.96 653.36 705.36 718.85C719.41 700.08 742.77 688.4 777.81 690.76L787.12 609.01Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="18.7" stroke-linejoin="round"/>
+<path id="Beak" d="M787.12 609.01C726.36 609.01 688.96 653.36 705.36 718.85C719.41 700.08 742.77 688.4 777.81 690.76L787.12 609.01Z" fill="#000000"/>
+<path id="White" d="M773.08 700.08C761.4 725.8 770.71 742.21 791.71 749.16L798.8 700.08H773.08Z" fill="#FFFFFF"/>
+<path id="Eye" d="M826.75 620.69C826.75 601.36 842.46 585.65 861.79 585.65C881.25 585.65 896.83 601.36 896.83 620.69C896.83 640.01 881.25 655.73 861.79 655.73C842.46 655.73 826.75 640.01 826.75 620.69Z" fill="#FFFFFF"/>
+<path id="Black" d="M842.04 620.69C842.04 612.34 848.72 605.53 857.2 605.53C865.54 605.53 872.35 612.34 872.35 620.69C872.35 629.03 865.54 635.84 857.2 635.84C848.72 635.84 842.04 629.03 842.04 620.69Z" fill="#000000"/>
+<path id="Collar" d="M791.71 760.84C843.16 807.56 924.91 784.2 971.63 725.8C1006.67 679.09 1053.39 667.41 1100.11 679.09" fill="none" stroke="#FFFFFF" stroke-width="11.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 3" d="M936.59 807.56C1030.03 760.84 1111.79 819.24 1104.83 936.04C1100.11 1052.83 1065.07 1122.91 1018.35 1157.95C959.95 1087.87 913.23 924.36 936.59 807.56Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="18.7" stroke-linejoin="round"/>
+<path id="Wing" d="M936.59 807.56C1030.03 760.84 1111.79 819.24 1104.83 936.04C1100.11 1052.83 1065.07 1122.91 1018.35 1157.95C959.95 1087.87 913.23 924.36 936.59 807.56Z" fill="#000000"/>
+<path id="Feather" d="M983.31 830.92C1041.71 889.32 1053.39 971.08 1036.98 1076.19" fill="none" stroke="#FFFFFF" stroke-width="9.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Feather 2" d="M1025.3 819.24C1074.38 877.64 1081.48 959.4 1065.07 1041.15" fill="none" stroke="#FFFFFF" stroke-width="9.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Feather 3" d="M957.59 877.64C994.99 936.04 1013.62 1006.11 1015.99 1099.55" fill="none" stroke="#FFFFFF" stroke-width="9.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 4" d="M671.44 999.16H1201.75C1210.09 999.16 1216.9 1005.84 1216.9 1014.32C1216.9 1022.66 1210.09 1029.47 1201.75 1029.47H671.44C663.1 1029.47 656.28 1022.66 656.28 1014.32C656.28 1005.84 663.1 999.16 671.44 999.16Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+<path id="Perch" d="M671.44 999.16H1201.75C1210.09 999.16 1216.9 1005.84 1216.9 1014.32C1216.9 1022.66 1210.09 1029.47 1201.75 1029.47H671.44C663.1 1029.47 656.28 1022.66 656.28 1014.32C656.28 1005.84 663.1 999.16 671.44 999.16Z" fill="#000000"/>
+<path id="Rim 5" d="M894.6 989.71V1027.11M927.28 994.43V1029.47" fill="none" stroke="#FFFFFF" stroke-width="29.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Claw" d="M894.6 989.71V1027.11M927.28 994.43V1029.47" fill="none" stroke="#000000" stroke-width="19.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Words">
+<text id="Words 2" x="50.1" y="584" font-family="Dolna-Bold, Dolna" font-weight="700" font-size="119.58" fill="#000000">How</text>
+<text id="Words 3" x="50.1" y="700.8" font-family="Dolna-Bold, Dolna" font-weight="700" font-size="119.58" fill="#000000">are</text>
+<text id="Words 4" x="50.1" y="817.6" font-family="Dolna-Bold, Dolna" font-weight="700" font-size="119.58" fill="#000000">you?</text>
+</g>
+<text id="Terms" x="50.1" y="1009.5" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">তিন মাসে</text>
+<text id="Terms 2" x="50.1" y="1084.5" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">কথা বলার সাহস</text>
+<text id="Address" x="50.1" y="1181.9" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">ব্যাচে ৮ জন</text>
+<text id="Address 2" x="50.1" y="1248.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">২,৫০০ টাকা মাসে</text>
+<text id="Address 3" x="50.1" y="1315.3" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="44.49" fill="#000000">ঝাউতলা, কুমিল্লা</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

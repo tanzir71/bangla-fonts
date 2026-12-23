@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ভর্তি চলছে</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="52.8" y="322" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="272.94" fill="#000000">ভর্তি চলছে</text>
+<g id="Stairs">
+<path id="Stairs 2" d="M50.06 1240.26V1112.34H289.21V984.42H528.36V856.5H767.52V728.58H1006.67V600.66H1245.82V1240.26H50.06Z" fill="#000000"/>
+<path id="School bag" d="M335.51 714.68H371.66C385.43 714.68 396.69 725.94 396.69 739.71V834.26C396.69 848.02 385.43 859.28 371.66 859.28H335.51C321.61 859.28 310.48 848.02 310.48 834.26V739.71C310.48 725.94 321.61 714.68 335.51 714.68Z" fill="#000000"/>
+<path id="White line" d="M327.17 789.76H380" fill="none" stroke="#FFFFFF" stroke-width="8.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leg" d="M407.81 839.82 388.35 906.56 341.07 967.74H371.66" fill="none" stroke="#000000" stroke-width="34.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M413.37 837.04 485.68 778.64 502.36 837.04H532.95" fill="none" stroke="#FFFFFF" stroke-width="51.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leg 2" d="M413.37 837.04 485.68 778.64 502.36 837.04H532.95" fill="none" stroke="#000000" stroke-width="34.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 2" d="M421.72 753.61 410.59 834.26" fill="none" stroke="#FFFFFF" stroke-width="100.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Body" d="M421.72 753.61 410.59 834.26" fill="none" stroke="#000000" stroke-width="80.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim 3" d="M424.5 748.05 471.77 789.76 516.27 750.83" fill="none" stroke="#FFFFFF" stroke-width="43.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Arm" d="M424.5 748.05 471.77 789.76 516.27 750.83" fill="none" stroke="#000000" stroke-width="26.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Head" d="M392.52 661.84C392.52 636.54 413.1 615.96 438.4 615.96C463.71 615.96 484.29 636.54 484.29 661.84C484.29 687.15 463.71 707.73 438.4 707.73C413.1 707.73 392.52 687.15 392.52 661.84Z" fill="#000000"/>
+<path id="Cap" d="M391.13 653.5C391.13 586.76 491.24 586.76 488.46 650.72L519.05 656.28H438.4L391.13 653.5Z" fill="#000000"/>
+<text id="Class" x="169.6" y="1223.6" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="127.92" fill="#FFFFFF" text-anchor="middle">৬</text>
+<text id="Class 2" x="408.8" y="1095.7" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="127.92" fill="#FFFFFF" text-anchor="middle">৭</text>
+<text id="Class 3" x="647.9" y="967.7" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="127.92" fill="#FFFFFF" text-anchor="middle">৮</text>
+<text id="Class 4" x="887.1" y="839.8" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="127.92" fill="#FFFFFF" text-anchor="middle">৯</text>
+<text id="Class 5" x="1126.2" y="711.9" font-family="Nirob-Bold, Nirob" font-weight="700" font-size="127.92" fill="#FFFFFF" text-anchor="middle">১০</text>
+</g>
+<text id="Subject" x="50.1" y="481.1" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">গণিত</text>
+<text id="Subject 2" x="50.1" y="559" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">বিজ্ঞান</text>
+<text id="Subject 3" x="50.1" y="636.8" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">ইংরেজি</text>
+<text id="Name" x="50.6" y="1315.3" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000">আলোর পাঠ কোচিং</text>
+<text id="Address" x="50.5" y="1376.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="40.32" fill="#000000">কলেজ রোড, রাজশাহী</text>
+<text id="Start" x="1245.8" y="1315.3" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="52.84" fill="#000000" text-anchor="end">৫ জানুয়ারি</text>
+<text id="Start label" x="1245.8" y="1376.5" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="40.32" fill="#000000" text-anchor="end">ক্লাস শুরু</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

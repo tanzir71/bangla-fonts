@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>দর্জির দোকান</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="38" y="248.6" font-family="Minar-Medium, Minar" font-weight="500" font-size="200.78" fill="#000000">দর্জির দোকান</text>
+<g id="Sewing machine">
+<path id="Bed" d="M56.8 821.8H695C701.7 821.8 707.1 827.2 707.1 833.9V856C707.1 862.6 701.7 868 695 868H56.8C50.2 868 44.8 862.6 44.8 856V833.9C44.8 827.2 50.2 821.8 56.8 821.8Z" fill="#000000"/>
+<path id="Machine" d="M472.3 821.8C496.4 747.6 492.3 677.3 476.3 631.2H225.4C207.4 631.2 199.3 643.2 199.3 659.3V699.4H113V567C113 520.8 145.2 500.7 185.3 500.7H582.7C638.9 500.7 662.9 536.9 656.9 587C648.9 677.3 646.9 747.6 673 821.8H472.3Z" fill="#000000"/>
+<path id="Needle" d="M157.2 699.4V797.8" fill="none" stroke="#000000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Foot" d="M125.1 791.7H187.3V807.8H125.1V791.7Z" fill="#000000"/>
+<path id="Post" d="M145.2 446.5H167.2C170.6 446.5 173.2 449.2 173.2 452.6V496.7C173.2 500 170.6 502.7 167.2 502.7H145.2C141.8 502.7 139.1 500 139.1 496.7L139.1 452.6C139.1 449.2 141.8 446.5 145.2 446.5Z" fill="#000000"/>
+<path id="Spool" d="M504.4 420.5H552.6C557 420.5 560.6 424.1 560.6 428.5V488.7C560.6 493.1 557 496.7 552.6 496.7H504.4C500 496.7 496.4 493.1 496.4 488.7V428.5C496.4 424.1 500 420.5 504.4 420.5Z" fill="#000000"/>
+<path id="White line" d="M496.4 442.5H560.6M496.4 458.6H560.6M496.4 474.6H560.6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+<path id="Thread" d="M506.4 436.5C416.1 396.4 265.6 426.5 157.2 442.5V699.4" fill="none" stroke="#000000" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Rim" d="M618.8 597.1C618.8 548.3 658.3 508.8 707.1 508.8C755.9 508.8 795.4 548.3 795.4 597.1C795.4 645.8 755.9 685.4 707.1 685.4C658.3 685.4 618.8 645.8 618.8 597.1Z" fill="#FFFFFF"/>
+<path id="Wheel" d="M628.8 597.1C628.8 553.8 663.9 518.8 707.1 518.8C750.3 518.8 785.4 553.8 785.4 597.1C785.4 640.3 750.3 675.3 707.1 675.3C663.9 675.3 628.8 640.3 628.8 597.1Z" fill="#000000"/>
+<path id="White" d="M656.9 597.1C656.9 569.4 679.4 546.9 707.1 546.9C734.8 546.9 757.3 569.4 757.3 597.1C757.3 624.8 734.8 647.2 707.1 647.2C679.4 647.2 656.9 624.8 656.9 597.1Z" fill="#FFFFFF"/>
+<path id="Black line" d="M707.1 536.9V657.3M646.9 597.1H767.3" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Black" d="M690 597.1C690 587.6 697.7 580 707.1 580C716.5 580 724.1 587.6 724.1 597.1C724.1 606.5 716.5 614.1 707.1 614.1C697.7 614.1 690 606.5 690 597.1Z" fill="#000000"/>
+<path id="White line 2" d="M215.4 567H446.2M215.4 583H446.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Flower" d="M544.5 540.9 550.4 560.8 568.6 550.9 558.7 569.1 578.6 575 558.7 580.9 568.6 599.1 550.4 589.1 544.5 609.1 538.6 589.1 520.4 599.1 530.4 580.9 510.4 575 530.4 569.1 520.4 550.9 538.6 560.8 544.5 540.9Z" fill="#FFFFFF"/>
+<path id="Black 2" d="M537.5 575C537.5 571.1 540.6 568 544.5 568C548.4 568 551.6 571.1 551.6 575C551.6 578.9 548.4 582 544.5 582C540.6 582 537.5 578.9 537.5 575Z" fill="#000000"/>
+<path id="White line 3" d="M572.6 787.7C566.6 737.6 576.6 687.4 572.6 637.2" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Table" d="M36 874H806V883H36Z" fill="#000000"/>
+</g>
+<text id="Work" x="36" y="934" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">পাঞ্জাবি, ব্লাউজ</text>
+<text id="Work 2" x="36" y="984" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">সালোয়ার কামিজ</text>
+<text id="Terms" x="458" y="934" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">তিন দিনে ডেলিভারি</text>
+<text id="Terms 2" x="458" y="984" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">বড় বাজার, দিনাজপুর</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot 2">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

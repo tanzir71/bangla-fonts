@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>গেট খালি রাখুন</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="32" y="184.8" font-family="Doptor-Bold, Doptor" font-weight="700" font-size="124.27" fill="#000000">গেট খালি রাখুন</text>
+<g id="Car">
+<path id="Tyre" d="M113 759.7H185.2C194.5 759.7 202 767.2 202 776.5V863.2C202 872.5 194.5 880 185.2 880H113C103.7 880 96.2 872.5 96.2 863.2V776.5C96.2 767.2 103.7 759.7 113 759.7Z" fill="#000000"/>
+<path id="Tyre 2" d="M656.8 759.7H729C738.3 759.7 745.8 767.2 745.8 776.5V863.2C745.8 872.5 738.3 880 729 880H656.8C647.5 880 640 872.5 640 863.2V776.5C640 767.2 647.5 759.7 656.8 759.7Z" fill="#000000"/>
+<path id="Body" d="M93.8 812.6V651.4C93.8 596.1 127.4 576.8 173.2 569.6L240.5 403.6C255 369.9 279 360.2 310.3 360.2H531.7C563 360.2 587 369.9 601.5 403.6L668.8 569.6C714.6 576.8 748.2 596.1 748.2 651.4V812.6H93.8Z" fill="#000000"/>
+<path id="Windscreen" d="M223.7 564.8 279 422.8C286.2 406 295.9 401.2 310.3 401.2H531.7C546.1 401.2 555.8 406 563 422.8L618.3 564.8H223.7Z" fill="#FFFFFF"/>
+<path id="Mirror" d="M60.1 519.1C38.4 519.1 36 569.6 60.1 572H161.1L175.6 528.7L60.1 519.1Z" fill="#000000"/>
+<path id="Mirror 2" d="M781.9 519.1C803.6 519.1 806 569.6 781.9 572H680.9L666.4 528.7L781.9 519.1Z" fill="#000000"/>
+<path id="Lamp" d="M141.9 656.2C141.9 625.7 166.7 600.9 197.2 600.9C227.8 600.9 252.6 625.7 252.6 656.2C252.6 686.8 227.8 711.6 197.2 711.6C166.7 711.6 141.9 686.8 141.9 656.2Z" fill="#FFFFFF"/>
+<path id="Eye" d="M184 673.1C184 661.8 193.1 652.6 204.4 652.6C215.7 652.6 224.9 661.8 224.9 673.1C224.9 684.4 215.7 693.5 204.4 693.5C193.1 693.5 184 684.4 184 673.1Z" fill="#000000"/>
+<path id="Lid" d="M137.1 665.8 262.2 612.9 252.6 584 132.2 596.1 137.1 665.8Z" fill="#000000"/>
+<path id="Lamp 2" d="M589.4 656.2C589.4 625.7 614.2 600.9 644.8 600.9C675.3 600.9 700.1 625.7 700.1 656.2C700.1 686.8 675.3 711.6 644.8 711.6C614.2 711.6 589.4 686.8 589.4 656.2Z" fill="#FFFFFF"/>
+<path id="Eye 2" d="M617.1 673.1C617.1 661.8 626.3 652.6 637.6 652.6C648.9 652.6 658 661.8 658 673.1C658 684.4 648.9 693.5 637.6 693.5C626.3 693.5 617.1 684.4 617.1 673.1Z" fill="#000000"/>
+<path id="Lid 2" d="M704.9 665.8 579.8 612.9 589.4 584 709.8 596.1 704.9 665.8Z" fill="#000000"/>
+<path id="Mouth" d="M317.5 699.5C360.8 644.2 481.2 644.2 524.5 699.5" fill="none" stroke="#FFFFFF" stroke-width="15.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Plate" d="M303.1 730.8H538.9C542.9 730.8 546.1 734 546.1 738V791C546.1 795 542.9 798.2 538.9 798.2H303.1C299.1 798.2 295.9 795 295.9 791V738C295.9 734 299.1 730.8 303.1 730.8Z" fill="#FFFFFF"/>
+<text id="Plate text" x="421" y="778.9" font-family="Doptor-Bold, Doptor" font-weight="700" font-size="45.72" fill="#000000" text-anchor="middle">সরে যাচ্ছি</text>
+<path id="Road" d="M36 880H806V889H36Z" fill="#000000"/>
+</g>
+<text id="What" x="34.7" y="944" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="42.00" fill="#000000">এখানে গাড়ি রাখবেন না</text>
+<text id="Why" x="34.9" y="996" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="30.00" fill="#000000">গাড়ি বের হয়। দরকার হলে ফোন করুন</text>
+<g id="Phone">
+<text id="Phone number" x="32.5" y="1092" font-family="Doptor-Bold, Doptor" font-weight="700" font-size="108.51" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

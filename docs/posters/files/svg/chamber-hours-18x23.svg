@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>চক্ষু বিশেষজ্ঞ</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Specialty" x="52.4" y="296.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="233.46" fill="#000000">চক্ষু বিশেষজ্ঞ</text>
+<text id="Name" x="50.8" y="422.7" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="69.52" fill="#000000">ডা. নাম পদবি</text>
+<text id="Degrees" x="50.1" y="486.6" font-family="Hisab-Regular, Hisab" font-weight="400" font-size="38.93" fill="#000000">এমবিবিএস, এফসিপিএস (চক্ষু)</text>
+<text id="Degrees 2" x="50.1" y="542.3" font-family="Hisab-Regular, Hisab" font-weight="400" font-size="38.93" fill="#000000">বিএমডিসি নিবন্ধন ০০০০০</text>
+<text id="Hours title" x="48.3" y="653.5" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="44.49" fill="#000000">রোগী দেখার সময়</text>
+<g id="Week">
+<text id="Day" x="259.4" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">শনি</text>
+<text id="Day 2" x="411.2" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">রবি</text>
+<text id="Day 3" x="562.9" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">সোম</text>
+<text id="Day 4" x="714.7" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">মঙ্গল</text>
+<text id="Day 5" x="866.4" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">বুধ</text>
+<text id="Day 6" x="1018.2" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">বৃহঃ</text>
+<text id="Day 7" x="1169.9" y="731.4" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="34.76" fill="#000000" text-anchor="middle">শুক্র</text>
+<text id="Part of day" x="50.4" y="830.1" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#000000">সকাল</text>
+<text id="Part of day 2" x="50.4" y="963.6" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#000000">বিকাল</text>
+<text id="Part of day 3" x="50.4" y="1097" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#000000">রাত</text>
+<path id="Open" d="M335.23 750.83H487.07V884.31H335.23V750.83Z" fill="#000000"/>
+<text id="Hours" x="411.2" y="830.1" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৯-১টা</text>
+<path id="Open 2" d="M638.76 750.83H790.6V884.31H638.76V750.83Z" fill="#000000"/>
+<text id="Hours 2" x="714.7" y="830.1" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৯-১টা</text>
+<path id="Open 3" d="M942.29 750.83H1094.13V884.31H942.29V750.83Z" fill="#000000"/>
+<text id="Hours 3" x="1018.2" y="830.1" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৯-১টা</text>
+<path id="Open 4" d="M183.54 884.31H335.23V1017.79H183.54V884.31Z" fill="#000000"/>
+<text id="Hours 4" x="259.4" y="963.6" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৩-৬টা</text>
+<path id="Open 5" d="M487.07 884.31H638.76V1017.79H487.07V884.31Z" fill="#000000"/>
+<text id="Hours 5" x="562.9" y="963.6" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৩-৬টা</text>
+<path id="Open 6" d="M790.6 884.31H942.29V1017.79H790.6V884.31Z" fill="#000000"/>
+<text id="Hours 6" x="866.4" y="963.6" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৩-৬টা</text>
+<path id="Open 7" d="M335.23 1017.79H487.07V1151.27H335.23V1017.79Z" fill="#000000"/>
+<text id="Hours 7" x="411.2" y="1097" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৭-৯টা</text>
+<path id="Open 8" d="M638.76 1017.79H790.6V1151.27H638.76V1017.79Z" fill="#000000"/>
+<text id="Hours 8" x="714.7" y="1097" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৭-৯টা</text>
+<path id="Open 9" d="M942.29 1017.79H1094.13V1151.27H942.29V1017.79Z" fill="#000000"/>
+<text id="Hours 9" x="1018.2" y="1097" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="37.54" fill="#FFFFFF" text-anchor="middle">৭-৯টা</text>
+<path id="Grid" d="M183.54 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 2" d="M335.23 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 3" d="M487.07 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 4" d="M638.76 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 5" d="M790.6 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 6" d="M942.29 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 7" d="M1094.13 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 8" d="M1245.82 750.83V1151.27" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 9" d="M183.54 750.83H1245.82" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 10" d="M183.54 884.31H1245.82" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 11" d="M183.54 1017.79H1245.82" fill="none" stroke="#000000" stroke-width="2.2"/>
+<path id="Grid 12" d="M183.54 1151.27H1245.82" fill="none" stroke="#000000" stroke-width="2.2"/>
+</g>
+<text id="Address" x="50.1" y="1240.3" font-family="Hisab-Regular, Hisab" font-weight="400" font-size="47.27" fill="#000000">চেম্বার: সেবা ভবন, দ্বিতীয় তলা</text>
+<text id="Address 2" x="50.1" y="1307" font-family="Hisab-Regular, Hisab" font-weight="400" font-size="47.27" fill="#000000">হাসপাতাল মোড়, বগুড়া</text>
+<g id="Phone">
+<text id="Phone number" x="43" y="1518.3" font-family="Hisab-SemiBold, Hisab" font-weight="600" font-size="180.25" fill="#000000">০১৭০০ ০০০০০০</text>
+<text id="Phone note" x="50.4" y="1370.6" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="37.54" fill="#000000">সিরিয়ালের জন্য ফোন করুন</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

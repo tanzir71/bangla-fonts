@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>গরু বিক্রি হবে</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="32.5" y="189.7" font-family="Dalan-Black, Dalan" font-weight="900" font-size="133.89" fill="#000000">গরু বিক্রি হবে</text>
+<g id="Bull">
+<path id="Horn" d="M265 451.2C161 451.2 67.4 378.4 77.8 243.2C82 212 109 216.2 113.2 241.1C123.6 316 192.2 355.5 296.2 355.5L265 451.2Z" fill="#000000"/>
+<path id="Horn 2" d="M577 451.2C681 451.2 774.6 378.4 764.2 243.2C760 212 733 216.2 728.8 241.1C718.4 316 649.8 355.5 545.8 355.5L577 451.2Z" fill="#000000"/>
+<path id="Rim" d="M285.8 465.8C202.6 445 109 482.4 88.2 540.6C161 569.8 233.8 555.2 275.4 528.2L285.8 465.8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.6" stroke-linejoin="round"/>
+<path id="Ear" d="M285.8 465.8C202.6 445 109 482.4 88.2 540.6C161 569.8 233.8 555.2 275.4 528.2L285.8 465.8Z" fill="#000000"/>
+<path id="White" d="M231.7 499C192.2 490.7 150.6 505.3 131.9 528.2C171.4 536.5 206.8 532.3 231.7 499Z" fill="#FFFFFF"/>
+<path id="Rim 2" d="M556.2 465.8C639.4 445 733 482.4 753.8 540.6C681 569.8 608.2 555.2 566.6 528.2L556.2 465.8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.6" stroke-linejoin="round"/>
+<path id="Ear 2" d="M556.2 465.8C639.4 445 733 482.4 753.8 540.6C681 569.8 608.2 555.2 566.6 528.2L556.2 465.8Z" fill="#000000"/>
+<path id="White 2" d="M610.3 499C649.8 490.7 691.4 505.3 710.1 528.2C670.6 536.5 635.2 532.3 610.3 499Z" fill="#FFFFFF"/>
+<path id="Rim 3" d="M421 341C504.2 341 587.4 368 595.7 461.6C599.9 565.6 566.6 648.8 552 721.6C566.6 784 545.8 900.5 421 900.5C296.2 900.5 275.4 784 290 721.6C275.4 648.8 242.1 565.6 246.3 461.6C254.6 368 337.8 341 421 341Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.6" stroke-linejoin="round"/>
+<path id="Head" d="M421 341C504.2 341 587.4 368 595.7 461.6C599.9 565.6 566.6 648.8 552 721.6C566.6 784 545.8 900.5 421 900.5C296.2 900.5 275.4 784 290 721.6C275.4 648.8 242.1 565.6 246.3 461.6C254.6 368 337.8 341 421 341Z" fill="#000000"/>
+<path id="Blaze" d="M421 399.2C466.8 430.4 462.6 565.6 452.2 690.4C441.8 721.6 400.2 721.6 389.8 690.4C379.4 565.6 375.2 430.4 421 399.2Z" fill="#FFFFFF"/>
+<path id="Eye" d="M292 540.6C292 529.2 304.1 519.8 319.1 519.8C334 519.8 346.1 529.2 346.1 540.6C346.1 552.1 334 561.4 319.1 561.4C304.1 561.4 292 552.1 292 540.6Z" fill="#FFFFFF"/>
+<path id="Eye 2" d="M309.7 542.7C309.7 535.3 315.8 529.2 323.2 529.2C330.7 529.2 336.8 535.3 336.8 542.7C336.8 550.2 330.7 556.2 323.2 556.2C315.8 556.2 309.7 550.2 309.7 542.7Z" fill="#000000"/>
+<path id="Lid" d="M354.4 507.4 283.7 511.5" fill="none" stroke="#FFFFFF" stroke-width="8.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Eye 3" d="M495.9 540.6C495.9 529.2 508 519.8 522.9 519.8C537.9 519.8 550 529.2 550 540.6C550 552.1 537.9 561.4 522.9 561.4C508 561.4 495.9 552.1 495.9 540.6Z" fill="#FFFFFF"/>
+<path id="Eye 4" d="M505.2 542.7C505.2 535.3 511.3 529.2 518.8 529.2C526.2 529.2 532.3 535.3 532.3 542.7C532.3 550.2 526.2 556.2 518.8 556.2C511.3 556.2 505.2 550.2 505.2 542.7Z" fill="#000000"/>
+<path id="Lid 2" d="M487.6 507.4 558.3 511.5" fill="none" stroke="#FFFFFF" stroke-width="8.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Muzzle" d="M312.8 744.5C312.8 717.4 529.2 717.4 529.2 744.5C547.9 815.2 508.4 873.4 421 873.4C333.6 873.4 294.1 815.2 312.8 744.5Z" fill="#FFFFFF"/>
+<path id="Nostril" d="M353.4 781.9C353.4 767.6 362.2 755.9 373.2 755.9C384.1 755.9 392.9 767.6 392.9 781.9C392.9 796.3 384.1 807.9 373.2 807.9C362.2 807.9 353.4 796.3 353.4 781.9Z" fill="#000000"/>
+<path id="Nostril 2" d="M449.1 781.9C449.1 767.6 457.9 755.9 468.8 755.9C479.8 755.9 488.6 767.6 488.6 781.9C488.6 796.3 479.8 807.9 468.8 807.9C457.9 807.9 449.1 796.3 449.1 781.9Z" fill="#000000"/>
+<path id="Mouth" d="M373.2 840.2C400.2 854.7 441.8 854.7 468.8 840.2" fill="none" stroke="#000000" stroke-width="9.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Forelock" d="M356.5 316C379.4 368 462.6 368 485.5 316C493.8 374.2 462.6 403.4 421 415.8C379.4 403.4 348.2 374.2 356.5 316Z" fill="#000000"/>
+</g>
+<text id="What" x="36" y="932" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">দেশি ষাঁড়</text>
+<text id="What 2" x="36" y="982" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">দুই দাঁত, ১৮০ কেজি</text>
+<text id="Address" x="458" y="932" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">খামারে এসে দেখুন</text>
+<text id="Address 2" x="458" y="982" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">শাহজাদপুর, সিরাজগঞ্জ</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

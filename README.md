@@ -35,7 +35,7 @@ The names in the inspiration column belong to their owners. Every letter here wa
 ## Use on a website
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/tanzir71/bangla-fonts@1.0.0/css/janala.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/tanzir71/bangla-fonts@1.1.0/css/janala.css">
 <style>
   body { font-family: "Janala", "Noto Sans Bengali", sans-serif; }
 </style>

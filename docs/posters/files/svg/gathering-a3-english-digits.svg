@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>ওয়াজ মাহফিল</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<g id="Night">
+<path id="Arch" d="M36 600V270C36 176 243.9 130 421 36C598.1 130 806 176 806 270V600Z" fill="#000000"/>
+<path id="Moon" d="M217 370A204 204 0 1 1 625 370A204 204 0 1 1 217 370Z" fill="#FFFFFF"/>
+<path id="Ground" d="M36 540H806V600H36Z" fill="#000000"/>
+<path id="Dome" d="M312.4 544V455.7H325.3C303.2 387.6 389.7 369.2 421 319.5C452.3 369.2 538.8 387.6 516.7 455.7H529.6V544H312.4Z" fill="#000000"/>
+<path id="Black line" d="M421 323.2V290.1" fill="none" stroke="#000000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Black" d="M430.2 268C431.8 274.1 429.3 280.4 424.1 283.9C418.9 287.4 412.1 287.2 407.1 283.4C402.1 279.7 400 273.2 401.9 267.2C403.8 261.3 409.2 257.2 415.5 257C407.2 256 399.3 260.6 396.2 268.4C393.1 276.1 395.6 285 402.2 289.9C408.9 294.9 418.1 294.8 424.6 289.7C431.2 284.6 433.5 275.7 430.2 268Z" fill="#000000"/>
+<path id="Minaret" d="M249 544V350.8H241.6V336.1H249V303L266.4 257L283.9 303V336.1H291.3V350.8H283.9V544H249Z" fill="#000000"/>
+<path id="Minaret 2" d="M558.1 544V350.8H550.7V336.1H558.1V303L575.6 257L593 303V336.1H600.4V350.8H593V544H558.1Z" fill="#000000"/>
+<path id="Door" d="M389.7 544V490.6C389.7 470.4 411.8 463 421 448.3C430.2 463 452.3 470.4 452.3 490.6V544H389.7Z" fill="#FFFFFF"/>
+<path id="White line" d="M131 214.8V318" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="White" d="M119 318H143L156.8 340.4H105.2L119 318Z" fill="#FFFFFF"/>
+<path id="White 2" d="M105.2 345.5H156.8L165.4 404H96.6L105.2 345.5Z" fill="#FFFFFF"/>
+<path id="White 3" d="M103.5 409.2H158.5L143 428.1H119L103.5 409.2Z" fill="#FFFFFF"/>
+<path id="Black 2" d="M115.5 352.4H146.5L151.6 397.1H110.4L115.5 352.4Z" fill="#000000"/>
+<path id="White 4" d="M131 359.3C141.3 373 139.6 386.8 131 390.2C122.4 386.8 120.7 373 131 359.3Z" fill="#FFFFFF"/>
+<path id="White line 2" d="M711 214.8V318" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="White 5" d="M699 318H723L736.8 340.4H685.2L699 318Z" fill="#FFFFFF"/>
+<path id="White 6" d="M685.2 345.5H736.8L745.4 404H676.6L685.2 345.5Z" fill="#FFFFFF"/>
+<path id="White 7" d="M683.5 409.2H738.5L723 428.1H699L683.5 409.2Z" fill="#FFFFFF"/>
+<path id="Black 3" d="M695.5 352.4H726.5L731.6 397.1H690.4L695.5 352.4Z" fill="#000000"/>
+<path id="White 8" d="M711 359.3C721.3 373 719.6 386.8 711 390.2C702.4 386.8 700.7 373 711 359.3Z" fill="#FFFFFF"/>
+<path id="Star" d="M199.0 184.0L201.7 193.3L211.0 196.0L201.7 198.7L199.0 208.0L196.3 198.7L187.0 196.0L196.3 193.3Z" fill="#FFFFFF"/>
+<path id="Star 2" d="M645.0 178.0L647.7 187.3L657.0 190.0L647.7 192.7L645.0 202.0L642.3 192.7L633.0 190.0L642.3 187.3Z" fill="#FFFFFF"/>
+<path id="Star 3" d="M75.0 253.0L77.0 260.0L84.0 262.0L77.0 264.0L75.0 271.0L73.0 264.0L66.0 262.0L73.0 260.0Z" fill="#FFFFFF"/>
+<path id="Star 4" d="M767.0 253.0L769.0 260.0L776.0 262.0L769.0 264.0L767.0 271.0L765.0 264.0L758.0 262.0L765.0 260.0Z" fill="#FFFFFF"/>
+<path id="Star 5" d="M325.0 116.0L326.8 122.2L333.0 124.0L326.8 125.8L325.0 132.0L323.2 125.8L317.0 124.0L323.2 122.2Z" fill="#FFFFFF"/>
+<path id="Star 6" d="M525.0 112.0L526.8 118.2L533.0 120.0L526.8 121.8L525.0 128.0L523.2 121.8L517.0 120.0L523.2 118.2Z" fill="#FFFFFF"/>
+<path id="Star 7" d="M195.0 471.0L197.0 478.0L204.0 480.0L197.0 482.0L195.0 489.0L193.0 482.0L186.0 480.0L193.0 478.0Z" fill="#FFFFFF"/>
+<path id="Star 8" d="M647.0 461.0L649.0 468.0L656.0 470.0L649.0 472.0L647.0 479.0L645.0 472.0L638.0 470.0L645.0 468.0Z" fill="#FFFFFF"/>
+</g>
+<text id="Headline" x="31.9" y="726.5" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="119.47" fill="#000000">ওয়াজ মাহফিল</text>
+<text id="Date" x="34.6" y="808.5" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="40.00" fill="#000000">১৫ জানুয়ারি, শুক্রবার</text>
+<text id="Time" x="36.4" y="860.5" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="36.00" fill="#000000">বাদ আসর</text>
+<text id="Place" x="36" y="910.5" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="31.00" fill="#000000">ঈদগাহ মাঠ, নতুন বাজার</text>
+<text id="Place 2" x="36" y="952.5" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="31.00" fill="#000000">ময়মনসিংহ</text>
+<text id="Role" x="450.4" y="798.5" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="24.00" fill="#000000">প্রধান মেহমান</text>
+<text id="Speaker" x="452.3" y="836.5" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="34.00" fill="#000000">মাওলানা নাম পদবি</text>
+<text id="Role 2" x="452.2" y="882.5" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="24.00" fill="#000000">সভাপতি</text>
+<text id="Speaker 2" x="452.3" y="920.5" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="34.00" fill="#000000">হাফেজ নাম পদবি</text>
+<text id="Women" x="452.3" y="952.5" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="26.00" fill="#000000">মহিলাদের বসার ব্যবস্থা আছে</text>
+<g id="Phone">
+<text id="Phone number" x="31.5" y="1092" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="117.24" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

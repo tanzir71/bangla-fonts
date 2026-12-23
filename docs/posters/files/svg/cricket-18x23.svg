@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ক্রিকেট টুর্নামেন্ট</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="54.1" y="402.6" font-family="Jontro-Bold, Jontro" font-weight="700" font-size="403.16" fill="#000000">ক্রিকেট</text>
+<g id="Bowled">
+<path id="Stump" d="M143.63 680.2H162.26C168.8 680.2 173.94 685.48 173.94 691.88V1217.46C173.94 1223.85 168.8 1229.14 162.26 1229.14H143.63C137.1 1229.14 131.95 1223.85 131.95 1217.46V691.88C131.95 685.48 137.1 680.2 143.63 680.2Z" fill="#000000"/>
+<path id="White line" d="M131.95 726.92H173.94M131.95 1135.7H173.94" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Stump 2" d="M428.25 701.47 446.19 706.89C452.31 708.84 455.78 715.38 453.97 721.49L300.33 1224.13C298.39 1230.25 291.85 1233.73 285.73 1231.92L267.8 1226.36C261.68 1224.55 258.2 1218.02 260.01 1211.76L413.79 709.26C415.6 703 422.13 699.52 428.25 701.47Z" fill="#000000"/>
+<path id="White line 2" d="M403.5 742.77 443.69 755M283.93 1133.62 324.11 1145.99" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Stump 3" d="M377.64 680.2 396.41 680.89C402.81 681.03 407.81 686.45 407.67 692.99L389.32 1218.15C389.04 1224.69 383.62 1229.69 377.22 1229.42L358.45 1228.86C352.06 1228.58 347.05 1223.16 347.19 1216.76L365.54 691.46C365.82 685.06 371.24 679.92 377.64 680.2Z" fill="#000000"/>
+<path id="White line 3" d="M364.43 726.5 406.42 727.89M350.11 1135.01 392.1 1136.54" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linejoin="round"/>
+<path id="Bail" d="M146.13 623.19 160.87 611.79 156.56 606.23 211.76 563.12 216.07 568.55 230.81 557.14 243.74 573.69 229.14 585.09 233.45 590.65 178.11 633.76 173.8 628.33 159.06 639.74 146.13 623.19Z" fill="#000000"/>
+<path id="Bail 2" d="M400.17 543.66 417.27 551.17 420.05 544.77 484.01 573.27 481.23 579.67 498.33 587.32 489.71 606.5 472.61 599 469.83 605.39 405.87 576.89 408.65 570.49 391.54 562.85 400.17 543.66Z" fill="#000000"/>
+<path id="Rim" d="M607.2 651.28C682.28 482.9 879.45 407.12 1047.83 482.06C1216.21 557.14 1291.99 754.31 1217.04 922.69C1141.96 1091.07 944.8 1166.85 776.42 1091.9C608.03 1016.82 532.26 819.66 607.2 651.28Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="33.4" stroke-linejoin="round"/>
+<path id="Ball" d="M607.2 651.28C682.28 482.9 879.45 407.12 1047.83 482.06C1216.21 557.14 1291.99 754.31 1217.04 922.69C1141.96 1091.07 944.8 1166.85 776.42 1091.9C608.03 1016.82 532.26 819.66 607.2 651.28Z" fill="#000000"/>
+<path id="Seam" d="M1041.71 479.42C1020.99 689.37 912.4 933.26 770.3 1089.12" fill="none" stroke="#FFFFFF" stroke-width="12.5" stroke-linejoin="round"/>
+<path id="Stitches" d="M994.3 462.87C975.25 668.94 866.65 912.82 726.22 1064.93" fill="none" stroke="#FFFFFF" stroke-width="36.2" stroke-dasharray="11.12 18.08" stroke-linejoin="round"/>
+<path id="Stitches 2" d="M1086.34 502.36C1066.74 709.67 958.14 953.56 817.15 1106.92" fill="none" stroke="#FFFFFF" stroke-width="36.2" stroke-dasharray="11.12 18.08" stroke-linejoin="round"/>
+<path id="Shine" d="M726.78 594.83C772.94 542.41 828.97 515.57 884.45 503.75" fill="none" stroke="#FFFFFF" stroke-width="20.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Ground" d="M50.06 1229.14H1245.82V1241.65H50.06V1229.14Z" fill="#000000"/>
+</g>
+<text id="Kind" x="50.9" y="1326.5" font-family="Jontro-Bold, Jontro" font-weight="700" font-size="86.21" fill="#000000">টুর্নামেন্ট</text>
+<text id="Format" x="48.6" y="1393.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">১৬ দল, ৮ ওভার, টেপ টেনিস</text>
+<text id="Date" x="1245.8" y="1320.9" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000" text-anchor="end">২১ ফেব্রুয়ারি</text>
+<text id="Place" x="1245.8" y="1393.2" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000" text-anchor="end">কলেজ মাঠ, যশোর</text>
+<g id="Phone">
+<text id="Phone number" x="44.6" y="1518.3" font-family="Jontro-Bold, Jontro" font-weight="700" font-size="160.72" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

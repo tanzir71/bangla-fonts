@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>রাজশাহীর আম</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="35.4" y="175.5" font-family="Chhata-Bold, Chhata" font-weight="700" font-size="111.77" fill="#000000">রাজশাহীর আম</text>
+<g id="Mango">
+<path id="Mango 2" d="M447.6 376.2C605.7 340.9 732.2 473 713.6 638.5C698.7 781.7 555.5 876.6 375.1 871C276.5 867.3 172.3 831.9 137 783.6C124 763.1 142.6 748.2 164.9 750.1C202.1 752 205.8 701.7 209.5 647.8C218.8 502.7 317.4 400.4 447.6 376.2Z" fill="#000000"/>
+<path id="Shine" d="M650.3 519.5C678.2 629.2 626.2 738.9 527.6 791" fill="none" stroke="#FFFFFF" stroke-width="22.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Shine 2" d="M486.7 807.8 471.8 811.5" fill="none" stroke="#FFFFFF" stroke-width="22.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Stalk" d="M443.9 378.1C442 348.3 451.3 326 469.9 309.3" fill="none" stroke="#000000" stroke-width="18.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Leaf" d="M462.5 316.7C525.7 227.4 661.5 216.3 752.6 279.5C667.1 335.3 546.2 363.2 462.5 316.7Z" fill="#000000"/>
+<path id="Vein" d="M496 311.1C568.5 281.4 639.2 273.9 708 281.4" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Sticker" d="M238.8 618.5C228.8 561.9 272.8 506.9 336.9 495.6C401.1 484.3 461.2 520.9 471.2 577.5C481.2 634.1 437.2 689.1 373.1 700.4C308.9 711.7 248.8 675.1 238.8 618.5Z" fill="#FFFFFF"/>
+<path id="Sticker 2" d="M252.6 616.1C243.9 566.6 282.6 518.4 339.2 508.4C395.8 498.4 448.7 530.4 457.4 579.9C466.1 629.4 427.4 677.6 370.8 687.6C314.2 697.6 261.3 665.6 252.6 616.1Z" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="Unit" x="349.4" y="566.5" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000" text-anchor="middle" transform="rotate(-10 349.4 566.5)">কেজি</text>
+<text id="Price" x="361.9" y="637.4" font-family="Chhata-Bold, Chhata" font-weight="700" font-size="84.00" fill="#000000" text-anchor="middle" transform="rotate(-10 361.9 637.4)">৯০</text>
+<text id="Unit 2" x="367.8" y="670.9" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="28.00" fill="#000000" text-anchor="middle" transform="rotate(-10 367.8 670.9)">টাকা</text>
+</g>
+<text id="What" x="36" y="930" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="40.00" fill="#000000">হিমসাগর, ল্যাংড়া</text>
+<text id="What 2" x="36" y="980" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="40.00" fill="#000000">আম্রপালি</text>
+<text id="Terms" x="428" y="930" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">গাছ থেকে সরাসরি বাসায়</text>
+<text id="Terms 2" x="428" y="980" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="31.00" fill="#000000">কমপক্ষে ১০ কেজি</text>
+<g id="Phone">
+<text id="Phone number" x="33.1" y="1092" font-family="Chhata-Bold, Chhata" font-weight="700" font-size="102.93" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

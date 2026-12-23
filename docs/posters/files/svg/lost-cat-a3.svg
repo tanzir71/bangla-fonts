@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="1191" viewBox="0 0 842 1191">
+<title>বিড়াল হারিয়েছে</title>
+<path id="Paper" d="M0 0H842V1191H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="37.3" y="185.6" font-family="Britto-Bold, Britto" font-weight="700" font-size="127.50" fill="#000000">বিড়াল হারিয়েছে</text>
+<g id="Cat">
+<path id="Tail" d="M644 892C784 912 824 782 756 718C734 696 708 706 704 728" fill="none" stroke="#000000" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Body" d="M326 932C298 782 344 670 390 608H598C644 670 690 782 662 932H326Z" fill="#000000"/>
+<path id="Rim" d="M328 502 318 318C318 304 334 300 344 310L410 376C460 360 528 360 578 376L644 310C654 300 670 304 670 318L660 502C660 602 584 646 494 646C404 646 328 602 328 502Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+<path id="Head" d="M328 502 318 318C318 304 334 300 344 310L410 376C460 360 528 360 578 376L644 310C654 300 670 304 670 318L660 502C660 602 584 646 494 646C404 646 328 602 328 502Z" fill="#000000"/>
+<path id="Eye" d="M382 492C382 472.1 399.9 456 422 456C444.1 456 462 472.1 462 492C462 511.9 444.1 528 422 528C399.9 528 382 511.9 382 492Z" fill="#FFFFFF"/>
+<path id="Eye 2" d="M413 492C413 474.3 417 460 422 460C427 460 431 474.3 431 492C431 509.7 427 524 422 524C417 524 413 509.7 413 492Z" fill="#000000"/>
+<path id="Whisker" d="M442 576 298 556M442 592 304 602" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Paw" d="M474 932V862" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+<path id="Eye 3" d="M526 492C526 472.1 543.9 456 566 456C588.1 456 606 472.1 606 492C606 511.9 588.1 528 566 528C543.9 528 526 511.9 526 492Z" fill="#FFFFFF"/>
+<path id="Eye 4" d="M557 492C557 474.3 561 460 566 460C571 460 575 474.3 575 492C575 509.7 571 524 566 524C561 524 557 509.7 557 492Z" fill="#000000"/>
+<path id="Whisker 2" d="M546 576 690 556M546 592 684 602" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Paw 2" d="M514 932V862" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+<path id="Nose" d="M474 542H514L494 564L474 542Z" fill="#FFFFFF"/>
+<path id="Mouth" d="M494 564V580C494 596 468 598 464 584M494 580C494 596 520 598 524 584" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="Name" x="494" y="836" font-family="Britto-Bold, Britto" font-weight="700" font-size="92.00" fill="#FFFFFF" text-anchor="middle">মিনি</text>
+</g>
+<text id="Looks" x="36" y="420" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">কালো রং</text>
+<text id="Looks 2" x="36" y="474" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">চোখ হলুদ</text>
+<text id="Looks 3" x="36" y="528" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="38.00" fill="#000000">গলায় ঘণ্টি</text>
+<text id="Label" x="35.1" y="612" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="24.00" fill="#000000">শেষ দেখা</text>
+<text id="Seen" x="36" y="656" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000">২০ ডিসেম্বর</text>
+<text id="Seen 2" x="36" y="704" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000">লেক রোড</text>
+<text id="Seen 3" x="36" y="752" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="34.00" fill="#000000">ধানমন্ডি</text>
+<text id="Label 2" x="34.7" y="836" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="24.00" fill="#000000">পুরস্কার</text>
+<text id="Reward" x="33.1" y="890" font-family="Britto-Bold, Britto" font-weight="700" font-size="50.00" fill="#000000">২,০০০ ৳</text>
+<g id="Phone">
+<text id="Phone number" x="32.8" y="1092" font-family="Britto-Bold, Britto" font-weight="700" font-size="98.45" fill="#000000">০১৭০০ ০০০০০০</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M36 1120H806V1121.6H36Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="36" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M131.3 1148L279.3 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="মুদ্রণ, স্থান" x="297.3" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M372.1 1148L540.7 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+<text id="তুলে নেব" x="558.7" y="1146" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="18.00" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M629.9 1148L802 1148" fill="none" stroke="#000000" stroke-width="1.4"/>
+</g>
+</svg>

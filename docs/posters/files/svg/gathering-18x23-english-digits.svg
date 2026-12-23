@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ওয়াজ মাহফিল</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<g id="Night">
+<path id="Arch" d="M50.06 834.26V375.42C50.06 244.72 372.91 180.76 647.94 50.06C922.97 180.76 1245.82 244.72 1245.82 375.42V834.26H50.06Z" fill="#000000"/>
+<path id="Moon" d="M364.29 514.46C364.29 357.8 491.29 230.81 647.94 230.81C804.59 230.81 931.59 357.8 931.59 514.46C931.59 671.11 804.59 798.11 647.94 798.11C491.29 798.11 364.29 671.11 364.29 514.46Z" fill="#FFFFFF"/>
+<path id="Ground" d="M50.06 750.83H1245.82V834.26H50.06V750.83Z" fill="#000000"/>
+<path id="Dome" d="M496.94 756.39V633.62H514.88C484.15 538.93 604.42 513.35 647.94 444.24C691.46 513.35 811.73 538.93 781 633.62H798.94V756.39H496.94Z" fill="#000000"/>
+<path id="Black line" d="M647.94 449.39V403.36" fill="none" stroke="#000000" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Black" d="M660.73 372.63C662.96 381.12 659.48 389.88 652.25 394.74C645.02 399.61 635.56 399.33 628.61 394.05C621.66 388.9 618.74 379.86 621.38 371.52C624.02 363.32 631.53 357.62 640.29 357.34C628.75 355.95 617.77 362.35 613.46 373.19C609.15 383.9 612.62 396.27 621.8 403.09C631.12 410.04 643.91 409.9 652.95 402.81C662.12 395.72 665.32 383.34 660.73 372.63Z" fill="#000000"/>
+<path id="Minaret" d="M408.79 756.39V487.76H398.5V467.32H408.79V421.3L432.98 357.34L457.31 421.3V467.32H467.6V487.76H457.31V756.39H408.79Z" fill="#000000"/>
+<path id="Minaret 2" d="M838.57 756.39V487.76H828.28V467.32H838.57V421.3L862.9 357.34L887.09 421.3V467.32H897.38V487.76H887.09V756.39H838.57Z" fill="#000000"/>
+<path id="Door" d="M604.42 756.39V682.14C604.42 654.06 635.15 643.77 647.94 623.33C660.73 643.77 691.46 654.06 691.46 682.14V756.39H604.42Z" fill="#FFFFFF"/>
+<path id="White line" d="M244.72 298.66V442.16" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="White" d="M228.03 442.16H261.4L280.59 473.3H208.84L228.03 442.16Z" fill="#FFFFFF"/>
+<path id="White 2" d="M208.84 480.39H280.59L292.55 561.73H196.88L208.84 480.39Z" fill="#FFFFFF"/>
+<path id="White 3" d="M206.48 568.96H282.95L261.4 595.24H228.03L206.48 568.96Z" fill="#FFFFFF"/>
+<path id="Black 2" d="M223.16 489.99H266.27L273.36 552.14H216.07L223.16 489.99Z" fill="#000000"/>
+<path id="White 4" d="M244.72 499.58C259.04 518.63 256.67 537.82 244.72 542.55C232.76 537.82 230.39 518.63 244.72 499.58Z" fill="#FFFFFF"/>
+<path id="White line 2" d="M1051.16 298.66V442.16" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="White 5" d="M1034.48 442.16H1067.85L1087.04 473.3H1015.29L1034.48 442.16Z" fill="#FFFFFF"/>
+<path id="White 6" d="M1015.29 480.39H1087.04L1098.99 561.73H1003.33L1015.29 480.39Z" fill="#FFFFFF"/>
+<path id="White 7" d="M1012.93 568.96H1089.4L1067.85 595.24H1034.48L1012.93 568.96Z" fill="#FFFFFF"/>
+<path id="Black 3" d="M1029.61 489.99H1072.72L1079.81 552.14H1022.52L1029.61 489.99Z" fill="#000000"/>
+<path id="White 8" d="M1051.16 499.58C1065.49 518.63 1063.12 537.82 1051.16 542.55C1039.21 537.82 1036.84 518.63 1051.16 499.58Z" fill="#FFFFFF"/>
+<path id="Star" d="M339.26 255.84 343.02 268.77 355.95 272.52 343.02 276.28 339.26 289.21 335.51 276.28 322.58 272.52 335.51 268.77 339.26 255.84Z" fill="#FFFFFF"/>
+<path id="Star 2" d="M959.4 247.5 963.15 260.43 976.08 264.18 963.15 267.94 959.4 280.87 955.64 267.94 942.71 264.18 955.64 260.43 959.4 247.5Z" fill="#FFFFFF"/>
+<path id="Star 3" d="M166.85 351.78 169.63 361.51 179.37 364.29 169.63 367.07 166.85 376.81 164.07 367.07 154.34 364.29 164.07 361.51 166.85 351.78Z" fill="#FFFFFF"/>
+<path id="Star 4" d="M1129.03 351.78 1131.81 361.51 1141.54 364.29 1131.81 367.07 1129.03 376.81 1126.25 367.07 1116.51 364.29 1126.25 361.51 1129.03 351.78Z" fill="#FFFFFF"/>
+<path id="Star 5" d="M514.46 161.29 516.96 169.91 525.58 172.41 516.96 174.92 514.46 183.54 511.96 174.92 503.34 172.41 511.96 169.91 514.46 161.29Z" fill="#FFFFFF"/>
+<path id="Star 6" d="M792.54 155.73 795.05 164.35 803.67 166.85 795.05 169.35 792.54 177.97 790.04 169.35 781.42 166.85 790.04 164.35 792.54 155.73Z" fill="#FFFFFF"/>
+<path id="Star 7" d="M333.7 654.89 336.48 664.62 346.22 667.41 336.48 670.19 333.7 679.92 330.92 670.19 321.19 667.41 330.92 664.62 333.7 654.89Z" fill="#FFFFFF"/>
+<path id="Star 8" d="M962.18 640.99 964.96 650.72 974.69 653.5 964.96 656.28 962.18 666.02 959.4 656.28 949.66 653.5 959.4 650.72 962.18 640.99Z" fill="#FFFFFF"/>
+</g>
+<text id="Headline" x="43.7" y="1022.5" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="185.53" fill="#000000">ওয়াজ মাহফিল</text>
+<text id="Date" x="48.2" y="1136.5" font-family="Kolom-Bold, Kolom" font-weight="700" font-size="55.62" fill="#000000">১৫ জানুয়ারি, শুক্রবার</text>
+<text id="Time" x="50.6" y="1208.8" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="50.06" fill="#000000">বাদ আসর</text>
+<text id="Place" x="50.1" y="1278.4" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="43.10" fill="#000000">ঈদগাহ মাঠ, নতুন বাজার</text>
+<text id="Place 2" x="50.1" y="1336.8" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="43.10" fill="#000000">ময়মনসিংহ</text>
+<text id="Role" x="688.9" y="1122.6" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="33.37" fill="#000000">প্রধান মেহমান</text>
+<text id="Speaker" x="691.5" y="1175.5" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="47.27" fill="#000000">মাওলানা নাম পদবি</text>
+<text id="Role 2" x="691.4" y="1239.4" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="33.37" fill="#000000">সভাপতি</text>
+<text id="Speaker 2" x="691.5" y="1292.3" font-family="Kolom-SemiBold, Kolom" font-weight="600" font-size="47.27" fill="#000000">হাফেজ নাম পদবি</text>
+<text id="Women" x="691.4" y="1336.8" font-family="Kolom-Regular, Kolom" font-weight="400" font-size="36.15" fill="#000000">মহিলাদের বসার ব্যবস্থা আছে</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>

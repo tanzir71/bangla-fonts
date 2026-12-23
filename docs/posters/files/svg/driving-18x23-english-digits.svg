@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="1656" viewBox="0 0 1296 1656">
+<title>ড্রাইভিং শিখুন</title>
+<path id="Paper" d="M0 0H1296V1656H0Z" fill="#FFFFFF"/>
+<text id="Headline" x="68.3" y="282.1" font-family="Doptor-Bold, Doptor" font-weight="700" font-size="211.60" fill="#000000">ড্রাইভিং শিখুন</text>
+<g id="Cabin">
+<path id="Cabin 2" d="M50.06 425.47H1245.82V1204.11H50.06V425.47Z" fill="#000000"/>
+<path id="Windscreen" d="M177.97 486.65H1117.9L1198.55 908.23H97.33L177.97 486.65Z" fill="#FFFFFF"/>
+<path id="Road" d="M620.13 635.7H675.75L1023.36 908.23H272.52L620.13 635.7Z" fill="#000000"/>
+<path id="Road mark" d="M643.21 652.11H652.67L655.03 682.01H640.85L643.21 652.11Z" fill="#FFFFFF"/>
+<path id="Road mark 2" d="M638.62 712.04H657.26L661.01 761.12H634.87L638.62 712.04Z" fill="#FFFFFF"/>
+<path id="Road mark 3" d="M631.53 804.64H664.35L671.02 891.82H624.86L631.53 804.64Z" fill="#FFFFFF"/>
+<path id="Horizon" d="M149.47 635.7H1146.41" fill="none" stroke="#000000" stroke-width="9.7"/>
+<path id="Rim" d="M531.14 481.09H764.74C780.03 481.09 792.54 493.6 792.54 508.9V545.05C792.54 560.34 780.03 572.86 764.74 572.86H531.14C515.85 572.86 503.34 560.34 503.34 545.05V508.9C503.34 493.6 515.85 481.09 531.14 481.09Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22.2" stroke-linejoin="round"/>
+<path id="Mirror" d="M531.14 481.09H764.74C780.03 481.09 792.54 493.6 792.54 508.9V545.05C792.54 560.34 780.03 572.86 764.74 572.86H531.14C515.85 572.86 503.34 560.34 503.34 545.05V508.9C503.34 493.6 515.85 481.09 531.14 481.09Z" fill="#000000"/>
+<path id="White" d="M539.49 500.55H756.39C764.04 500.55 770.3 506.81 770.3 514.46V539.49C770.3 547.13 764.04 553.39 756.39 553.39H539.49C531.84 553.39 525.58 547.13 525.58 539.49V514.46C525.58 506.81 531.84 500.55 539.49 500.55Z" fill="#FFFFFF"/>
+<path id="Black" d="M634.04 436.59H661.84V492.21H634.04V436.59Z" fill="#000000"/>
+<path id="Tree" d="M230.81 641.27V589.82" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round"/>
+<path id="Tree 2" d="M230.81 486.93 273.91 610.68H187.71L230.81 486.93Z" fill="#000000"/>
+<path id="Tree 3" d="M314.24 641.27V606.5" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round"/>
+<path id="Tree 4" d="M314.24 536.98 343.44 620.41H285.04L314.24 536.98Z" fill="#000000"/>
+<path id="Tree 5" d="M1020.57 641.27V585.65" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round"/>
+<path id="Tree 6" d="M1020.57 474.41 1067.85 607.9H973.3L1020.57 474.41Z" fill="#000000"/>
+<path id="Tree 7" d="M937.15 641.27V609.29" fill="none" stroke="#000000" stroke-width="12.5" stroke-linejoin="round"/>
+<path id="Tree 8" d="M937.15 545.33 963.57 621.8H910.73L937.15 545.33Z" fill="#000000"/>
+<path id="Rim 2" d="M319.8 1204.11C305.89 959.4 461.62 828.7 647.94 828.7C834.26 828.7 989.98 959.4 976.08 1204.11" fill="none" stroke="#FFFFFF" stroke-width="86.2" stroke-linejoin="round"/>
+<path id="Steering wheel" d="M319.8 1204.11C305.89 959.4 461.62 828.7 647.94 828.7C834.26 828.7 989.98 959.4 976.08 1204.11" fill="none" stroke="#000000" stroke-width="58.4" stroke-linejoin="round"/>
+<path id="Rim 3" d="M355.95 1087.31C467.18 1070.63 492.21 1001.11 556.17 995.55H739.71C803.67 1001.11 828.7 1070.63 939.93 1087.31L934.37 1162.4C850.94 1154.06 792.54 1179.08 756.39 1204.11H539.49C503.34 1179.08 444.94 1154.06 361.51 1162.4L355.95 1087.31Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="25" stroke-linejoin="round"/>
+<path id="Spoke" d="M355.95 1087.31C467.18 1070.63 492.21 1001.11 556.17 995.55H739.71C803.67 1001.11 828.7 1070.63 939.93 1087.31L934.37 1162.4C850.94 1154.06 792.54 1179.08 756.39 1204.11H539.49C503.34 1179.08 444.94 1154.06 361.51 1162.4L355.95 1087.31Z" fill="#000000"/>
+<path id="Horn" d="M597.88 1098.44C597.88 1070.77 620.27 1048.38 647.94 1048.38C675.61 1048.38 697.99 1070.77 697.99 1098.44C697.99 1126.11 675.61 1148.49 647.94 1148.49C620.27 1148.49 597.88 1126.11 597.88 1098.44Z" fill="none" stroke="#FFFFFF" stroke-width="11.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Terms" x="50.1" y="1284.8" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">৩০ দিনের কোর্স</text>
+<text id="Terms 2" x="50.1" y="1357.1" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="55.62" fill="#000000">৬,০০০ টাকা</text>
+<text id="Address" x="657.7" y="1284.8" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">মেয়েদের জন্য নারী প্রশিক্ষক</text>
+<text id="Address 2" x="657.7" y="1357.1" font-family="Nirob-Regular, Nirob" font-weight="400" font-size="41.71" fill="#000000">মিরপুর ১, মাজার রোড</text>
+<g id="Phone">
+<text id="Phone number" x="43.1" y="1518.3" font-family="Dolna-SemiBold, Dolna" font-weight="600" font-size="182.06" fill="#000000">01700 000000</text>
+</g>
+<g id="Foot">
+<path id="Foot line" d="M50.06 1557.28H1245.82V1559.5H50.06V1557.28Z" fill="#000000"/>
+<text id="প্রকাশক, স্থান" x="50.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">প্রকাশক, স্থান</text>
+<path id="Write here" d="M182.56 1596.21H430.06" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="মুদ্রণ, স্থান" x="455.1" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">মুদ্রণ, স্থান</text>
+<path id="Write here 2" d="M559.09 1596.21H835.23" fill="none" stroke="#000000" stroke-width="1.9"/>
+<text id="তুলে নেব" x="860.2" y="1593.4" font-family="Nirob-SemiBold, Nirob" font-weight="600" font-size="25.03" fill="#000000">তুলে নেব</text>
+<path id="Write here 3" d="M959.26 1596.21H1240.26" fill="none" stroke="#000000" stroke-width="1.9"/>
+</g>
+</svg>
