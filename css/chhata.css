@@ -1,0 +1,22 @@
+/* Chhata 1.0.0 | SIL Open Font License 1.1 | github.com/tanzir71/bangla-fonts */
+@font-face {
+  font-family: "Chhata";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Chhata-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chhata";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Chhata-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chhata";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Chhata-Bold.woff2") format("woff2");
+}

@@ -1,0 +1,29 @@
+/* Nirob 1.0.0 | SIL Open Font License 1.1 | github.com/tanzir71/bangla-fonts */
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-Light.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-Bold.woff2") format("woff2");
+}

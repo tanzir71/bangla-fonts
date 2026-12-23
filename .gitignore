@@ -1,0 +1,9 @@
+handover/
+_to_delete/
+Claude outputs/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

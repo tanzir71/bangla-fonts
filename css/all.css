@@ -1,0 +1,323 @@
+/* Bangla Fonts 1.0.0 | SIL Open Font License 1.1 | github.com/tanzir71/bangla-fonts */
+@font-face {
+  font-family: "Janala";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/woff2/Janala-Light.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Janala";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Janala-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Janala";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Janala-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Janala";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Janala-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Jontro";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Jontro-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Jontro";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Jontro-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Jontro";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Jontro-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bindu";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Bindu-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Puthi";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Puthi-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chouko";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Chouko-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chhata";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Chhata-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chhata";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Chhata-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Chhata";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Chhata-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Uthan";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Uthan-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Uthan";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Uthan-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Uthan";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Uthan-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Dheu";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Dheu-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nolok";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Nolok-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bera";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Bera-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bera";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Bera-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bera";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Bera-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Dolna";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Dolna-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Dolna";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Dolna-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Dolna";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Dolna-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-Light.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nirob";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Nirob-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Doptor";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Doptor-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Doptor";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Doptor-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Doptor";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Doptor-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hisab";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Hisab-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hisab";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Hisab-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hisab";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Hisab-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Britto";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/woff2/Britto-Light.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Britto";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Britto-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Britto";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Britto-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Britto";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Britto-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Minar";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/woff2/Minar-Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Dalan";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts/woff2/Dalan-Black.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nodi";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Nodi-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Khagra";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Khagra-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kolom";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Kolom-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kolom";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/woff2/Kolom-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kolom";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/woff2/Kolom-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Shila";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/woff2/Shila-Regular.woff2") format("woff2");
+}

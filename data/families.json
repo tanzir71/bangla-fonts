@@ -1,0 +1,1027 @@
+{
+ "repo": "tanzir71/bangla-fonts",
+ "site": "https://tanzir71.github.io/bangla-fonts/",
+ "cdn": "https://cdn.jsdelivr.net/gh/tanzir71/bangla-fonts@{version}/",
+ "author": {
+  "name": "Tanzir Rahman",
+  "url": "https://tanziro.com"
+ },
+ "families": [
+  {
+   "slug": "janala",
+   "name": "Janala",
+   "bangla": "জানালা",
+   "meaning": "Window",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Light",
+     "weight": 300,
+     "file": "Janala-Light"
+    },
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Janala-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Janala-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Janala-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#0B2923",
+   "ink": "#DAE8E1",
+   "note": "Open, squared counters and a flat baseline from Kufi signage, drawn with the even strokes of a grotesk.",
+   "line": "জানালার পাশে নদী, নদীর পাশে শহর",
+   "drawGlyph": "জ",
+   "drawNotes": [
+    {
+     "title": "Open counters",
+     "text": "Bowls are wide and squared, so letters stay clear at small sizes and from a distance."
+    },
+    {
+     "title": "Flat baseline",
+     "text": "Curves settle into a straight run before they turn, the way Kufi letters sit on the line."
+    },
+    {
+     "title": "Even strokes",
+     "text": "Horizontals and verticals are nearly the same weight. Ends are cut straight."
+    }
+   ],
+   "kind": "Everyday",
+   "inspiration": "Janna LT and squared Kufi shop signs, with the even strokes of a grotesk.",
+   "uses": "Signs, apps, headlines and brand names.",
+   "showcase": true,
+   "star": true,
+   "art": "The word stands in a lit window. The light falls through its open counters."
+  },
+  {
+   "slug": "jontro",
+   "name": "Jontro",
+   "bangla": "যন্ত্র",
+   "meaning": "Machine",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Jontro-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Jontro-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Jontro-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#0D1014",
+   "ink": "#BCD8E3",
+   "note": "Boxes with cut corners. Even the round letters turn in straight steps.",
+   "line": "যন্ত্রের ভেতরে আলো জ্বলে",
+   "drawGlyph": "ত",
+   "drawNotes": [
+    {
+     "title": "Boxes",
+     "text": "The triangles of ka, ba and dha become boxes with one pinched side."
+    },
+    {
+     "title": "Cut corners",
+     "text": "Every bowl turns with a straight cut."
+    },
+    {
+     "title": "Square dots",
+     "text": "Dots are squares, as on a display panel."
+    }
+   ],
+   "kind": "Headlines",
+   "inspiration": "Chakra Petch: a square sans with its corners cut off.",
+   "uses": "Game titles, tech events, dashboards and sport.",
+   "showcase": true,
+   "star": true,
+   "art": "A joined letter is a small machine. Three parts lock into one."
+  },
+  {
+   "slug": "bindu",
+   "name": "Bindu",
+   "bangla": "বিন্দু",
+   "meaning": "Dot",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Bindu-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "ground": "#0C100F",
+   "ink": "#D8EFE4",
+   "note": "Round dots on a grid, ten rows high, like a departure board.",
+   "line": "পরের ট্রেন ৫:৪৫ মিনিটে",
+   "drawGlyph": "র",
+   "drawNotes": [
+    {
+     "title": "Dots in line",
+     "text": "Letter widths are whole dots, so the rows line up across a word."
+    },
+    {
+     "title": "Ten rows",
+     "text": "Two rows fewer than Chouko, with its own triangles and numerals."
+    },
+    {
+     "title": "Always apart",
+     "text": "The dots never touch, so they stay round at any size."
+    }
+   ],
+   "kind": "Pixel",
+   "inspiration": "Bitcount, and the lit boards at railway stations.",
+   "uses": "Timetables, countdowns, LED-style signs and album art.",
+   "showcase": true,
+   "star": true,
+   "art": "A departure board. The dark dots are lamps that are switched off."
+  },
+  {
+   "slug": "puthi",
+   "name": "Puthi",
+   "bangla": "পুঁথি",
+   "meaning": "Manuscript",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Puthi-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "ground": "#1F1C18",
+   "ink": "#DACFB9",
+   "note": "A broad pen with pointed arches and strokes that widen at the ends, after palm-leaf manuscripts.",
+   "line": "পুঁথির পাতায় পুরোনো কালি",
+   "drawGlyph": "ত",
+   "drawNotes": [
+    {
+     "title": "Pointed arches",
+     "text": "Arches rise to a point where they would usually be round."
+    },
+    {
+     "title": "Widening ends",
+     "text": "Stems spread at the foot, and free ends swell."
+    },
+    {
+     "title": "Broad pen",
+     "text": "The pen stays at one angle, so thick and thin follow the direction of the stroke."
+    }
+   ],
+   "kind": "Pen",
+   "inspiration": "Palm-leaf and paper manuscripts, with the pointed arches of Metamorphous.",
+   "uses": "History books, folk tales, museum labels and menus.",
+   "showcase": true,
+   "star": true,
+   "art": "A sheet of old parchment, written on in the font."
+  },
+  {
+   "slug": "chouko",
+   "name": "Chouko",
+   "bangla": "চৌকো",
+   "meaning": "Square",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Chouko-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "ground": "#18162D",
+   "ink": "#CFCDEA",
+   "note": "Set square by square on a grid, twelve rows from matra to baseline.",
+   "line": "চৌকো পর্দায় পুরোনো খেলা",
+   "drawGlyph": "ক",
+   "drawNotes": [
+    {
+     "title": "One square wide",
+     "text": "Every stroke is exactly one square thick."
+    },
+    {
+     "title": "Stepped slopes",
+     "text": "The triangles of ka and ba climb one square at a time."
+    },
+    {
+     "title": "Own small letters",
+     "text": "Joined letters are redrawn at half height instead of being shrunk."
+    }
+   ],
+   "kind": "Pixel",
+   "inspiration": "DotGothic16, and the screens of early phones and consoles.",
+   "uses": "Games, stickers, event posters and small screens.",
+   "showcase": true,
+   "star": true,
+   "art": "One letter is opened to the squares it is set with."
+  },
+  {
+   "slug": "chhata",
+   "name": "Chhata",
+   "bangla": "ছাতা",
+   "meaning": "Umbrella",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Chhata-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Chhata-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Chhata-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "note": "Every letter carries its own roof instead of sharing one line.",
+   "line": "ছাতার নিচে দুজন",
+   "drawGlyph": "ক",
+   "drawNotes": [
+    {
+     "title": "A roof each",
+     "text": "The matra bends down at both ends and stops at the letter."
+    },
+    {
+     "title": "Into the stem",
+     "text": "Where a letter has a right stem, the roof runs straight into it."
+    },
+    {
+     "title": "Low and open",
+     "text": "Everything under the roof is lowered, so there is air between them."
+    }
+   ],
+   "kind": "Headlines",
+   "ground": "#DBE1DF",
+   "ink": "#10261F",
+   "inspiration": "Odia, which puts a curved roof over every letter.",
+   "uses": "Logos, covers, festival posters and short headlines.",
+   "showcase": true,
+   "star": true,
+   "art": "A light rain. Each letter stays dry under its own roof."
+  },
+  {
+   "slug": "uthan",
+   "name": "Uthan",
+   "bangla": "উঠান",
+   "meaning": "Courtyard",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Uthan-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Uthan-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Uthan-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "note": "Square letters on a flat floor, each with a small way in at the corner.",
+   "line": "উঠানে শীতের রোদ",
+   "drawGlyph": "ব",
+   "drawNotes": [
+    {
+     "title": "A way in",
+     "text": "The boxes of ka, ba and ya stop just short of the stem."
+    },
+    {
+     "title": "Pinched side",
+     "text": "One side leans in, which keeps the memory of the triangle."
+    },
+    {
+     "title": "Flat floor",
+     "text": "Bowls and tails sit on one straight line."
+    }
+   ],
+   "kind": "Headlines",
+   "ground": "#D8DCE0",
+   "ink": "#121F29",
+   "inspiration": "Kawi, the old script of Java, with square letters and flat floors.",
+   "uses": "Signs, interfaces, game titles and tight layouts.",
+   "showcase": true,
+   "star": true,
+   "art": "Low winter sun, and the shadow it throws across the yard."
+  },
+  {
+   "slug": "dheu",
+   "name": "Dheu",
+   "bangla": "ঢেউ",
+   "meaning": "Wave",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Dheu-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "note": "Low, wide and cursive. The pen of Kolom, moving along the line instead of down it.",
+   "line": "ঢেউয়ের পরে ঢেউ আসে",
+   "drawGlyph": "হ",
+   "drawNotes": [
+    {
+     "title": "Low and wide",
+     "text": "Letters are stretched along the line while stems stay upright."
+    },
+    {
+     "title": "Pen contrast",
+     "text": "Strokes swell and thin as the pen turns."
+    },
+    {
+     "title": "Curved joins",
+     "text": "Stems turn in from the matra and leave along the baseline."
+    }
+   ],
+   "kind": "Pen",
+   "ground": "#07222B",
+   "ink": "#B4D7DA",
+   "inspiration": "The low, wide hand of Balinese writing and the long strokes of Jawi.",
+   "uses": "Invitations, film credits, titles and certificates.",
+   "showcase": true,
+   "star": true,
+   "art": "Wave after wave, each one fainter than the last."
+  },
+  {
+   "slug": "nolok",
+   "name": "Nolok",
+   "bangla": "নোলক",
+   "meaning": "Nose ring",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Nolok-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "note": "A small ring hangs where the pen first touches the page.",
+   "line": "নোলক পরা মেয়েটি হাসে",
+   "drawGlyph": "ন",
+   "drawNotes": [
+    {
+     "title": "Rings",
+     "text": "Letters with a free starting point begin with a ring."
+    },
+    {
+     "title": "Triangles stay",
+     "text": "Ba, ka and ya keep their usual shape, so words stay easy to read."
+    },
+    {
+     "title": "Plain when joined",
+     "text": "Joined letters drop the ring to stay clear."
+    }
+   ],
+   "kind": "Headlines",
+   "ground": "#F2D5E3",
+   "ink": "#6B1A48",
+   "inspiration": "The small ring that begins traditional Thai letters.",
+   "uses": "Packaging, children's books, cafes and brands.",
+   "showcase": true,
+   "star": true,
+   "art": "The rings are in gold."
+  },
+  {
+   "slug": "bera",
+   "name": "Bera",
+   "bangla": "বেড়া",
+   "meaning": "Fence",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Bera-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Bera-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Bera-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "note": "Tall, narrow letters that stand on even legs joined by arches.",
+   "line": "বেড়ার ওপারে ধানখেত",
+   "drawGlyph": "ল",
+   "drawNotes": [
+    {
+     "title": "Even legs",
+     "text": "Upright strokes keep a steady distance, like posts."
+    },
+    {
+     "title": "Arches",
+     "text": "Curves are tall arches between two legs."
+    },
+    {
+     "title": "Narrow",
+     "text": "Long lines fit in little width."
+    }
+   ],
+   "kind": "Headlines",
+   "ground": "#24152A",
+   "ink": "#DFD0E2",
+   "inspiration": "Javanese writing, where tall, equal legs are joined by arches.",
+   "uses": "Posters, book spines and one-line headlines.",
+   "showcase": true,
+   "star": true,
+   "art": "The last stem goes on as a fence."
+  },
+  {
+   "slug": "dolna",
+   "name": "Dolna",
+   "bangla": "দোলনা",
+   "meaning": "Swing",
+   "script": "latn",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Dolna-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Dolna-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Dolna-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#DEDFD8",
+   "ink": "#1F231B",
+   "note": "An English face written the Bangla way. Letters hang from one line, which breaks where Bangla breaks it.",
+   "line": "Dhaka hangs from a single line",
+   "drawGlyph": "g",
+   "drawNotes": [
+    {
+     "title": "No line",
+     "text": "In Bangla, the vowels e and o are written without a matra. So are these."
+    },
+    {
+     "title": "Half a line",
+     "text": "Ga, pa and sha start their matra at the last stem. So do g, p and s."
+    },
+    {
+     "title": "Full line",
+     "text": "Most of the rest hangs. The triangle of ba becomes the bowl of b, and the matra crosses t and f as their bar."
+    }
+   ],
+   "kind": "English",
+   "inspiration": "The Bangla matra. English letters hang from one line, which breaks where Bangla breaks it.",
+   "uses": "English beside Bangla: signs, covers and bilingual logos.",
+   "showcase": true,
+   "star": true,
+   "art": "Each English letter hangs beside the Bangla letter it learned from."
+  },
+  {
+   "slug": "nirob",
+   "name": "Nirob",
+   "bangla": "নীরব",
+   "meaning": "Silent",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Light",
+     "weight": 300,
+     "file": "Nirob-Light"
+    },
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Nirob-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Nirob-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Nirob-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#DDE2E7",
+   "ink": "#14202C",
+   "note": "Plain and even, with ends cut level. It says the words and stays out of the way.",
+   "line": "নীরব দুপুরে খালি রাস্তা",
+   "drawGlyph": "ক",
+   "drawNotes": [
+    {
+     "title": "Level ends",
+     "text": "Strokes stop on a flat or upright cut, so words keep a quiet edge."
+    },
+    {
+     "title": "Tall letters",
+     "text": "The body is large for its size, with little space between letters."
+    },
+    {
+     "title": "Three weights",
+     "text": "Light, Regular and Bold are drawn from the same skeletons."
+    }
+   ],
+   "kind": "Everyday",
+   "inspiration": "Helvetica, and the wish for a Bangla face with the same calm.",
+   "uses": "Wayfinding, forms, reports and logos.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "doptor",
+   "name": "Doptor",
+   "bangla": "দপ্তর",
+   "meaning": "Office",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Doptor-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Doptor-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Doptor-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#18231F",
+   "ink": "#C5D5CC",
+   "note": "A working sans with open shapes and slightly slanted ends, for forms, reports and interfaces.",
+   "line": "দপ্তরের সব চিঠি আজ পৌঁছেছে",
+   "drawGlyph": "গ",
+   "drawNotes": [
+    {
+     "title": "Slanted ends",
+     "text": "The pen is held at a small angle, so ends lean the way handwriting does."
+    },
+    {
+     "title": "Open shapes",
+     "text": "Hooks stop early and leave the letter open."
+    },
+    {
+     "title": "Two weights",
+     "text": "Regular for text, Bold for headings and labels."
+    }
+   ],
+   "kind": "Everyday",
+   "inspiration": "Fira Sans: open shapes, and ends that lean a little like handwriting.",
+   "uses": "Office documents, dashboards and app text.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "hisab",
+   "name": "Hisab",
+   "bangla": "হিসাব",
+   "meaning": "Accounts",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Hisab-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Hisab-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Hisab-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#0F1C27",
+   "ink": "#B8CDDC",
+   "note": "Squared curves, and a solid round dot where some strokes begin. Drawn for tables and small sizes.",
+   "line": "হিসাবের খাতায় ১২,৪০৮ টাকা",
+   "drawGlyph": "ল",
+   "drawNotes": [
+    {
+     "title": "Solid dots",
+     "text": "Six letters, such as na, ma and la, begin with a solid dot instead of a hook."
+    },
+    {
+     "title": "Squared curves",
+     "text": "Bowls run straighter before they turn."
+    },
+    {
+     "title": "Two weights",
+     "text": "Regular for figures and text, Bold for totals and headings."
+    }
+   ],
+   "kind": "Everyday",
+   "inspiration": "IBM Plex Sans Devanagari: drawn like a precise part, with solid joins.",
+   "uses": "Tables, invoices, labels and small text.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "britto",
+   "name": "Britto",
+   "bangla": "বৃত্ত",
+   "meaning": "Circle",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Light",
+     "weight": 300,
+     "file": "Britto-Light"
+    },
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Britto-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Britto-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Britto-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#131B3B",
+   "ink": "#C8D2EE",
+   "note": "Circles, straight lines and sharp points, at almost one thickness.",
+   "line": "বৃত্তের ভেতরে ছোট বৃত্ত",
+   "drawGlyph": "ব",
+   "drawNotes": [
+    {
+     "title": "Sharp points",
+     "text": "The triangles of ka, ba and dha close in a point."
+    },
+    {
+     "title": "True circle",
+     "text": "The zero is a perfect circle in every weight."
+    },
+    {
+     "title": "Even line",
+     "text": "In Light and Regular the line has the same width in every direction."
+    }
+   ],
+   "kind": "Everyday",
+   "inspiration": "Futura: circles, straight lines and sharp points.",
+   "uses": "Headlines, posters and logos.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "minar",
+   "name": "Minar",
+   "bangla": "মিনার",
+   "meaning": "Tower",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Medium",
+     "weight": 500,
+     "file": "Minar-Medium"
+    }
+   ],
+   "coverStyle": "Medium",
+   "ground": "#E0DDE5",
+   "ink": "#251C37",
+   "note": "Narrow and tall, so a long Bangla headline can hold one line.",
+   "line": "শহরের সবচেয়ে উঁচু মিনার থেকে পুরো আকাশ দেখা যায়",
+   "drawGlyph": "ম",
+   "drawNotes": [
+    {
+     "title": "Narrow",
+     "text": "Letters take about three quarters of the width of Janala."
+    },
+    {
+     "title": "Tall",
+     "text": "The body is taller than the other faces at the same size."
+    },
+    {
+     "title": "Upright stress",
+     "text": "Verticals are heavier than horizontals, which keeps the rhythm steady when set tight."
+    }
+   ],
+   "kind": "Headlines",
+   "inspiration": "Tall, narrow newspaper headlines.",
+   "uses": "Long headlines, posters, tickets and narrow columns.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "dalan",
+   "name": "Dalan",
+   "bangla": "দালান",
+   "meaning": "Building",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Black",
+     "weight": 900,
+     "file": "Dalan-Black"
+    }
+   ],
+   "coverStyle": "Black",
+   "ground": "#17191E",
+   "ink": "#D4D7DD",
+   "note": "Every curve is cut to a straight corner. Drawn for names on walls, doors and headlines.",
+   "line": "পুরান ঢাকার দালান",
+   "drawGlyph": "ত",
+   "drawNotes": [
+    {
+     "title": "Cut corners",
+     "text": "Each bowl turns with one straight facet instead of a curve."
+    },
+    {
+     "title": "Dense black",
+     "text": "Vertical strokes are a fifth of the letter height. Counters are kept just open enough."
+    },
+    {
+     "title": "Square dots",
+     "text": "Dots under letters follow the same straight cut."
+    }
+   ],
+   "kind": "Headlines",
+   "inspiration": "Names painted and cut on old buildings, where curves become corners.",
+   "uses": "Shop fronts, book covers and posters.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "nodi",
+   "name": "Nodi",
+   "bangla": "নদী",
+   "meaning": "River",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Nodi-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "ground": "#0C2530",
+   "ink": "#B6D3DF",
+   "note": "Full round bowls and round stroke ends. The softest of the set, for screens and friendly text.",
+   "line": "নদীর নাম মধুমতী",
+   "drawGlyph": "ভ",
+   "drawNotes": [
+    {
+     "title": "Round bowls",
+     "text": "Curves use the largest radius each letter allows."
+    },
+    {
+     "title": "Round ends",
+     "text": "Strokes finish in a half circle. Only the matra stays flat, so words still join."
+    },
+    {
+     "title": "One weight",
+     "text": "Horizontals and verticals differ by four units."
+    }
+   ],
+   "kind": "Headlines",
+   "inspiration": "Rounded grotesks, and the slow bends of a river.",
+   "uses": "Apps, notices, packaging and friendly headlines.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "khagra",
+   "name": "Khagra",
+   "bangla": "খাগড়া",
+   "meaning": "Reed",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Khagra-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "ground": "#1D1426",
+   "ink": "#D7C9E3",
+   "note": "Heavy horizontals, thin verticals and slanted ends, after the reed pen once used for both Bangla and Arabic.",
+   "line": "খাগের কলমে লেখা চিঠি",
+   "drawGlyph": "হ",
+   "drawNotes": [
+    {
+     "title": "Reversed contrast",
+     "text": "Level strokes are twice as heavy as upright ones, and curves pass gradually from one to the other."
+    },
+    {
+     "title": "Slanted ends",
+     "text": "Stroke ends are cut at an angle, as a pen nib would leave them."
+    },
+    {
+     "title": "Diamond dots",
+     "text": "Dots are diamonds, the mark a flat nib makes when it is pressed once."
+    }
+   ],
+   "kind": "Pen",
+   "inspiration": "The flat reed pen once used for both Bangla and Arabic.",
+   "uses": "Book covers, film titles and pull quotes.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "kolom",
+   "name": "Kolom",
+   "bangla": "কলম",
+   "meaning": "Pen",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Kolom-Regular"
+    },
+    {
+     "name": "SemiBold",
+     "weight": 600,
+     "file": "Kolom-SemiBold"
+    },
+    {
+     "name": "Bold",
+     "weight": 700,
+     "file": "Kolom-Bold"
+    }
+   ],
+   "coverStyle": "SemiBold",
+   "ground": "#DBDFE9",
+   "ink": "#131E3B",
+   "note": "Cursive, after Naskh. Strokes turn in from the matra and leave along the baseline, so a word reads as one movement of the pen.",
+   "line": "কলম দিয়ে লেখা প্রথম চিঠি",
+   "drawGlyph": "ক",
+   "drawNotes": [
+    {
+     "title": "Joined by curves",
+     "text": "Stems turn in from the matra and leave along the baseline, the way Arabic letters meet their connecting line."
+    },
+    {
+     "title": "Pen contrast",
+     "text": "Strokes swell and thin as the pen turns, and ends keep the angle of the nib. Every stem stays upright."
+    },
+    {
+     "title": "Teardrop loops",
+     "text": "The triangles of ka, ba and ra become one soft loop that sweeps through the stem."
+    }
+   ],
+   "kind": "Pen",
+   "inspiration": "Naskh handwriting and Noto Sans Arabic: upright letters joined by curves.",
+   "uses": "Text beside Arabic, book titles, cards and quotes.",
+   "showcase": true,
+   "star": false
+  },
+  {
+   "slug": "shila",
+   "name": "Shila",
+   "bangla": "শিলা",
+   "meaning": "Stone",
+   "script": "beng",
+   "styles": [
+    {
+     "name": "Regular",
+     "weight": 400,
+     "file": "Shila-Regular"
+    }
+   ],
+   "coverStyle": "Regular",
+   "ground": "#23282C",
+   "ink": "#CBD3D8",
+   "note": "Cut like an old stone inscription. Every letter keeps a headline of its own, so the matra never joins.",
+   "line": "শিলার গায়ে লেখা নাম",
+   "drawGlyph": "ম",
+   "drawNotes": [
+    {
+     "title": "Separate heads",
+     "text": "Each letter carries its own headline, wide at the top and narrow below, like a nail head."
+    },
+    {
+     "title": "Narrowing stems",
+     "text": "Stems grow thinner toward the foot."
+    },
+    {
+     "title": "Wedges",
+     "text": "Dots are small triangles, and six letters begin with one."
+    }
+   ],
+   "kind": "Pen",
+   "inspiration": "Old stone and copper-plate inscriptions, where letters had separate heads.",
+   "uses": "Plaques, titles, games and heritage work.",
+   "showcase": false,
+   "star": false
+  }
+ ],
+ "samples": {
+  "beng": [
+   {
+    "id": "headline",
+    "label": "Headline",
+    "text": "বৃষ্টির পরে শহরটা অন্যরকম",
+    "size": 96
+   },
+   {
+    "id": "sign",
+    "label": "Sign",
+    "text": "কমলাপুর রেলস্টেশন",
+    "size": 100
+   },
+   {
+    "id": "paragraph",
+    "label": "Paragraph",
+    "text": "শহরের পুরোনো জানালাগুলো দিয়ে বিকেলের আলো ঢোকে। রাস্তার ওপারে চায়ের দোকান, তার পাশে বইয়ের দোকান। বৃষ্টি নামলে সবাই এক ছাদের নিচে এসে দাঁড়ায়।",
+    "size": 30
+   },
+   {
+    "id": "numerals",
+    "label": "Numerals",
+    "text": "০১২৩৪৫৬৭৮৯ ৳",
+    "size": 96
+   }
+  ],
+  "latn": [
+   {
+    "id": "headline",
+    "label": "Headline",
+    "text": "After rain the city looks new",
+    "size": 76
+   },
+   {
+    "id": "sign",
+    "label": "Sign",
+    "text": "KAMALAPUR STATION",
+    "size": 86
+   },
+   {
+    "id": "paragraph",
+    "label": "Paragraph",
+    "text": "Every word here hangs from one line. The river keeps its own quiet grammar, and the shops along the bank paint their names by hand.",
+    "size": 30
+   },
+   {
+    "id": "numerals",
+    "label": "Numerals",
+    "text": "0123456789 & 50%",
+    "size": 96
+   }
+  ]
+ },
+ "kinds": [
+  "Everyday",
+  "Headlines",
+  "Pen",
+  "Pixel",
+  "English"
+ ]
+}

@@ -1,0 +1,7 @@
+fonttools==4.67.0
+skia-pathops==0.9.2
+shapely==2.2.0
+uharfbuzz==0.57.0
+brotli==1.2.1
+fontbakery==1.1.0
+opentype-sanitizer==9.2.0
