@@ -112,11 +112,12 @@ def old_name():
 
 def fontbakery():
     """no failures in FontBakery's universal profile, one family at a time"""
+    # fontdata_namecheck asks another website whether a name is taken. It only ever notes that, but it fails when that site is busy
     total = {}; bad = []; warn = set(); env = dict(os.environ, PYTHONUTF8='1')
     with tempfile.TemporaryDirectory() as tmp:
         for f in families():
             out = os.path.join(tmp, f['slug'] + '.json')
-            r = subprocess.run([sys.executable, '-m', 'fontbakery', 'check-universal', '-C', '--json', out] + [os.path.join(OTF, s['file'] + '.otf') for s in f['styles']], capture_output=True, env=env)
+            r = subprocess.run([sys.executable, '-m', 'fontbakery', 'check-universal', '-C', '-x', 'fontdata_namecheck', '--json', out] + [os.path.join(OTF, s['file'] + '.otf') for s in f['styles']], capture_output=True, env=env)
             need(os.path.exists(out), f'FontBakery did not run: {r.stderr.decode("utf-8", "replace")[-300:]}')
             for sec in json.loads(read(out))['sections']:
                 for c in sec['checks']:
