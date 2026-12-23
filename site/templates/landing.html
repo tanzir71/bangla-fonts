@@ -1,0 +1,77 @@
+{{> head}}
+<body>
+{{> header}}
+<main id="main">
+<section class="intro wrap">
+<h1 class="statement">Twenty Bangla typefaces, and one English face that hangs from a matra.</h1>
+<p class="lead">{{styles}} styles for desktop and web. Free for any work, personal or commercial.</p>
+<p class="buttons"><a class="button" href="{{zip_all}}">Download all, {{zip_size}}</a> <a class="button second" href="{{repo}}"><span class="wide">View on </span>GitHub</a></p>
+</section>
+
+<section class="list wrap" id="download" aria-labelledby="download-title">
+<h2 class="vh" id="download-title">Download</h2>
+<div class="tools js-only">
+<div class="toolbar" role="group" aria-label="Try every typeface">
+<div class="row-1">
+<input class="try" id="text" type="text" lang="bn" value="{{sample}}" placeholder="{{hint_beng}}" aria-label="Your text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+<div class="size"><label for="size">Size</label><input id="size" type="range" aria-label="Size" min="16" max="120" value="38" autocomplete="off"><output for="size">38</output></div>
+<fieldset class="tabs weights"><legend class="vh">Weight</legend>{{weight_tabs}}</fieldset>
+</div>
+<div class="row-2">
+<fieldset class="tabs kinds"><legend class="vh">Kind</legend>{{kind_tabs}}</fieldset>
+<button class="reset" type="button">Reset</button>
+</div>
+</div>
+<p class="note" id="note" aria-live="polite" hidden>The Bangla faces have no English letters. Try <a href="dolna/">Dolna</a>.</p>
+</div>
+<div class="cards">
+{{cards}}
+</div>
+<div class="rows">
+{{rows}}
+</div>
+</section>
+
+<section class="compare wrap" aria-labelledby="compare-title">
+<div class="compare-head">
+<h2 class="name" id="compare-title">One letter in every face</h2>
+<fieldset class="tabs on-white js-only"><legend class="vh">Letter</legend>{{letter_tabs}}</fieldset>
+</div>
+<div class="cells">
+{{cells}}
+</div>
+</section>
+
+<section class="inspiration wrap" id="inspiration" aria-labelledby="inspiration-title">
+<h2 class="name" id="inspiration-title">Inspiration</h2>
+<p class="lead">Where each face comes from, and what it is good for. Every picture is drawn with the font itself.</p>
+<div class="plates">
+{{plates}}
+</div>
+</section>
+
+<section class="split wrap" id="use" aria-labelledby="use-title">
+<h2 class="name" id="use-title">Use</h2>
+<div>
+<div class="ways">
+<div><h3>In design apps</h3><p>Download a zip, unzip it, install the .otf files and restart the app.</p></div>
+<div><h3>On a website</h3><p>Add one line to the page. The fonts load from jsDelivr, with no account or key.</p></div>
+</div>
+<pre class="code" id="code" tabindex="0" role="region" aria-label="Code for Janala"><code>{{code}}</code></pre>
+<p class="buttons apart"><a class="button" href="{{zip_all}}">Download all</a> <button class="button second js-only" type="button" data-copy="code">Copy code</button></p>
+</div>
+</section>
+
+<section class="split wrap" id="about" aria-labelledby="about-title">
+<h2 class="name" id="about-title">About</h2>
+<div class="about">
+<p class="statement">Tanzir Rahman is a design engineer. These letters are drawn as small programs: a pen, an angle, and a path for every stroke. Change one number and the whole alphabet follows.</p>
+<p>The Bangla faces cover every vowel, consonant, vowel sign and numeral, and {{conjuncts}} joined pairs. Not yet: Assamese letters, kerning, and English letters inside the Bangla faces.</p>
+<p><a href="{{repo}}/blob/main/OFL.txt">SIL Open Font License 1.1</a>. Use the fonts in any work, change them and share them. Do not sell the font files on their own.</p>
+<p>The names in the inspiration notes belong to their owners. Every letter here was drawn from scratch.</p>
+</div>
+</section>
+</main>
+{{> footer}}
+</body>
+</html>

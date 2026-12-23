@@ -1,0 +1,61 @@
+{{> head}}
+<body>
+{{> header}}
+<main id="main">
+<section class="title wrap{{title_class}}">
+{{picture}}
+<div>
+<h1 class="statement">{{name}}</h1>
+<p class="kind">{{kind}}. {{styles}}</p>
+<p class="about-face">{{note}}</p>
+<dl>{{facts}}</dl>
+<p class="buttons"><a class="button" href="{{zip}}">Download {{name}}</a> <button class="button second js-only" type="button" data-copy="code">Copy code</button></p>
+<pre class="code" id="code" tabindex="0" role="region" aria-label="Code for {{name}}" hidden><code>{{code}}</code></pre>
+</div>
+</section>
+
+<section class="wrap" aria-label="Try it">
+<div class="tester" data-slug="{{slug}}" data-name="{{name}}" data-script="{{script}}" data-cover="{{cover}}" data-fit="{{fit}}" style="--fit:{{fit}}">
+<div class="bar">
+{{style_tabs}}
+<div class="size js-only"><label for="size">Size</label><input id="size" type="range" aria-label="Size" min="16" max="200" value="88" autocomplete="off"><output for="size">88</output></div>
+</div>
+<div class="paper">
+<div class="write" id="write" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Try the typeface" spellcheck="false" autocapitalize="off" autocorrect="off" lang="{{lang}}" style="font-family:{{full_family}};font-weight:{{cover}}">{{line}}</div>
+<p class="hint" lang="{{lang}}" aria-hidden="true" style="font-family:{{full_family}};font-weight:{{cover}}" hidden>{{hint}}</p>
+<p class="note" id="note" aria-live="polite" hidden>{{name}} has no {{missing}} letters. Try <a href="../{{other_slug}}/">{{other}}</a>.</p>
+</div>
+</div>
+</section>
+
+<section class="drawing wrap" aria-labelledby="drawing-title">
+<h2 class="name" id="drawing-title">Drawing</h2>
+<div>
+<img src="drawing.svg" width="720" height="{{drawing_height}}" loading="lazy" alt="The outline of {{draw_glyph}} in {{name}}, with its points and handles.">
+<div class="notes">{{notes}}</div>
+</div>
+</section>
+
+<section class="glyphs wrap" aria-labelledby="glyphs-title">
+<h2 class="name" id="glyphs-title">Glyphs</h2>
+<div class="glyph-area" data-slug="{{slug}}" style="--face:{{full_family}};--weight:{{plain}}">
+<div class="grid" lang="{{lang}}">{{glyphs}}</div>
+<div class="panel-place"><div class="panel">
+<div class="big" lang="{{lang}}">{{draw_glyph}}</div>
+<dl class="mono"><div><dt>{{draw_label}}</dt><dd>{{draw_name}}</dd></div><div><dt>Unicode</dt><dd>{{draw_code}}</dd></div></dl>
+<p class="js-only"><button class="button second" type="button" id="copy-letter">Copy character</button> <button class="button second close" type="button">Close</button></p>
+</div></div>
+</div>
+<dialog class="sheet" aria-label="Letter"></dialog>
+</section>
+
+<nav class="turn wrap" aria-label="More typefaces">
+<div>
+<a class="before" href="../{{before_slug}}/"><span class="mono">Previous</span> <span class="face" lang="{{before_lang}}" data-slug="{{before_slug}}" style="font-family:{{before_family}};font-weight:{{before_cover}}">{{before_name}}</span></a>
+<a class="after" href="../{{after_slug}}/"><span class="mono">Next</span> <span class="face" lang="{{after_lang}}" data-slug="{{after_slug}}" style="font-family:{{after_family}};font-weight:{{after_cover}}">{{after_name}}</span></a>
+</div>
+</nav>
+</main>
+{{> footer}}
+</body>
+</html>
