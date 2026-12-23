@@ -1,0 +1,36 @@
+{{> head}}
+<body>
+<link rel="stylesheet" href="../posters.css?v={{version}}">
+{{> header}}
+<main id="main">
+<nav class="wrap crumbs" aria-label="Where you are"><a href="../">Posters</a> <span aria-hidden="true">/</span> <a href="../?kind={{kind}}">{{kind}}</a> <span aria-hidden="true">/</span> <span aria-current="page">{{name}}</span></nav>
+<section class="wrap product" data-slug="{{slug}}">
+<div class="stage">
+<div class="ground"><img class="large" src="../preview/{{slug}}.svg" data-slug="{{slug}}" data-root="../" width="842" height="1191" alt="{{name}}: {{headline}}"></div>
+<ul class="views js-only"><li><button type="button" data-digits="" aria-label="Show Bangla digits"><img src="../preview/{{slug}}.svg" width="842" height="1191" alt=""></button></li>{{other}}</ul>
+</div>
+<div class="details-of">
+<p class="free">Free</p>
+<h1 class="statement">{{name}}</h1>
+<p class="lead">{{idea}}</p>
+<div class="choose js-only">
+<fieldset class="tabs on-white"{{digits_hidden}}><legend class="vh">Phone number</legend>{{digit_tabs}}</fieldset>
+<fieldset class="tabs on-white"><legend class="vh">Paper</legend>{{paper_tabs}}</fieldset>
+</div>
+<p class="buttons"><a class="button" href="../files/svg/{{slug}}-a3.svg" data-file="{{slug}}" data-type="svg" data-root="../" download>Download to edit, SVG</a> <a class="button second" href="../files/pdf/{{slug}}-a3.pdf" data-file="{{slug}}" data-type="pdf" data-root="../" download>Print sample, PDF</a></p>
+<dl><div><dt>For</dt><dd>{{use}}</dd></div><div><dt>Opens in</dt><dd>Figma and Illustrator</dd></div><div><dt>Text</dt><dd>Live, one line per layer</dd></div><div><dt>Paper</dt><dd>A3, A4 at 71%, A2 at 141%, and 18 × 23 inch</dd></div><div><dt>Ink</dt><dd>Black only</dd></div><div><dt>Fonts</dt><dd>{{fonts}}</dd></div><div><dt>Licence</dt><dd>CC0. Use it, change it, sell the prints</dd></div></dl>
+<ol class="steps"><li>Install the fonts above and restart the app.</li><li>Open the SVG and change the name, the address and the number. They are only examples.</li><li>Fill in the line at the foot: publisher, printer, and the day it comes down.</li></ol>
+<p><a class="how" href="../#how">How to edit and print</a></p>
+</div>
+</section>
+<section class="wrap library more" aria-labelledby="more-title">
+<div class="more-head"><h2 class="name" id="more-title">{{more_title}}</h2><a class="how" href="../">All posters</a></div>
+<div class="items">
+{{more}}
+</div>
+</section>
+</main>
+{{> footer}}
+<script src="../posters.js?v={{version}}" defer></script>
+</body>
+</html>

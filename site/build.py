@@ -7,6 +7,7 @@ from library import *
 import package
 from outline import drawing                                             # source/
 from plates import Plate, width
+sys.path.append(os.path.join(HERE, 'posters')); import pages as poster_pages                          # the poster library, all of it in site/posters/ and posters/
 
 DOCS = path('docs'); D = data(); F = families(); V = version(); SITE = D['site']; REPO = f'https://github.com/{D["repo"]}'
 ZIP = REPO + '/releases/latest/download/'
@@ -91,7 +92,7 @@ def landing(common):
     return fill('landing', **common, root='', home='./', home_anchor='', canonical=SITE, title='Bangla Fonts, 21 open typefaces by Tanzir Rahman',
         description=f'Twenty Bangla typefaces, and one English face that hangs from a matra. {len(files())} styles for desktop and web. Free for any work, personal or commercial.',
         preload=preload('vendor/Geist-Regular.woff2', 'vendor/Geist-Medium.woff2', 'fonts/Janala-Regular.woff2', *(f'start/{f["name"]}.woff2' for f in stars[:3])),
-        styles=len(files()), zip_all=ZIP + 'bangla-fonts.zip', zip_size=zip_size(), sample=esc(SAMPLE['beng']), hint_beng=HINT['beng'], conjuncts=len(CONJUNCTS), code=code(F[0]),
+        styles=len(files()), zip_all=ZIP + 'bangla-fonts.zip', zip_size=zip_size(), carousel=poster_pages.carousel(fill), sample=esc(SAMPLE['beng']), hint_beng=HINT['beng'], conjuncts=len(CONJUNCTS), code=code(F[0]),
         weight_tabs=tabs('weight', [(n, w) for n, w in WEIGHTS], 600), kind_tabs=tabs('kind', kinds, 'All'), letter_tabs=letters,
         cards='\n'.join(fill('card', **values(f), sample=sample(f)) for f in stars), rows='\n'.join(fill('row', **values(f), sample=sample(f)) for f in rest),
         cells='\n'.join(fill('cell', **values(f), letters=COMPARE[f['script']], letter=COMPARE[f['script']][0]) for f in F),
@@ -125,6 +126,7 @@ def site():
     common = dict(site=SITE, repo=REPO, version=V, author_url=D['author']['url'])
     put('index.html', landing(common)); put('404.html', fill('404', **common)); put('style.css', styles()); put('app.js', read(os.path.join(HERE, 'app.js'))); put('favicon.svg', favicon()); write(os.path.join(DOCS, '.nojekyll'), '')
     for f in F: page, svg = typeface(f, common); put(f'{f["slug"]}/index.html', page); put(f'{f["slug"]}/drawing.svg', svg)
-    put('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{p}</loc></url>\n' for p in [''] + [f['slug'] + '/' for f in F]) + '</urlset>')
+    poster_urls = poster_pages.write(DOCS, fill, common, ZIP, {f['name']: f['slug'] for f in F})
+    put('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{p}</loc></url>\n' for p in [''] + [f['slug'] + '/' for f in F] + poster_urls) + '</urlset>')
 
 if __name__ == '__main__': site()

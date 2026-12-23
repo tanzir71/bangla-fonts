@@ -17,6 +17,8 @@ python -m http.server -d docs      preview the site
 
 - `source/` skeletons and font builder. `glyphs.py` and `latin.py` hold the letters, `cursive.py` the pen skeletons of Kolom, `sans.py` those of the plain and ancient faces, `neighbours.py` those that learn from a neighbouring script, `cells.py` the hand-set pixels, `families.py` the settings, `engine.py`, `pen.py` and `pixel.py` the drawing code, `plates.py` the pictures on the site
 - `source/draw.py` draws all fonts. `tools/` has the commands above, and `library.py` with what they share
+- `posters/` the editable posters. `posters.py` lays them out, `pictures.py` has the drawings, `sheet.py` writes SVG and PDF, `make.py` builds `posters/files/` and stops if a poster breaks a print rule. Names, uses and order are in `make.py`. `posters/files/` is generated and not in git, because the same files are in `docs/posters/` and jsDelivr stops at 50 MB for a repo
+- `site/posters/` the poster pages: the carousel, the library and a page per poster. `site/build.py` calls it in two places and it needs nothing else from the site
 - `fonts/`, `css/`, `docs/`, `site/start/` and `site/img/plates/` are generated and committed. Never edit them by hand
 - `site/` templates, styles and script for the website
 - `data/families.json` names, notes, inspiration, uses, colours and samples. The site and the CSS read from it

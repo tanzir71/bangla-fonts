@@ -1,0 +1,59 @@
+{{> head}}
+<body>
+<link rel="stylesheet" href="posters.css?v={{version}}">
+{{> header}}
+<main id="main">
+<section class="wrap pitch">
+<div class="pitch-text">
+<h1 class="statement">Free posters, to replace the ugly ones on our walls.</h1>
+<p class="lead">Many notices in Bangladesh are made in a hurry: every corner full, a new font on every line, pasted over the last one. Here are {{count}} calm ones for the same jobs. Pick one, change the words, print twenty.</p>
+<form class="search js-only" role="search"><input type="search" id="q" name="q" placeholder="Search: tutor, to let, মিস্ত্রি" aria-label="Search posters" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="button" type="submit">Search</button></form>
+<p class="chips js-only">{{quick}}</p>
+<p class="all"><a href="{{zip_posters}}">Download all {{count}}, {{zip_size}}</a><span>No sign-up, no price, no credit needed</span></p>
+</div>
+<figure class="compare-wall">
+<div class="walls"><img src="wall/before.svg" width="1296" height="620" alt="A wall today, with notices pasted over notices."><img class="then" src="wall/after.svg" width="1296" height="620" alt="The same wall with five of these posters in a row."><input class="js-only" type="range" min="0" max="100" value="50" aria-label="Slide between the wall now and the wall with these posters"></div>
+<figcaption><span>Now</span><span>With these</span></figcaption>
+</figure>
+</section>
+
+<section class="wrap library" id="library" aria-labelledby="library-title">
+<h2 class="vh" id="library-title">All posters</h2>
+<fieldset class="kinds js-only"><legend class="vh">Category</legend>{{kinds}}</fieldset>
+<div class="bar-row js-only"><p id="found" aria-live="polite">{{count}} posters</p>
+<fieldset class="tabs on-white"><legend class="vh">Phone number</legend>{{digit_tabs}}</fieldset>
+<fieldset class="tabs on-white"><legend class="vh">Paper</legend>{{paper_tabs}}</fieldset></div>
+<div class="items">
+{{cards}}
+</div>
+<div class="nothing" hidden><p class="name">Nothing for that yet</p><p>Try a shorter word, or <a href="{{repo}}/issues/new">ask for a poster on GitHub</a>.</p><button class="button second" type="button">Show all {{count}}</button></div>
+</section>
+
+<section class="split wrap" id="how" aria-labelledby="how-title">
+<h2 class="name" id="how-title">How it works</h2>
+<div class="ways">
+<div><h3>1. Pick</h3><p>Choose the poster, the paper and Bangla or English digits. Download the SVG to edit, or the PDF to see how it prints.</p></div>
+<div><h3>2. Install the fonts</h3><p>They are free too. The zip with all posters has them, and every poster page links to its own.</p></div>
+<div><h3>3. Edit</h3><p>Figma: drag the SVG onto the canvas and click a line. Illustrator: first turn on Show Indic Options in Preferences, Type.</p></div>
+<div><h3>4. Print</h3><p>Turn the text into shapes, save a PDF and print in black only. Twenty photocopies are often enough.</p></div>
+</div>
+</section>
+
+<section class="split wrap" id="questions" aria-labelledby="questions-title">
+<h2 class="name" id="questions-title">Questions</h2>
+<div class="questions">
+<details><summary>Is it really free?</summary><p>Yes. The posters are <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: use them, change them, print them, sell the prints. No account and no credit. The fonts are free under the <a href="{{repo}}/blob/main/OFL.txt">SIL Open Font License</a>.</p></details>
+<details><summary>Can a print shop use them for customers?</summary><p>Yes, that is the idea. Change the words, print, and charge for your work.</p></details>
+<details><summary>The letters come apart in Illustrator</summary><p>Turn on Show Indic Options in Preferences, Type. Then choose the Middle Eastern &amp; South Asian Single-line Composer in the menu of the Paragraph panel. Illustrator for iPad cannot do this.</p></details>
+<details><summary>I type with Bijoy</summary><p>These are Unicode fonts. Type with Avro or another Unicode keyboard, and convert text that was written for SutonnyMJ first.</p></details>
+<details><summary>Will it survive the photocopier?</summary><p>The posters are pure black and white, with lines and letters sized for it, so a copy of a copy should stay clear. Large black areas need good toner. If the machine is weak, choose a lighter poster.</p></details>
+<details><summary>Where may I put it up?</summary><p>Only where the city or local authority allows it. The advertiser can be fined Tk 10,000 to 50,000 (<a href="https://bdlaws.minlaw.gov.bd/act-print-1084.html">Act 1 of 2012</a>). A printed poster must also name its publisher and printer, with a place for each (<a href="https://bdlaws.minlaw.gov.bd/act-print-437.html">Act 23 of 1973</a>). The line at the foot is for that, and for the day you will take it down. This is general information, not legal advice.</p></details>
+<details><summary>Why is there no election poster?</summary><p>Because posters are banned in national and local election campaigns.</p></details>
+<details><summary>My kind of poster is missing</summary><p><a href="{{repo}}/issues/new">Ask for it on GitHub</a>, and say what it has to tell people.</p></details>
+</div>
+</section>
+</main>
+{{> footer}}
+<script src="posters.js?v={{version}}" defer></script>
+</body>
+</html>

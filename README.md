@@ -47,6 +47,10 @@ There is one CSS file per typeface, and `all.css` for the whole set. The Bangla 
 
 Download a zip from the [latest release](https://github.com/tanzir71/bangla-fonts/releases/latest), unzip it, install the `.otf` files and restart the app.
 
+## Posters
+
+Forty-eight black and white posters for everyday notices, set in these typefaces: to let, tutor, internet line, Quran lessons, electrician, gas cylinder, job, lost cat and more. [See them](https://tanzir71.github.io/bangla-fonts/posters/), or download `bangla-posters.zip` from the [latest release](https://github.com/tanzir71/bangla-fonts/releases/latest). The SVG files open with live text in Figma and Illustrator, once the fonts are installed. The posters are free under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
 ## What is covered
 
 - Every Bangla vowel, consonant, vowel sign and numeral, the taka sign, and common punctuation

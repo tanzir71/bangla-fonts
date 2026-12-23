@@ -234,11 +234,13 @@ def raised_candra(p,anch,out,ox):
     side=(62*p.xs-2*p.sb-p.wv/2+gap+k*p.wv/2)/p.xs+half-34
     return {'candra.fl':cup(122),'candra.up':cup(138),'candra.side':cup(122,round(side,1))}
 
-UNI={'.aa':0x9be,'.i':0x9bf,'.ii':0x9c0,'.e':0x9c7,'.ai':0x9c8,'.aulen':0x9d7,'.anus':0x982,'.visa':0x983,'.danda':0x964,'.ddanda':0x965}
+UNI={'.aa':0x9be,'.i':0x9bf,'.ii':0x9c0,'.e':0x9c7,'.ai':0x9c8,'.o':0x9cb,'.au':0x9cc,'.aulen':0x9d7,'.anus':0x982,'.visa':0x983,'.danda':0x964,'.ddanda':0x965}
 MU={'u':0x9c1,'uu':0x9c2,'ri':0x9c3,'hasanta':0x9cd,'candra':0x981}
 def make(p,family,style,path,weight=400):
     SNAP[:]=[0,p.H,p.H-p.wm]
     out,anch,marks=glyphset(p)
+    for k,b in (('.o','.aa'),('.au','.aulen')):      # o and au are e with a second part. Shapers split them, but many programs first ask whether the font has them
+        out[k]=(union([out['.e'][0],tr(out[b][0],round(out['.e'][1]))]),round(out['.e'][1])+round(out[b][1]))
     names={}; glyphs={}; cmap={0x20:'space',0xa0:'space',0x200c:'zwnj',0x200d:'zwj',0x25cc:'dotcircle'}; adv={}
     for k,(q,a) in out.items():
         if len(k)==1 and k in PUNCT: n='p%04X'%ord(k); cmap[ord(k)]=n

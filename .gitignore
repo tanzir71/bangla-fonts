@@ -2,6 +2,7 @@ handover/
 _to_delete/
 Claude outputs/
 dist/
+posters/files/
 .venv/
 __pycache__/
 *.pyc

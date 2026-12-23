@@ -101,11 +101,11 @@ def verify(v, wait=WAIT):
         print(f'   {title}: {len(jobs)} fine', flush=True)
 
     def footer(p): return lambda: need(f'Bangla Fonts {v}<' in get(f'{SITE}{p}?{time.time():.0f}')[0].decode(), 'the footer has another version')
-    all_of('Pages with this version', [(p or 'index', footer(p)) for p in ['', *(f['slug'] + '/' for f in families())]])
+    all_of('Pages with this version', [(p or 'index', footer(p)) for p in ['', 'posters/', *(f['slug'] + '/' for f in families())]])
 
     sums = {}
     def list_sums(): sums.update(reversed(line.split()) for line in get(f'{releases}/download/v{v}/SHA256SUMS.txt')[0].decode().splitlines())
-    all_of('Checksums', [('SHA256SUMS.txt', list_sums)]); want = {f['name'] + '.zip' for f in families()} | {'bangla-fonts.zip'}
+    all_of('Checksums', [('SHA256SUMS.txt', list_sums)]); want = {f['name'] + '.zip' for f in families()} | {'bangla-fonts.zip', 'bangla-posters.zip'}
     if set(sums) != want: raise Stop('SHA256SUMS.txt does not list the right zips.')
     def zipped(n): return lambda: need(hashlib.sha256(get(f'{releases}/latest/download/{n}')[0]).hexdigest() == sums[n], 'is not the file in SHA256SUMS.txt')
     all_of('Downloads', [(n, zipped(n)) for n in sorted(sums)])

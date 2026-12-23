@@ -69,13 +69,19 @@ def look():
     write(path('tests', 'look.html'), '<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n<title>Every style</title>\n<link rel="stylesheet" href="../css/all.css">\n<style>body{margin:32px;color:#141617}h2{font:12px/1 monospace;color:#5e6467;margin:32px 0 0}p{font-size:52px;line-height:1.6;margin:0}</style>\n' + rows + '</html>\n')
     return 'tests/look.html'
 
+def posters():
+    """posters/files: every poster as SVG and PDF, with previews. posters/make.py stops if one breaks a print rule"""
+    script = path('posters', 'make.py')
+    if not os.path.exists(script): return 'skipped: posters/make.py does not exist'
+    subprocess.run([sys.executable, script], check=True, cwd=ROOT, stdout=subprocess.DEVNULL); return 'posters/files/'
+
 def site():
     """docs/, from site/build.py"""
     script = path('site', 'build.py')
     if not os.path.exists(script): return 'skipped: site/build.py does not exist yet'
     subprocess.run([sys.executable, script], check=True, cwd=ROOT); return 'docs/'
 
-STEPS = [fonts, web, css, start, plates, look, site]
+STEPS = [fonts, web, css, start, plates, look, posters, site]
 if __name__ == '__main__':
     names = [s.__name__ for s in STEPS]; want = sys.argv[1:] or names; bad = [w for w in want if w not in names]
     if bad: sys.exit(f'Unknown step {bad[0]}. Steps: {", ".join(names)}')

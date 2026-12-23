@@ -70,6 +70,17 @@ def shaping():
             bad += [f'{s["file"]} {c}' for c in d['conjuncts'] if len(go(c)) != 1]
     need(not bad, some(bad)); return f'{len(d["words"])} words and {len(d["conjuncts"])} conjuncts in {n} fonts'
 
+def bangla():
+    """every Bangla font has every sign of modern Bangla. Browsers can build o and au from two parts, other programs may not"""
+    from fontTools.ttLib import TTFont
+    want = [chr(c) for a, b in ((0x981, 0x983), (0x985, 0x98b), (0x98f, 0x990), (0x993, 0x9a8), (0x9aa, 0x9b0), (0x9b2, 0x9b2), (0x9b6, 0x9b9), (0x9bc, 0x9bc), (0x9be, 0x9c3), (0x9c7, 0x9c8), (0x9cb, 0x9ce), (0x9d7, 0x9d7), (0x9dc, 0x9dd), (0x9df, 0x9df), (0x9e6, 0x9ef), (0x9f3, 0x9f3), (0x964, 0x965)) for c in range(a, b + 1)]
+    for f in families():
+        if f['script'] == 'beng':
+            for s in f['styles']:
+                have = TTFont(os.path.join(OTF, s['file'] + '.otf')).getBestCmap(); miss = [f'U+{ord(c):04X}' for c in want if ord(c) not in have]
+                need(not miss, f'{s["file"]} has no {some(miss)}')
+    return f'{len(want)} characters'
+
 def english():
     """Dolna has basic English"""
     from fontTools.ttLib import TTFont
@@ -165,7 +176,27 @@ def site():
                     if local(u, r, where): bad.append(f'{where}: loads {u}')
     need(os.path.exists(os.path.join(docs, '.nojekyll')), 'docs/.nojekyll is missing'); need(not bad, some(bad)); return f'{pages} pages'
 
-CHECKS = [files_match, names, english, shaping, starters, css, sanitizer, old_name, site, fontbakery, rebuild]; SLOW = (fontbakery, rebuild)
+def posters():
+    """the poster files are the ones posters/make.py writes, and every poster keeps the print rules"""
+    script = path('posters', 'make.py'); real = path('posters', 'files')
+    if not os.path.exists(script): return 'skipped: no posters'
+    need(os.path.exists(real), 'posters/files/ is not in git. Run "python tools/build.py posters" first')
+    import subprocess
+    with tempfile.TemporaryDirectory() as tmp:
+        r = subprocess.run([sys.executable, script, tmp], capture_output=True, text=True, encoding='utf-8'); need(not r.returncode, (r.stderr or '').strip()[-300:])
+        names = lambda d: {os.path.relpath(os.path.join(a, f), d) for a, _, fs in os.walk(d) for f in fs}; a, b = names(tmp), names(real)
+        bad = sorted(a ^ b) + [f for f in sorted(a & b) if not filecmp.cmp(os.path.join(tmp, f), os.path.join(real, f), shallow=False)]
+    need(not bad, f'{len(bad)} files changed: {some(bad)}'); return f'{len(a)} files identical'
+
+def size():
+    """jsDelivr serves a GitHub repo only while a version is under 50 MB. Over that, every stylesheet and font on the CDN stops"""
+    import subprocess
+    r = subprocess.run(['git', 'ls-files', '-co', '--exclude-standard', '-z'], cwd=ROOT, capture_output=True)
+    if r.returncode: return 'skipped: not a git folder'
+    mb = sum(os.path.getsize(p) for p in map(path, filter(None, r.stdout.decode().split('\0'))) if os.path.exists(p)) / 1e6
+    need(mb < 45, f'{mb:.0f} MB. Keep it under 45'); return f'{mb:.0f} MB of 50'
+
+CHECKS = [files_match, names, bangla, english, shaping, starters, css, sanitizer, old_name, posters, site, size, fontbakery, rebuild]; SLOW = (fontbakery, rebuild)
 if __name__ == '__main__':
     args = sys.argv[1:]; quick = '--quick' in args; want = [a for a in args if a != '--quick']; every = [c.__name__ for c in CHECKS]; wrong = [w for w in want if w not in every]
     if wrong: sys.exit(f'Unknown check {wrong[0]}. Checks: {", ".join(every)}')
